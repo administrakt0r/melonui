@@ -105,6 +105,7 @@ export const templates: TemplateItem[] = Object.entries(mdxFiles)
     return {
       ...frontmatter,
       name: frontmatter.title,
+      image: `/previews/generated/templates/${slug}.webp`,
       component: frontmatter.comingSoon
         ? () => (
             <div className="text-muted-foreground text-center py-20">

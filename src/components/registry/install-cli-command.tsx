@@ -70,7 +70,10 @@ export function InstallCliCommand({
 }: InstallCliCommandProps) {
   const [activePackageManager, setActivePackageManager] = useState<PackageManager>("npm");
   const baseCommands = useMemo(
-    () => (install && install.length > 0 ? install : [`npx shadcn@latest add ${slug}`]),
+    () =>
+      install && install.length > 0
+        ? install
+        : [`npx shadcn@latest add https://melonui.pages.dev/r/${slug}.json`],
     [install, slug]
   );
 

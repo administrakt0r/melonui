@@ -49,32 +49,13 @@ export const blockPreviewImages: Record<string, BlockPreviewImageConfig> = {
 // All remote upstream previews are replaced with local MelonUI assets.
 
 /**
- * Extract the numeric part from a block slug (e.g. "hero-12" → 12, "auth-01" → 1).
- * Returns `null` if no trailing number is found.
- */
-function extractBlockNumber(slug: string): number | null {
-  const match = slug.match(/-(\d+)$/);
-  if (!match?.[1]) return null;
-  return parseInt(match[1], 10);
-}
-
-/**
  * Build the preview image URL for a given block.
- *
- * @param categorySlug - The category slug from the block's frontmatter (any casing)
- * @param blockSlug    - The block slug (e.g. "hero-12", "auth-01")
- * @returns The full `.avif` image URL, or `null` if the category has no config
+ * All previews are captured locally during build into `/previews/generated/blocks/`.
  */
 export function getBlockPreviewImageUrl(
-  categorySlug: string,
+  _categorySlug: string,
   blockSlug: string,
 ): string | null {
-  const config = blockPreviewImages[categorySlug.toLowerCase()];
-  if (!config) return null;
-  if (config.directUrl) return config.directUrl;
-
-  const num = extractBlockNumber(blockSlug);
-  if (num === null) return null;
-
-  return config.directUrl ?? '/media/placeholder-preview.svg';
+  if (!blockSlug) return null;
+  return `/previews/generated/blocks/${blockSlug}.webp`;
 }

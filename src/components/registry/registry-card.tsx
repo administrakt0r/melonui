@@ -200,19 +200,22 @@ export const RegistryCard = memo(function RegistryCard({ item, onClick, preloadV
           pointer-events-none z-10"
         />
 
-        {/* Static image (only if no video is available) */}
-        {/* {!item.video && item.image && (
+        {/* Static screenshot preview */}
+        {item.image && (
           <img
             src={item.image}
-            srcSet={getImageSrcSet(item.image)}
-            sizes="(min-width: 1280px) 31vw, (min-width: 768px) 48vw, 96vw"
             alt={`${item.name} preview`}
-            loading={imagePriority ? "eager" : "lazy"}
-            fetchPriority={imagePriority ? "high" : "auto"}
+            loading="lazy"
             decoding="async"
-            className="absolute inset-0 h-full w-full object-cover"
+            onError={(e) => {
+              const target = e.currentTarget;
+              if (!target.src.endsWith("/media/placeholder-preview.svg")) {
+                target.src = "/media/placeholder-preview.svg";
+              }
+            }}
+            className="absolute inset-0 h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.03]"
           />
-        )} */}
+        )}
 
         {/* Video preview */}
         {item.video && (

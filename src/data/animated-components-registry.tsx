@@ -106,6 +106,8 @@ export const registry: RegistryItem[] = Object.values(mdxFiles)
     return {
       ...frontmatter,
       name: frontmatter.title,
+      image: `/previews/generated/animated/${slug}.webp`,
+      video: "",
       component: {
         base: (demoBaseModule as any)?.default || (() => <div>Missing Base Component</div>),
         original: (demoOriginalModule as any)?.default || (() => <div>Missing Original Component</div>)

@@ -78,7 +78,7 @@ export function BlockModal({ item, onClose }: BlockModalProps) {
     name: file.name,
     content: fileCodes[file.name] || '',
   }));
-  const cliCommand = item.install?.[0] || `npx shadcn@latest add ${item.slug}`;
+  const cliCommand = item.install?.[0] || `npx shadcn@latest add https://melonui.pages.dev/r/${item.slug}.json`;
 
   const handleReload = () => {
     setReloadKey(prev => prev + 1);

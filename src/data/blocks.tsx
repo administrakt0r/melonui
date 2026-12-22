@@ -85,6 +85,7 @@ export const blocks: BlockItem[] = Object.entries(mdxFiles)
     return {
       ...frontmatter,
       name: frontmatter.title,
+      image: `/previews/generated/blocks/${slug}.webp`,
       component: frontmatter.comingSoon
         ? () => (
             <div className="text-muted-foreground py-20 text-center">

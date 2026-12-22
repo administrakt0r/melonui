@@ -26,7 +26,9 @@ async function main() {
     });
 
     console.log('Rebuilding MelonUI registry from refreshed snapshots ...');
-    const { items } = await generateShadcnRegistry();
+    const { items } = await generateShadcnRegistry(undefined, undefined, {
+      includeVendored: true,
+    });
     console.log(`Synced and generated ${items.length} MelonUI registry items.`);
   } finally {
     await rm(tempRoot, { recursive: true, force: true });

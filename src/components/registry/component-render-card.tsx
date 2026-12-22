@@ -358,7 +358,7 @@ function InlineInstallBar({
     () =>
       install && install.length > 0
         ? install[0]
-        : `npx shadcn@latest add ${slug}`,
+        : `npx shadcn@latest add https://melonui.pages.dev/r/${slug}.json`,
     [install, slug],
   );
 

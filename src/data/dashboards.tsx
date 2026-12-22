@@ -87,6 +87,7 @@ export const dashboards: DashboardItem[] = Object.entries(mdxFiles)
     return {
       ...frontmatter,
       name: frontmatter.title,
+      image: `/previews/generated/dashboards/${slug}.webp`,
       component: frontmatter.comingSoon
         ? (() => <div className="text-muted-foreground text-center py-20">Coming Soon</div>)
         : ((demoLoader as any)?.default || (() => <div>Missing Dashboard</div>)),

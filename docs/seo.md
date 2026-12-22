@@ -1,15 +1,12 @@
 # SEO
 
-ui.watermelon.sh is a client-rendered SPA. Crawlers that do not run JavaScript
-only see what the Worker puts into `index.html`, so SEO has two halves:
+melonui.pages.dev is a client-rendered SPA deployed as static assets on
+Cloudflare Pages with `index, follow`, canonical URLs, `robots.txt`,
+`sitemap.xml`, `llms.txt`, and build-time OG images.
 
 - **React** sets `<head>` tags through `SEOHead` after the app loads.
-- **The Worker** (`worker/site.ts` and `worker/seo-html.ts`) injects the same
-  title, description, canonical, Open Graph tags, JSON-LD, and a crawlable body
-  into the raw HTML for every known route.
-
-Keep the two in sync. When you change a page title in React, change the
-matching entry in `worker/seo-html.ts`.
+- **Static metadata** lives in `index.html`, `public/robots.txt`,
+  `public/sitemap.xml`, and `public/og/`.
 
 ## Programmatic pages
 
@@ -18,7 +15,7 @@ Alternatives, comparisons, free collections, and guides live as data in
 
 | Route | Kind |
 | --- | --- |
-| `/alternatives/:slug` | Watermelon as an alternative to another library |
+| `/alternatives/:slug` | MelonUI as an alternative to another library |
 | `/compare/:slug` | Two other libraries compared |
 | `/free/:slug` | A free collection built from the live catalog |
 | `/guides/:slug` | One question, answered directly |

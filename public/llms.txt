@@ -24,29 +24,20 @@ When to use MelonUI:
 - [Copyright](https://melonui.pages.dev/copyright): Attribution and ownership policy.
 
 ## Developer Entry Points
-- [Developers](https://melonui.pages.dev/developers): Human-readable guide to MelonUI developer surfaces.
-- [MelonUI Auth Docs](https://melonui.pages.dev/developers/auth): Current authentication model for public APIs and MCP.
-- [MelonUI MCP Docs](https://melonui.pages.dev/developers/mcp): Hosted endpoint, local server, and MCP client setup guidance.
-- [MelonUI MCP Endpoint](https://melonui.pages.dev): Public Streamable HTTP server with no API key required.
+- [Registry Manifest](https://melonui.pages.dev/registry.json): Static shadcn registry catalog listing all 1,180+ items.
+- [Registry Item Template](https://melonui.pages.dev/r/{name}.json): Install any component directly via `npx shadcn@latest add https://melonui.pages.dev/r/{name}.json`.
+- [Installation Guide](https://melonui.pages.dev/installation): Full CLI and `@melonui` namespace setup.
 - [Sitemap](https://melonui.pages.dev/sitemap.xml): Crawlable list of public pages.
-- [OpenAPI](https://melonui.pages.dev/openapi.json): Current public API contract.
-- [Public API Docs](https://melonui.pages.dev/api/docs): Quick index of the public JSON endpoints.
-- [Catalog Summary API](https://melonui.pages.dev/api/catalog/summary): Read-only catalog counts by content type.
-- [Catalog Entries API](https://melonui.pages.dev/api/catalog/entries?kind=blocks): Read-only catalog listing endpoint.
 
 ## Authentication
 
-MelonUI's current public developer surfaces are read-only and do not require authentication. No API key, bearer token, or login is required for the public HTTP catalog endpoints, `llms.txt`, `openapi.json`, `api/docs`, or the hosted MCP discovery endpoints.
-- [GitHub Org](https://github.com/administrakt0r/melonui): Organization profile and repositories.
-- [Platform Repository](https://github.com/administrakt0r/melonui): Source for the public platform.
-- [Registry Repository](https://github.com/administrakt0r/melonui): Component registry source.
-- [Hosted MCP](https://melonui.pages.dev): Remote MCP landing endpoint for MelonUI.
+MelonUI is a pure static site and registry hosted on Cloudflare Pages. No API key, login, or backend authentication is required to browse or install any item.
+- [GitHub Repository](https://github.com/administrakt0r/melonui): Source code and issue tracker.
 
 ## Agent Notes
-- MelonUI MCP searches the full catalog of source-backed examples (800+). Prefer `search`, `get_inspiration`, `get_component`, `compose_page`, and `list_categories`.
-- Connect the hosted MCP server with `claude mcp add --transport http melonui https://melonui.pages.dev` or `codex mcp add melonui --url https://melonui.pages.dev`; no API key is needed.
-- The public site is useful for browsing and citation, while the public API is better when you need structured catalog data.
-- The repositories are the source of truth for contribution and source code.
+- Install any item directly with `npx shadcn@latest add https://melonui.pages.dev/r/{name}.json`, or configure `"@melonui": "https://melonui.pages.dev/r/{name}.json"` in `components.json`.
+- All components install cleanly under `components/melonui/`.
+- Use `/registry.json` to discover available item names, dependencies, and types offline or programmatically.
 
 <!-- seo-pages:start -->
 ## Guides, Comparisons, and Free Collections

@@ -35,7 +35,7 @@ dist-ssr
 
 /skills/
 
-# Publish the Watermelon plugin marketplace and skill while keeping local agent files private.
+# Publish the MelonUI plugin marketplace and skill while keeping local agent files private.
 !/.agents/
 /.agents/*
 !/.agents/plugins/
@@ -43,8 +43,8 @@ dist-ssr
 !/.agents/plugins/marketplace.json
 !/skills/
 /skills/*
-!/skills/watermelon-ui/
-!/skills/watermelon-ui/SKILL.md
+!/skills/melonui/
+!/skills/melonui/SKILL.md
 
 # Generated at build time by scripts/generate-og-images.tsx
 public/og

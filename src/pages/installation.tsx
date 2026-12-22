@@ -183,7 +183,7 @@ function ComponentInstallTabs() {
             </p>
             <p className="text-sm text-gray-500 dark:text-neutral-500">
               Paste the component source into your{' '}
-              <code className="rounded bg-gray-200 px-1.5 py-0.5 text-gray-700 dark:bg-white/6 dark:text-neutral-300">components/ui</code> directory.
+              <code className="rounded bg-gray-200 px-1.5 py-0.5 text-gray-700 dark:bg-white/6 dark:text-neutral-300">components/melonui</code> directory.
             </p>
             <CodeBlock language="tsx" title="card-split-accordian.tsx">
               {`import { motion } from "motion/react";
