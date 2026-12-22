@@ -1,34 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" fill="none">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="800" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0f172a"/>
       <stop offset="50%" stop-color="#111827"/>
-      <stop offset="100%" stop-color="#052e16"/>
+      <stop offset="100%" stop-color="#064e3b"/>
     </linearGradient>
-    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(220 140) rotate(25) scale(360 220)">
-      <stop stop-color="#10b981" stop-opacity="0.28"/>
+    <radialGradient id="g1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(280 180) rotate(25) scale(600 400)">
+      <stop stop-color="#10b981" stop-opacity="0.34"/>
       <stop offset="1" stop-color="#10b981" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(620 380) rotate(-15) scale(320 200)">
-      <stop stop-color="#fb7185" stop-opacity="0.22"/>
+    <radialGradient id="g2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(940 620) rotate(-18) scale(560 360)">
+      <stop stop-color="#fb7185" stop-opacity="0.26"/>
       <stop offset="1" stop-color="#fb7185" stop-opacity="0"/>
     </radialGradient>
+    <radialGradient id="g3" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 220) rotate(40) scale(420 260)">
+      <stop stop-color="#38bdf8" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
   </defs>
-  <rect width="800" height="500" fill="url(#bg)"/>
-  <rect width="800" height="500" fill="url(#glow1)"/>
-  <rect width="800" height="500" fill="url(#glow2)"/>
-  <g opacity="0.14" stroke="#e2e8f0" stroke-width="1">
-    <path d="M0 100H800M0 200H800M0 300H800M0 400H800"/>
-    <path d="M160 0V500M320 0V500M480 0V500M640 0V500"/>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect width="1200" height="800" fill="url(#g1)"/>
+  <rect width="1200" height="800" fill="url(#g2)"/>
+  <rect width="1200" height="800" fill="url(#g3)"/>
+  <g opacity="0.08" stroke="#e2e8f0" stroke-width="1">
+    <path d="M0 160H1200M0 320H1200M0 480H1200M0 640H1200"/>
+    <path d="M240 0V800M480 0V800M720 0V800M960 0V800"/>
   </g>
-  <g transform="translate(360 198)">
-    <rect width="80" height="80" rx="20" fill="#0a0a0a" stroke="#ffffff" stroke-opacity="0.12"/>
-    <path d="M18 42c0 12.15 9.85 22 22 22s22-9.85 22-22H18Z" fill="#10b981"/>
-    <path d="M23 42c0 9.389 7.611 17 17 17s17-7.611 17-17H23Z" fill="#fb7185"/>
-    <circle cx="33" cy="48.5" r="2" fill="#111827"/>
-    <circle cx="40" cy="51.5" r="2" fill="#111827"/>
-    <circle cx="47" cy="48.5" r="2" fill="#111827"/>
-  </g>
-  <text x="400" y="324" text-anchor="middle" fill="#f8fafc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="22" font-weight="600" letter-spacing="-0.02em">MelonUI</text>
-  <text x="400" y="352" text-anchor="middle" fill="#94a3b8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13">Interactive React component preview</text>
 </svg>

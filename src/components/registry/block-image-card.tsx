@@ -45,6 +45,12 @@ export const BlockImageCard = memo(function BlockImageCard({
           alt={block.name}
           loading="lazy"
           decoding="async"
+          onError={(e) => {
+            const target = e.currentTarget;
+            if (!target.src.endsWith('/media/placeholder-preview.svg')) {
+              target.src = '/media/placeholder-preview.svg';
+            }
+          }}
           className={cn(
             'h-full w-full object-cover object-top',
             'transition-transform duration-500 ease-out',

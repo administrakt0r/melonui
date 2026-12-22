@@ -14,6 +14,7 @@
     "generate:mcp-catalog": "bun run scripts/generate-mcp-catalog.ts",
     "generate:ops": "bun run scripts/generate-ops-manifest.ts",
     "generate:og": "bun run scripts/generate-og-images.tsx",
+    "generate:previews": "bun run scripts/capture-previews.mjs",
     "generate:shadcn-registry": "bun run scripts/generate-shadcn-registry.ts",
     "prepare": "husky"
   },

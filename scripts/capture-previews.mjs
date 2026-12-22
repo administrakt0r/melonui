@@ -21,6 +21,7 @@ const OUT_ROOT = path.join(ROOT, 'public/previews/generated');
 const CHROME_PATH = process.env.CHROME_PATH || '/usr/bin/google-chrome';
 const CONCURRENCY = Number(process.env.PREVIEW_CONCURRENCY || '4');
 const FORCE = process.argv.includes('--force');
+const ONLY_SMALL = process.argv.includes('--only-small');
 
 const MIME = {
   '.html': 'text/html; charset=utf-8',
@@ -172,24 +173,50 @@ async function captureJob(cdp, baseUrl, job) {
   const targetUrl = `${baseUrl}/preview/${job.type}/${job.slug}`;
   await cdp.send('Page.navigate', { url: targetUrl });
 
-  // Wait for #preview-root to mount and images/fonts to settle (max 5s)
-  const deadline = Date.now() + 5000;
+  // Wait for #preview-root to mount non-empty content and fonts to settle (max 8s)
+  const deadline = Date.now() + 8000;
   while (Date.now() < deadline) {
     const check = await cdp.send('Runtime.evaluate', {
-      expression: `Boolean(document.getElementById('preview-root')) && document.fonts.status === 'loaded'`,
+      expression: `(() => {
+        const el = document.getElementById('preview-root');
+        if (!el || el.children.length === 0) return false;
+        const rect = el.firstElementChild.getBoundingClientRect();
+        return rect.height > 8 && document.fonts.status === 'loaded';
+      })()`,
       returnByValue: true,
     });
     if (check?.result?.value) break;
-    await Bun.sleep(100);
+    await Bun.sleep(150);
   }
-  await Bun.sleep(job.waitMs);
+  // Wait a moment for Motion/React entrance animations, then finish CSS/Motion states
+  await Bun.sleep(ONLY_SMALL ? 1000 : job.waitMs);
+  await cdp.send('Runtime.evaluate', {
+    expression: `(() => {
+      document.getAnimations({ subtree: true }).forEach((a) => {
+        try { if (a.playState === 'running' && a.effect?.getComputedTiming?.().iterations === 1) a.finish(); } catch {}
+      });
+      const root = document.getElementById('preview-root');
+      if (root) {
+        root.querySelectorAll('[style]').forEach((el) => {
+          const st = el.style;
+          if (st.opacity !== '' && parseFloat(st.opacity) < 0.99) {
+            st.opacity = '1';
+          }
+          if (st.filter && st.filter.includes('blur')) {
+            st.filter = 'none';
+          }
+        });
+      }
+    })()`,
+  });
+  await Bun.sleep(150);
 
   const shot = await cdp.send('Page.captureScreenshot', { format: 'png' });
   const pngBuffer = Buffer.from(shot.data, 'base64');
   const outWidth = job.type === 'animated' ? 640 : 800;
   const webpBuffer = await sharp(pngBuffer)
     .resize({ width: outWidth, withoutEnlargement: true })
-    .webp({ quality: 80 })
+    .webp({ quality: 82 })
     .toBuffer();
 
   await mkdir(path.dirname(job.out), { recursive: true });
@@ -198,7 +225,21 @@ async function captureJob(cdp, baseUrl, job) {
 
 async function main() {
   const allJobs = buildJobs();
-  const jobs = FORCE ? allJobs : allJobs.filter((j) => !existsSync(j.out));
+  let jobs = allJobs;
+  if (ONLY_SMALL) {
+    const filtered = [];
+    for (const j of allJobs) {
+      if (!existsSync(j.out)) {
+        filtered.push(j);
+        continue;
+      }
+      const s = await stat(j.out);
+      if (s.size < 1200 || j.type === 'template') filtered.push(j);
+    }
+    jobs = filtered;
+  } else if (!FORCE) {
+    jobs = allJobs.filter((j) => !existsSync(j.out));
+  }
   console.log(`Total preview targets: ${allJobs.length}, to capture: ${jobs.length}`);
   if (jobs.length === 0) return;
 
@@ -214,6 +255,9 @@ async function main() {
       '--disable-setuid-sandbox',
       '--disable-dev-shm-usage',
       '--disable-gpu',
+      '--disable-background-timer-throttling',
+      '--disable-renderer-backgrounding',
+      '--disable-backgrounding-occluded-windows',
       '--hide-scrollbars',
       `--remote-debugging-port=${debugPort}`,
       '--window-size=1280,720',
