@@ -21,7 +21,7 @@ export default function Hero5Demo() {
         primaryCtaHref="#"
         secondaryCtaText="Begin Now"
         secondaryCtaHref="#"
-        backgroundImage="/media/placeholder-preview.svg"
+        backgroundImage="/media/hero/hero-35.webp"
         trustedTitle="Trusted By Leading Brands"
         trustedBrands={[
           { name: 'Google' },

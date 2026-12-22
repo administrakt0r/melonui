@@ -29,7 +29,7 @@ export default function Hero32({
         </>
     ),
     primaryActionText = "Book a demo",
-    backgroundImage = "/media/placeholder-preview.svg",
+    backgroundImage = "/media/hero/hero-32.webp",
 }: Hero32Props) {
     // Nav: single element, drops in from top with blur
     const navVariants: Variants = {

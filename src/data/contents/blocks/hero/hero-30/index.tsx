@@ -36,7 +36,7 @@ export default function Hero30({
   ],
   primaryActionText = 'Discover More',
   secondaryActionText = 'Watch Demo',
-  backgroundImage = '/media/placeholder-preview.svg',
+  backgroundImage = '/media/hero/hero-41.webp',
 }: Hero30Props) {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const navItems = ['Journey', 'Our Story', 'What We Offer', 'Connect'];

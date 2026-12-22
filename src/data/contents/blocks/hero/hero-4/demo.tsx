@@ -24,7 +24,7 @@ export default function Hero4Demo() {
         primaryCtaHref="#"
         secondaryCtaText="Watch Demo"
         secondaryCtaHref="#"
-        backgroundImage="/media/placeholder-preview.svg"
+        backgroundImage="/media/hero/hero-34.webp"
       />
     </div>
   );

@@ -19,7 +19,7 @@ export default function Hero27({
   subtitle = "Elevate the way people interact with your brand. Launch and scale experiential with Way.",
   primaryActionText = "Book Tickets",
   secondaryActionText = "Our Exhibitions",
-  backgroundImage = "/media/placeholder-preview.svg",
+  backgroundImage = "/media/hero/hero-38.webp",
 }: Hero27Props) {
   const [activeTab, setActiveTab] = useState("Home");
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);

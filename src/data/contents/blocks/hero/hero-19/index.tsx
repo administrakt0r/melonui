@@ -112,7 +112,7 @@ export default function Hero19({
   bookingLabel = 'Book Demo',
   bookingHref = '#',
   scrollLabel = 'Scroll to Explore',
-  backgroundImage = '/media/placeholder-preview.svg',
+  backgroundImage = '/media/hero/scene-6.webp',
 }: Hero19Props) {
   return (
     <section className="relative isolate min-h-screen overflow-hidden font-sans text-white antialiased">

@@ -107,7 +107,7 @@ export default function Hero37() {
         className="pointer-events-none absolute inset-0 z-0 will-change-transform select-none"
       >
         <img
-          src="/media/placeholder-preview.svg"
+          src="/media/hero/hero-37.webp"
           alt="Dramatic red-orange glow wave background"
           className="h-full w-full object-cover"
         />

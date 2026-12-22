@@ -22,7 +22,7 @@ export default function Hero31({
     subtitle = "MelonUI empowers teams to build, scale, and transform with technology that drives real results.",
     ctaText = "Request a Demo",
     trustedByText = "TRUSTED BY AMBITIOUS TEAMS",
-    backgroundImage = "/media/placeholder-preview.svg",
+    backgroundImage = "/media/hero/hero-31.webp",
 }: Hero31Props) {
     // Nav: slides down from top, soft spring
     const navContainerVariants: Variants = {

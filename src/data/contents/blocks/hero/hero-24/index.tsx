@@ -108,7 +108,7 @@ export default function Hero24({
   videoHref = '#',
   loginLabel = 'Login',
   loginHref = '#',
-  backgroundImage = '/media/placeholder-preview.svg',
+  backgroundImage = '/media/hero/hero-35.webp',
 }: Hero24Props) {
   return (
     <section className="relative isolate min-h-screen overflow-hidden bg-sky-200 font-sans text-slate-900 antialiased">

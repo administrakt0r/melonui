@@ -146,7 +146,7 @@ export default function Hero15({
   signupHref = '#',
   trustedEyebrow = 'Trusted By Leading Brands',
   trustedBrands = trustedBrandsDefault,
-  backgroundImage = '/media/placeholder-preview.svg',
+  backgroundImage = '/media/hero/scene-2.webp',
 }: Hero15Props) {
   return (
     <section className="relative isolate flex min-h-screen w-full overflow-hidden bg-neutral-950 px-1.5 py-1.5 text-white antialiased">

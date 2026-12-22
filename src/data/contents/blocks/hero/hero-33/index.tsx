@@ -34,7 +34,7 @@ export default function Hero33({
       description: 'Marvel at the world from\nnew heights',
     },
   ],
-  backgroundImage = '/media/placeholder-preview.svg',
+  backgroundImage = '/media/hero/hero-33.webp',
 }: Hero33Props) {
   // Nav: quick fade+blur slide
   const navVariants: Variants = {

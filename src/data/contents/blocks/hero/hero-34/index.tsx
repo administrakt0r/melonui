@@ -80,7 +80,7 @@ export default function Hero34() {
     <div className="relative min-h-screen w-full overflow-hidden font-sans antialiased selection:bg-green-200 selection:text-green-900">
       <div className="pointer-events-none absolute inset-0 z-0 overflow-hidden">
         <img
-          src="/media/placeholder-preview.svg"
+          src="/media/hero/hero-34.webp"
           alt="Nature landscape"
           className="h-full w-full object-cover"
         />

@@ -103,7 +103,9 @@ export const blocks: BlockItem[] = Object.entries(mdxFiles)
   })
   .filter((item): item is BlockItem => item !== null)
   .sort((a, b) => {
-    // Featured first, then alphabetically
+    // New items first, then featured, then newest/alphabetical
+    if (a.isNew && !b.isNew) return -1;
+    if (!a.isNew && b.isNew) return 1;
     if (a.featured && !b.featured) return -1;
     if (!a.featured && b.featured) return 1;
     // Coming soon last

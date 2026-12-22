@@ -67,7 +67,7 @@ export default function Hero38() {
         className="pointer-events-none absolute inset-0 z-0 will-change-transform select-none"
       >
         <img
-          src="/media/placeholder-preview.svg"
+          src="/media/hero/hero-38.webp"
           alt="Astronaut looking at a glowing planet"
           className="h-full w-full translate-y-20 object-cover object-bottom"
         />

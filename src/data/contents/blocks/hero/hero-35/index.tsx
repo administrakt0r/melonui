@@ -59,7 +59,7 @@ export default function Hero35() {
       {/* Background Image */}
       <div className="absolute inset-0 z-0">
         <img
-          src="/media/placeholder-preview.svg"
+          src="/media/hero/hero-35.webp"
           alt="Magical landscape"
           className="h-full w-full object-cover"
         />

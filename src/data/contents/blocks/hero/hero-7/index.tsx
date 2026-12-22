@@ -107,7 +107,7 @@ export function Hero7({
   secondaryCtaText = "Start Journey",
   secondaryCtaHref = "#",
   scrollText = "Scroll to Discover",
-  backgroundImage = "/media/placeholder-preview.svg",
+  backgroundImage = "/media/hero/hero-37.webp",
 }: Hero7Props) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 

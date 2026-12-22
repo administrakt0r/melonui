@@ -88,7 +88,7 @@ export default function Hero39() {
         className="pointer-events-none absolute inset-0 z-0 will-change-transform select-none"
       >
         <img
-          src="/media/placeholder-preview.svg"
+          src="/media/hero/hero-39.webp"
           alt="Peaceful nature landscape painting"
           className="h-full w-full object-cover object-bottom"
         />

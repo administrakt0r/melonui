@@ -112,7 +112,7 @@ export default function Hero25({
   signupLabel = 'Sign up',
   signupHref = '#',
   socialProofText = 'Trusted by over 20k users',
-  backgroundImage = '/media/placeholder-preview.svg',
+  backgroundImage = '/media/hero/hero-36.webp',
 }: Hero25Props) {
   return (
     <section className="relative isolate min-h-screen overflow-hidden bg-zinc-100 font-sans antialiased">

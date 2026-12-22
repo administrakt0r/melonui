@@ -221,8 +221,8 @@ export default function Hero21({
   previewLabel = 'MelonUI Studio',
   trustLabelLine1 = 'Trusted by UK based',
   trustLabelLine2 = 'SMEs, Accountants',
-  backgroundImage = '/media/placeholder-preview.svg',
-  previewImage = '/media/placeholder-preview.svg',
+  backgroundImage = '/media/hero/hero-32.webp',
+  previewImage = '/media/hero/hero-35.webp',
 }: Hero21Props) {
   return (
     <section className="relative isolate min-h-screen overflow-hidden bg-stone-100 font-sans text-emerald-950 antialiased">

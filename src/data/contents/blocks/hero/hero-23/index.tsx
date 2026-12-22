@@ -127,7 +127,7 @@ export default function Hero23({
   quote = '"The peaceful setting, the pristine court, the clear mind it gives me- Serenity Court is my escape and my edge."',
   quoteAuthor = '-ALEX R, MEMBERSHIP PLAYER',
   scrollLabel = 'Scroll to Discover',
-  backgroundImage = '/media/placeholder-preview.svg',
+  backgroundImage = '/media/hero/hero-34.webp',
 }: Hero23Props) {
   return (
     <section className="relative isolate min-h-screen overflow-hidden bg-emerald-950 font-sans text-white antialiased">

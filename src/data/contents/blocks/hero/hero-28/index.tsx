@@ -34,7 +34,7 @@ export default function Hero28({
   primaryActionText = "Book a call",
   secondaryActionText = "Learn more",
   socialProofText = "200+ Brands Scaled",
-  backgroundImage = "/media/placeholder-preview.svg",
+  backgroundImage = "/media/hero/hero-39.webp",
 }: Hero28Props) {
   const [activeNav, setActiveNav] = useState("Products");
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);

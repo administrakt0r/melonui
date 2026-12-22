@@ -27,7 +27,7 @@ const defaultNavItems: Hero11NavItem[] = [
   { label: 'Contact', href: '#' },
 ];
 
-const defaultBackground = '/media/placeholder-preview.svg';
+const defaultBackground = '/media/hero/hero-41.webp';
 
 const headerVariants: Variants = {
   hidden: { opacity: 0, y: -16, filter: 'blur(8px)' },

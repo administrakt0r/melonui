@@ -50,7 +50,7 @@ export default function Hero4({
     secondaryCtaLabel = 'Watch Demo',
     secondaryCtaHref = '#',
     achievementText = "We've completed over 100+ landmark projects",
-    backgroundImage = '/media/placeholder-preview.svg',
+    backgroundImage = '/media/hero/hero-43.webp',
 }: Hero4Props) {
 
     const line1Words = headingLine1.split(' ');

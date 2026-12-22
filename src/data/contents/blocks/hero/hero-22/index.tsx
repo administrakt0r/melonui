@@ -134,7 +134,7 @@ export default function Hero22({
   signupLabel = 'Get Started',
   signupHref = '#',
   features = featuresDefault,
-  backgroundImage = '/media/placeholder-preview.svg',
+  backgroundImage = '/media/hero/hero-33.webp',
 }: Hero22Props) {
   return (
     <section className="relative isolate min-h-screen overflow-hidden bg-stone-50 font-sans text-emerald-950 antialiased">

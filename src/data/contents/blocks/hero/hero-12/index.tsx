@@ -68,7 +68,7 @@ export default function Hero3({
                 transition={{ duration: 2.8, ease: [0.25, 0.1, 0.25, 1] }}
             >
                 <img
-                    src="/media/placeholder-preview.svg"
+                    src="/media/hero/hero-42.webp"
                     alt="Hero background"
                     className="absolute inset-0 h-full w-full object-cover object-center"
                 />

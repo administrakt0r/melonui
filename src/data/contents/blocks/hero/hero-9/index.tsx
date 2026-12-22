@@ -53,7 +53,7 @@ const defaultAvatars: Hero9Avatar[] = [
   },
 ];
 
-const defaultBackground = '/media/placeholder-preview.svg';
+const defaultBackground = '/media/hero/hero-39.webp';
 
 const headerVariants: Variants = {
   hidden: { opacity: 0, y: -18, filter: 'blur(8px)' },

@@ -90,7 +90,7 @@ export function Hero2({
             <div className="absolute inset-0 z-0">
                 <img
                     src={
-                    "/media/placeholder-preview.svg"
+                    "/media/hero/hero-32.webp"
                     }
                     alt="Background"
                     className="absolute inset-0 h-full w-full object-cover object-right md:object-center opacity-100"

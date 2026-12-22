@@ -30,7 +30,7 @@ const defaultNavItems: Hero10NavItem[] = [
   { label: 'FAQs', href: '#' },
 ];
 
-const defaultBackground = '/media/placeholder-preview.svg';
+const defaultBackground = '/media/hero/hero-40.webp';
 
 const headerVariants: Variants = {
   hidden: { opacity: 0, y: -16, filter: 'blur(8px)' },

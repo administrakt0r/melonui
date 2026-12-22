@@ -22,6 +22,7 @@ const CHROME_PATH = process.env.CHROME_PATH || '/usr/bin/google-chrome';
 const CONCURRENCY = Number(process.env.PREVIEW_CONCURRENCY || '4');
 const FORCE = process.argv.includes('--force');
 const ONLY_SMALL = process.argv.includes('--only-small');
+const ONLY_HERO = process.argv.includes('--only-hero');
 
 const MIME = {
   '.html': 'text/html; charset=utf-8',
@@ -226,7 +227,9 @@ async function captureJob(cdp, baseUrl, job) {
 async function main() {
   const allJobs = buildJobs();
   let jobs = allJobs;
-  if (ONLY_SMALL) {
+  if (ONLY_HERO) {
+    jobs = allJobs.filter((j) => j.type === 'block' && j.slug.startsWith('hero-'));
+  } else if (ONLY_SMALL) {
     const filtered = [];
     for (const j of allJobs) {
       if (!existsSync(j.out)) {

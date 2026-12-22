@@ -112,7 +112,7 @@ export default function Hero40() {
         className="pointer-events-none absolute inset-0 z-0 will-change-transform select-none"
       >
         <img
-          src="/media/placeholder-preview.svg"
+          src="/media/hero/hero-40.webp"
           alt="Background"
           className="absolute inset-0 h-full w-full object-cover"
         />

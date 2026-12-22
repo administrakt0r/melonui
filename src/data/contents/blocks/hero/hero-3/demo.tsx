@@ -29,7 +29,7 @@ export default function Hero3Demo() {
         primaryCtaHref="#"
         secondaryCtaText="Request Access"
         secondaryCtaHref="#"
-        backgroundImage="/media/placeholder-preview.svg"
+        backgroundImage="/media/hero/hero-33.webp"
         stats={customStats}
         scrollText="Scroll to Discover"
         scrollHref="#"
