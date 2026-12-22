@@ -1,6 +1,7 @@
 import { memo } from 'react';
 import type { BlockItem } from '@/data/blocks';
 import { cn } from '@/lib/utils';
+import { NewBadge } from '@/components/ui/new-badge';
 
 // ─── Types ────────────────────────────────────────────────────────────────────
 
@@ -40,6 +41,9 @@ export const BlockImageCard = memo(function BlockImageCard({
     >
       {/* Image */}
       <div className="relative aspect-video w-full overflow-hidden">
+        {block.isNew && (
+          <NewBadge className="absolute top-3 left-3 z-10 shadow-sm backdrop-blur-sm" />
+        )}
         <img
           src={imageUrl}
           alt={block.name}

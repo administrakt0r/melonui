@@ -12,6 +12,7 @@ import { ArrowRight01Icon } from '@/lib/hugeicons';
 import { registry, type RegistryItem } from '@/data/animated-components-registry';
 import { uiCategories, uiRegistry } from '@/data/components-registry';
 import { blockCategories } from '@/data/block-metadata';
+import { blocks, type BlockItem } from '@/data/blocks';
 import { dashboards, type DashboardItem } from '@/data/dashboards';
 import { templates } from '@/data/templates';
 
@@ -20,6 +21,7 @@ import { RegistryCard } from '@/components/registry/registry-card';
 import { TalentPopup } from '@/components/landing/talent-popup';
 import { DashboardCard } from '@/components/registry/dashboard-card';
 import { ComponentCategoryCard } from '@/components/registry/component-category-card';
+import { NewBadge } from '@/components/ui/new-badge';
 
 // Modals
 const ComponentModal = lazy(() =>
@@ -39,6 +41,7 @@ interface CategoryRowProps {
   id: string;
   title: string;
   viewAllUrl: string;
+  badge?: React.ReactNode;
   children: React.ReactNode;
 }
 
@@ -46,15 +49,19 @@ function CategoryRow({
   id,
   title,
   viewAllUrl,
+  badge,
   children,
 }: CategoryRowProps) {
   return (
     <section id={id} className="flex flex-col gap-4 px-4 md:px-6 lg:px-8">
       {/* Row Header: Section title on the left, View all button on the right */}
       <div className="flex items-center justify-between">
-        <h2 className="text-xl md:text-2xl font-semibold tracking-tight text-foreground">
-          {title}
-        </h2>
+        <div className="flex items-center gap-2.5">
+          <h2 className="text-xl md:text-2xl font-semibold tracking-tight text-foreground">
+            {title}
+          </h2>
+          {badge}
+        </div>
 
         <Link
           to={viewAllUrl}
@@ -111,6 +118,41 @@ export default function HomePage() {
     },
   });
 
+  const latestItems = [
+    ...registry
+      .filter((item) => item.isNew)
+      .map((item) => ({
+        kind: 'animated' as const,
+        slug: item.slug,
+        publishedAt: item.publishedAt ?? '',
+        item,
+      })),
+    ...blocks
+      .filter((item) => item.isNew)
+      .map((item) => ({
+        kind: 'block' as const,
+        slug: item.slug,
+        publishedAt: item.publishedAt ?? '',
+        item,
+      })),
+    ...dashboards
+      .filter((item) => item.isNew)
+      .map((item) => ({
+        kind: 'dashboard' as const,
+        slug: item.slug,
+        publishedAt: item.publishedAt ?? '',
+        item,
+      })),
+  ].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
+
+  const heroBlocks: BlockItem[] = blocks
+    .filter((item) => item.category.toLowerCase() === 'hero')
+    .sort((a, b) => {
+      if (a.isNew && !b.isNew) return -1;
+      if (!a.isNew && b.isNew) return 1;
+      return (b.componentNumber ?? 0) - (a.componentNumber ?? 0);
+    });
+
   return (
     <>
       <SEOHead
@@ -124,9 +166,74 @@ export default function HomePage() {
         MelonUI - High-Quality React Components Registry
       </h1>
 
-      <div className="flex flex-1 flex-col gap-4 pt-4">
+      <div className="flex flex-1 flex-col gap-6 pt-4">
 
-        {/* 1. Animated Components Row */}
+        {/* 1. Latest Components Row */}
+        {latestItems.length > 0 && (
+          <CategoryRow
+            id="latest-components"
+            title="Latest Components"
+            viewAllUrl="/animated-components"
+            badge={<NewBadge label={`${latestItems.length} New`} />}
+          >
+            {latestItems.map((entry) => (
+              <div
+                key={`${entry.kind}-${entry.slug}`}
+                className="w-[300px] sm:w-[380px] lg:w-[420px] shrink-0 snap-start"
+              >
+                {entry.kind === 'animated' ? (
+                  <RegistryCard
+                    item={entry.item}
+                    onClick={(clickedItem) => setSelectedItem(clickedItem)}
+                  />
+                ) : (
+                  <DashboardCard
+                    item={entry.item}
+                    trackType={entry.kind === 'block' ? 'block' : 'dashboard'}
+                    onClick={(clicked) => {
+                      if (!clicked.comingSoon) {
+                        navigate(
+                          entry.kind === 'block'
+                            ? `/block/${clicked.slug}`
+                            : `/dashboard/${clicked.slug}`,
+                        );
+                      }
+                    }}
+                  />
+                )}
+              </div>
+            ))}
+          </CategoryRow>
+        )}
+
+        {/* 2. Hero Components Row */}
+        {heroBlocks.length > 0 && (
+          <CategoryRow
+            id="hero-components"
+            title="Hero Components"
+            viewAllUrl="/blocks/hero"
+            badge={heroBlocks.some((b) => b.isNew) ? <NewBadge /> : undefined}
+          >
+            {heroBlocks.slice(0, 14).map((item) => (
+              <div
+                key={item.slug}
+                className="w-[320px] sm:w-[420px] lg:w-[460px] shrink-0 snap-start"
+              >
+                <DashboardCard
+                  item={item}
+                  trackType="block"
+                  onClick={(clicked) => {
+                    if (!clicked.comingSoon) {
+                      navigate(`/block/${clicked.slug}`);
+                    }
+                  }}
+                />
+              </div>
+            ))}
+          </CategoryRow>
+        )}
+
+        {/* 3. Animated Components Row */}
         <CategoryRow
           id="animated-components"
           title="Animated Components"
@@ -185,8 +292,11 @@ export default function HomePage() {
               )}
             >
               <div className="relative z-10 flex items-center justify-between gap-4 px-2 pt-2 pb-3">
-                <span className="min-w-0 text-foreground truncate text-base leading-tight font-medium">
-                  {cat.label}
+                <span className="flex min-w-0 items-center gap-2">
+                  <span className="min-w-0 text-foreground truncate text-base leading-tight font-medium">
+                    {cat.label}
+                  </span>
+                  {cat.hasNew && <NewBadge />}
                 </span>
                 <span className="shrink-0 text-muted-foreground text-xs capitalize whitespace-nowrap">
                   {cat.count} {cat.count === 1 ? 'block' : 'blocks'}

@@ -6,8 +6,8 @@ export const opsMetadata = {
   publicProductName: 'MelonUI',
   packageVersion: "0.0.0",
   branch: "main",
-  commitSha: "f3ea5d6b725071bcb3c760a8be7c77e9ed3c669f",
-  shortSha: "f3ea5d6",
-  committedAt: "2026-12-23T00:10:55+01:00",
-  generatedAt: "2026-12-23T00:10:55+01:00",
+  commitSha: "ca8a6965217b6602ce91defc8ccc26d27068a018",
+  shortSha: "ca8a696",
+  committedAt: "2026-12-23T00:20:50+01:00",
+  generatedAt: "2026-12-23T00:20:50+01:00",
 } as const;

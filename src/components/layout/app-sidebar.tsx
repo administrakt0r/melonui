@@ -64,9 +64,14 @@ import {
 } from '@hugeicons/core-free-icons';
 
 // ─── Imports: data registries (used to build nav category lists) ──────────────
-import { allAnimatedCategories } from '@/data/animated-components-metadata';
+import {
+  allAnimatedCategories,
+  newAnimatedCategories,
+} from '@/data/animated-components-metadata';
 import { uiCategories } from '@/data/components-categories';
 import { blockCategories } from '@/data/block-metadata';
+import { hasNewDashboards } from '@/data/dashboard-metadata';
+import { NewBadge } from '@/components/ui/new-badge';
 
 // ─── Imports: routing ────────────────────────────────────────────────────────
 import { Link, useLocation } from 'react-router-dom';
@@ -144,18 +149,21 @@ const ExploreCollapsibleItem = memo(function ExploreCollapsibleItem({
   isAnyChildActive,
   defaultOpen = false,
   icon,
+  hasNew = false,
 }: {
   /** Section label shown in the trigger row */
   title: string;
   /** Optional: clicking the label itself navigates here (not the toggle) */
   titleUrl?: string;
   /** Sub-items rendered inside the collapsible */
-  items: { title: string; url: string; isActive: boolean }[];
+  items: { title: string; url: string; isActive: boolean; hasNew?: boolean }[];
   /** Whether any child is currently active — keeps the section open */
   isAnyChildActive: boolean;
   /** Start expanded by default */
   defaultOpen?: boolean;
   icon?: IconSvgElement;
+  /** Shows a green "New" badge when this group contains newly published items */
+  hasNew?: boolean;
 }) {
   // When there are no sub-items, render a plain flat link row — no collapsible,
   // no chevron, no CollapsibleContent — so clicking causes zero layout shift.
@@ -170,14 +178,17 @@ const ExploreCollapsibleItem = memo(function ExploreCollapsibleItem({
         >
           <Link
             to={titleUrl ?? '#'}
-            className="flex items-center gap-2 text-sm"
+            className="flex w-full items-center justify-between gap-2 text-sm"
           >
-            <HugeiconsIcon
-              icon={icon || GridIcon}
-              size={18}
-              className="text-muted-foreground shrink-0"
-            />
-            {title}
+            <span className="flex items-center gap-2">
+              <HugeiconsIcon
+                icon={icon || GridIcon}
+                size={18}
+                className="text-muted-foreground shrink-0"
+              />
+              {title}
+            </span>
+            {hasNew && <NewBadge className="px-1.5 py-0.5 text-[9px]" />}
           </Link>
         </SidebarMenuButton>
       </SidebarMenuItem>
@@ -214,6 +225,7 @@ const ExploreCollapsibleItem = memo(function ExploreCollapsibleItem({
               ) : (
                 title
               )}
+              {hasNew && <NewBadge className="px-1.5 py-0.5 text-[9px]" />}
             </span>
             {/* Right: down-chevron rotates 90° when collapsed via CSS group trick */}
             <HugeiconsIcon
@@ -237,9 +249,12 @@ const ExploreCollapsibleItem = memo(function ExploreCollapsibleItem({
                 >
                   <Link
                     to={item.url}
-                    className="text-muted-foreground hover:text-foreground mb-0.5 text-xs"
+                    className="text-muted-foreground hover:text-foreground mb-0.5 flex w-full items-center justify-between gap-2 text-xs"
                   >
-                    {item.title}
+                    <span className="truncate">{item.title}</span>
+                    {item.hasNew && (
+                      <NewBadge className="px-1.5 py-0 text-[9px]" />
+                    )}
                   </Link>
                 </SidebarMenuButton>
               </SidebarMenuItem>
@@ -366,6 +381,7 @@ export function AppSidebar() {
         url: `/animated-components/category/${category}`,
         isActive:
           location.pathname === `/animated-components/category/${category}`,
+        hasNew: newAnimatedCategories.has(category.toLowerCase()),
       })),
     [location.pathname],
   );
@@ -388,6 +404,7 @@ export function AppSidebar() {
         title: cat.label,
         url: `/blocks/${cat.slug}`,
         isActive: location.pathname === `/blocks/${cat.slug}`,
+        hasNew: Boolean(cat.hasNew),
       })),
     [location.pathname],
   );
@@ -496,6 +513,7 @@ export function AppSidebar() {
               titleUrl="/animated-components"
               icon={SparklesIcon}
               items={componentCategories}
+              hasNew={newAnimatedCategories.size > 0}
               isAnyChildActive={location.pathname.startsWith(
                 '/animated-components',
               )}
@@ -515,6 +533,7 @@ export function AppSidebar() {
               titleUrl="/blocks"
               icon={CubeIcon}
               items={blockNavCategories}
+              hasNew={blockNavCategories.some((c) => c.hasNew)}
               isAnyChildActive={location.pathname.startsWith('/blocks')}
             />
             {/* Dashboards — live; links directly to /dashboards */}
@@ -523,6 +542,7 @@ export function AppSidebar() {
               titleUrl="/dashboards"
               icon={DashboardSquare01Icon}
               items={[]}
+              hasNew={hasNewDashboards}
               isAnyChildActive={location.pathname.startsWith('/dashboard')}
             />
             {/* Templates — live; links directly to /templates */}
@@ -552,46 +572,48 @@ export function AppSidebar() {
           that use `group` + their own data-state (e.g. data-state="expanded"),
           which silently breaks the selector. Naming the group prevents that.
         */}
-        {/* ── Our other free apps — pinned above Legal ── */}
-        <div className="border-primary bg-primary/20 shadow-primary/30 mt-auto mb-2 rounded-lg border px-2 pt-1.5 pb-1 shadow-[0_0_18px_-2px]">
-          <span className="text-xs font-semibold text-lime-700 dark:text-primary">
-            Our free apps
-          </span>
-          <div className="mt-1 flex flex-col">
-            {products.map((p) => (
-              <a
-                key={p.name}
-                href={p.href}
-                target="_blank"
-                rel="noreferrer"
-                className="hover:bg-primary/25 -mx-1 flex items-center gap-2.5 rounded-md px-1 py-1 transition-colors"
-              >
-                <img
-                  src={p.logo}
-                  alt=""
-                  width={24}
-                  height={24}
-                  className="size-6 shrink-0 rounded-md"
-                />
-                <span className="flex min-w-0 flex-col">
-                  <span className="text-sidebar-foreground text-[13px] leading-tight font-medium">
-                    {p.name}
+        {/* ── Our other free apps — only rendered if products exist ── */}
+        {products.length > 0 && (
+          <div className="border-primary bg-primary/20 shadow-primary/30 mt-auto mb-2 rounded-lg border px-2 pt-1.5 pb-1 shadow-[0_0_18px_-2px]">
+            <span className="text-xs font-semibold text-lime-700 dark:text-primary">
+              Our free apps
+            </span>
+            <div className="mt-1 flex flex-col">
+              {products.map((p) => (
+                <a
+                  key={p.name}
+                  href={p.href}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="hover:bg-primary/25 -mx-1 flex items-center gap-2.5 rounded-md px-1 py-1 transition-colors"
+                >
+                  <img
+                    src={p.logo}
+                    alt=""
+                    width={24}
+                    height={24}
+                    className="size-6 shrink-0 rounded-md"
+                  />
+                  <span className="flex min-w-0 flex-col">
+                    <span className="text-sidebar-foreground text-[13px] leading-tight font-medium">
+                      {p.name}
+                    </span>
+                    <span className="text-muted-foreground truncate text-[11px] leading-tight">
+                      {p.short}
+                    </span>
                   </span>
-                  <span className="text-muted-foreground truncate text-[11px] leading-tight">
-                    {p.short}
-                  </span>
-                </span>
-                <HugeiconsIcon
-                  icon={ArrowUpRight01Icon}
-                  size={14}
-                  className="text-muted-foreground/60 ml-auto shrink-0"
-                />
-              </a>
-            ))}
+                  <HugeiconsIcon
+                    icon={ArrowUpRight01Icon}
+                    size={14}
+                    className="text-muted-foreground/60 ml-auto shrink-0"
+                  />
+                </a>
+              ))}
+            </div>
           </div>
-        </div>
+        )}
 
-        <Collapsible className="group/legal mb-2">
+        <Collapsible className={products.length > 0 ? 'group/legal mb-2' : 'group/legal mt-auto mb-2'}>
           <CollapsibleTrigger asChild>
             {/* Row matches the Figma footer: [shield] Legal  [>] */}
             <button

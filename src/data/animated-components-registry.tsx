@@ -26,6 +26,8 @@ export interface RegistryItem {
   hasVariants?: boolean;
   featured?: boolean;
   featuredOrder?: number;
+  isNew?: boolean;
+  publishedAt?: string;
   componentNumber?: number;
   inspiredByName?: string;
   inspiredByLink?: string;

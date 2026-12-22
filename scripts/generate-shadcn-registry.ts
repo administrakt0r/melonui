@@ -21,6 +21,7 @@ const BASE_COMPONENT_DIRECTORY = path.join(
   ROOT,
   'src/data/contents/components',
 );
+const BLOCKS_DIRECTORY = path.join(ROOT, 'src/data/contents/blocks');
 const VENDORED_REGISTRY_DIRECTORY = path.join(
   ROOT,
   'vendor/upstream-registry/r',
@@ -247,6 +248,77 @@ export async function loadVendoredRegistryItems(
   return items;
 }
 
+async function buildLocalBlockItems() {
+  const items: RawRegistryItem[] = [];
+  let categories: string[];
+  try {
+    categories = await readdir(BLOCKS_DIRECTORY);
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code === 'ENOENT') return [];
+    throw error;
+  }
+
+  for (const cat of categories.sort()) {
+    const catDir = path.join(BLOCKS_DIRECTORY, cat);
+    let entries;
+    try {
+      entries = await readdir(catDir, { withFileTypes: true });
+    } catch {
+      continue;
+    }
+
+    for (const entry of entries.filter((e) => e.isDirectory()).sort((a, b) => a.name.localeCompare(b.name))) {
+      const blockDir = path.join(catDir, entry.name);
+      const mdxPath = path.join(blockDir, `${entry.name}.mdx`);
+      const indexPath = path.join(blockDir, 'index.tsx');
+      let mdxRaw: string;
+      let indexSource: string;
+      try {
+        [mdxRaw, indexSource] = await Promise.all([
+          readFile(mdxPath, 'utf8'),
+          readFile(indexPath, 'utf8'),
+        ]);
+      } catch {
+        continue;
+      }
+
+      const data = matter(mdxRaw).data as {
+        title?: string;
+        slug?: string;
+        description?: string;
+        isNew?: boolean;
+        localRegistry?: boolean;
+      };
+
+      if (!data.slug || (!data.isNew && !data.localRegistry)) {
+        continue;
+      }
+
+      const registryDependencies = registryDependenciesFromSource(indexSource);
+      items.push(
+        transformRegistryItem({
+          $schema: 'https://ui.shadcn.com/schema/registry-item.json',
+          name: data.slug,
+          type: 'registry:block',
+          title: data.title ?? data.slug,
+          description: data.description ?? `${BRAND_NAME} block: ${data.slug}.`,
+          dependencies: dependenciesFromSource(indexSource),
+          ...(registryDependencies.length ? { registryDependencies } : {}),
+          files: [
+            {
+              path: `components/melonui/${data.slug}.tsx`,
+              type: 'registry:component',
+              content: indexSource,
+            },
+          ],
+        }),
+      );
+    }
+  }
+
+  return items;
+}
+
 export async function generateShadcnRegistry(
   outputDirectory = OUTPUT_DIRECTORY,
   manifestPath = REGISTRY_MANIFEST_PATH,
@@ -256,14 +328,16 @@ export async function generateShadcnRegistry(
   }: { includeVendored?: boolean; vendorDirectory?: string } = {},
 ) {
   const localItems = await buildRegistryItems();
+  const localBlockItems = await buildLocalBlockItems();
+  const combinedLocal = [...localItems, ...localBlockItems];
   const vendoredItems = includeVendored
     ? await loadVendoredRegistryItems(
-        new Set(localItems.map((item) => item.name)),
+        new Set(combinedLocal.map((item) => item.name)),
         vendorDirectory,
       )
     : [];
   const items: Array<RegistryItem | RawRegistryItem> = [
-    ...localItems,
+    ...combinedLocal,
     ...vendoredItems,
   ];
 

@@ -20,6 +20,8 @@ export interface DashboardItem {
   dependencies?: string[];
   install?: string[];
   featured?: boolean;
+  isNew?: boolean;
+  publishedAt?: string;
   comingSoon?: boolean;
   componentNumber?: number;
   inspiredBy?: {

@@ -3,6 +3,7 @@ import type { KeyboardEvent } from "react";
 import type { RegistryItem } from "@/data/animated-components-registry";
 import { cn } from "@/lib/utils";
 import { trackEvent } from "@/lib/analytics";
+import { NewBadge } from "@/components/ui/new-badge";
 
 interface RegistryCardProps {
   item: RegistryItem;
@@ -162,8 +163,11 @@ export const RegistryCard = memo(function RegistryCard({ item, onClick, preloadV
       <div className="relative z-10 flex items-center justify-between pt-2 pb-3 px-2 gap-4">
         {/* Left: Title & Category */}
 
-        <span className="min-w-0 text-base font-medium text-foreground truncate leading-tight">
-          {item.name}
+        <span className="flex min-w-0 items-center gap-2">
+          <span className="min-w-0 text-base font-medium text-foreground truncate leading-tight">
+            {item.name}
+          </span>
+          {item.isNew && <NewBadge />}
         </span>
         <span className="shrink-0 text-sm text-muted-foreground capitalize whitespace-nowrap">
           {item.category.replace(/-/g, ' ')}

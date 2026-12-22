@@ -6,6 +6,7 @@ export interface BlockCategory {
   description: string;
   count: number;
   image?: string;
+  hasNew?: boolean;
 }
 
 type BlockMetadata = {
@@ -13,13 +14,15 @@ type BlockMetadata = {
   slug: string;
   category: string;
   image?: string;
+  isNew?: boolean;
+  publishedAt?: string;
 };
 
 const mdxFiles = import.meta.glob('./contents/blocks/**/*.mdx', {
   eager: true,
   // Frontmatter only (see mdxFrontmatter in vite.config.ts), so the compiled
   // MDX bodies stay out of the main bundle.
-  query: '?frontmatter=title,slug,category,image',
+  query: '?frontmatter=title,slug,category,image,isNew,publishedAt',
   import: 'frontmatter',
 });
 
@@ -53,6 +56,8 @@ export const blockMetadata: BlockMetadata[] = Object.values(mdxFiles)
       slug: frontmatter.slug,
       category: frontmatter.category || 'Uncategorized',
       image: frontmatter.image || undefined,
+      isNew: Boolean(frontmatter.isNew),
+      publishedAt: frontmatter.publishedAt || undefined,
     } satisfies BlockMetadata;
   })
   .filter((item): item is BlockMetadata => item !== null)
@@ -83,6 +88,7 @@ export const blockCategories: BlockCategory[] = (() => {
           meta?.description ??
           `${formatCategoryLabel(rawCategory)} block variants.`,
         count: items.length,
+        hasNew: items.some((item) => item.isNew),
         image: previewBlock
           ? (getBlockPreviewImageUrl(slug, previewBlock.slug) ??
             previewBlock.image)

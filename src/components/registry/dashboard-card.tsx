@@ -4,6 +4,7 @@ import type { BlockItem } from "@/data/blocks";
 import { cn } from "@/lib/utils";
 import { trackEvent } from "@/lib/analytics";
 import { ResilientImage } from "@/components/ui/resilient-image";
+import { NewBadge } from "@/components/ui/new-badge";
 
 interface DashboardCardProps {
   item: DashboardItem | BlockItem;
@@ -84,8 +85,11 @@ export function DashboardCard({ item, onClick, trackType = "dashboard" }: Dashbo
     >
       {/* Header */}
       <div className="relative z-10 flex items-center justify-between pt-2 pb-3 px-2 gap-4">
-        <span className="min-w-0 text-base font-medium text-foreground truncate leading-tight">
-          {item.name}
+        <span className="flex min-w-0 items-center gap-2">
+          <span className="min-w-0 text-base font-medium text-foreground truncate leading-tight">
+            {item.name}
+          </span>
+          {item.isNew && <NewBadge />}
         </span>
 
         <div className="flex items-center gap-4 shrink-0">

@@ -6594,6 +6594,22 @@ export const catalog: CatalogData = {
     },
     {
       "kind": "animated-components",
+      "slug": "command-status-pill",
+      "title": "Command Status Pill",
+      "description": "An interactive deployment status pill that expands smoothly with spring physics to show environment details, latency, and a copyable commit SHA.",
+      "category": "disclosure",
+      "image": "/previews/generated/animated/command-status-pill.webp",
+      "path": "src/data/contents/registry/command-status-pill.mdx",
+      "previewUrl": "https://melonui.pages.dev/animated-components/command-status-pill",
+      "registryUrl": "https://melonui.pages.dev/r/command-status-pill.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/command-status-pill.json",
+      "dependencies": [
+        "motion",
+        "lucide-react"
+      ]
+    },
+    {
+      "kind": "animated-components",
       "slug": "compose-email-card",
       "title": "Compose Email Card",
       "description": "Compact card interface for composing emails with recipient, subject, actions.",
@@ -8104,6 +8120,21 @@ export const catalog: CatalogData = {
       "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/split-to-edit.json",
       "dependencies": [
         "motion/react",
+        "lucide-react"
+      ]
+    },
+    {
+      "kind": "animated-components",
+      "slug": "spotlight-bento-card",
+      "title": "Spotlight Bento Card",
+      "description": "An interactive cursor-tracking spotlight bento card with radial emerald glow, metric badge, and crisp dark/light theming.",
+      "category": "cards",
+      "image": "/previews/generated/animated/spotlight-bento-card.webp",
+      "path": "src/data/contents/registry/spotlight-bento-card.mdx",
+      "previewUrl": "https://melonui.pages.dev/animated-components/spotlight-bento-card",
+      "registryUrl": "https://melonui.pages.dev/r/spotlight-bento-card.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/spotlight-bento-card.json",
+      "dependencies": [
         "lucide-react"
       ]
     },
@@ -10635,6 +10666,20 @@ export const catalog: CatalogData = {
       "previewUrl": "https://melonui.pages.dev/block/hero-43",
       "dependencies": [
         "framer-motion",
+        "lucide-react"
+      ]
+    },
+    {
+      "kind": "blocks",
+      "slug": "hero-44",
+      "title": "Hero 44 — Edge Registry Launch",
+      "description": "A high-contrast SaaS hero section with emerald mesh glow, copyable shadcn CLI command bar, dual CTAs, and live telemetry preview card.",
+      "category": "hero",
+      "image": "/previews/generated/blocks/hero-44.webp",
+      "path": "src/data/contents/blocks/hero/hero-44/hero-44.mdx",
+      "previewUrl": "https://melonui.pages.dev/block/hero-44",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/hero-44.json",
+      "dependencies": [
         "lucide-react"
       ]
     },

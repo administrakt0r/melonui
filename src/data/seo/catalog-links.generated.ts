@@ -200,6 +200,11 @@ export const catalogLinks: Record<CatalogListKind, CatalogLink[]> = {
       "category": "navigation"
     },
     {
+      "title": "Command Status Pill",
+      "href": "/animated-components/command-status-pill",
+      "category": "disclosure"
+    },
+    {
       "title": "Compose Email Card",
       "href": "/animated-components/compose-email-card",
       "category": "cards"
@@ -658,6 +663,11 @@ export const catalogLinks: Record<CatalogListKind, CatalogLink[]> = {
       "title": "Split To edit",
       "href": "/animated-components/split-to-edit",
       "category": "micro-interaction"
+    },
+    {
+      "title": "Spotlight Bento Card",
+      "href": "/animated-components/spotlight-bento-card",
+      "category": "cards"
     },
     {
       "title": "Status Picker",
@@ -1464,6 +1474,11 @@ export const catalogLinks: Record<CatalogListKind, CatalogLink[]> = {
     {
       "title": "Hero 43",
       "href": "/block/hero-43",
+      "category": "hero"
+    },
+    {
+      "title": "Hero 44 — Edge Registry Launch",
+      "href": "/block/hero-44",
       "category": "hero"
     },
     {

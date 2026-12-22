@@ -22,7 +22,7 @@ describe('generateShadcnRegistry', () => {
       path.join(testDirectory, 'registry.json'),
     );
 
-    expect(items).toHaveLength(778);
+    expect(items).toHaveLength(783);
     expect(manifest.name).toBe('melonui');
     expect(manifest.homepage).toBe('https://melonui.pages.dev');
 
