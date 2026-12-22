@@ -107,7 +107,7 @@ export default function Hero37() {
         className="pointer-events-none absolute inset-0 z-0 will-change-transform select-none"
       >
         <img
-          src="https://assets.watermelon.sh/bg-hero-37.avif"
+          src="/media/placeholder-preview.svg"
           alt="Dramatic red-orange glow wave background"
           className="h-full w-full object-cover"
         />
@@ -124,7 +124,7 @@ export default function Hero37() {
           <div className="flex items-center gap-2.5">
             <LogoIcon className="size-8" />
             <span className="text-lg font-normal tracking-[-0.01em] text-white">
-              Watermelon
+              MelonUI
             </span>
           </div>
 

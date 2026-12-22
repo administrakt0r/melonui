@@ -11,7 +11,7 @@ export const dashboardOverview = {
 }
 
 export const networkBasemapUrl =
-  "https://assets.watermelon.sh/components/map-sample.png"
+  "/media/placeholder-preview.svg"
 
 export const workspaceCards: WorkspaceCard[] = [
   {

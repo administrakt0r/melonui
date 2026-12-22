@@ -22,7 +22,7 @@ export const variants: UiVariant[] = [
     title: 'Input Mask 1',
     description: "License code input masked to two letters, two digits, a space and three letters.",
     component: InputMask1,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/input-mask-1.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/input-mask-1.json',
     code: code1,
   },
   {
@@ -30,7 +30,7 @@ export const variants: UiVariant[] = [
     title: 'Input Mask 2',
     description: "Card number input that formats digits as you type and shows the detected card brand logo.",
     component: InputMask2,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/input-mask-2.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/input-mask-2.json',
     code: code2,
   },
   {
@@ -38,7 +38,7 @@ export const variants: UiVariant[] = [
     title: 'Input Mask 3',
     description: "Card security code input limited to three or four digits, with a lock icon.",
     component: InputMask3,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/input-mask-3.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/input-mask-3.json',
     code: code3,
   },
   {
@@ -46,7 +46,7 @@ export const variants: UiVariant[] = [
     title: 'Input Mask 4',
     description: "Combined card details field with joined number, expiry and CVC inputs and card brand detection.",
     component: InputMask4,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/input-mask-4.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/input-mask-4.json',
     code: code4,
   },
   {
@@ -54,7 +54,7 @@ export const variants: UiVariant[] = [
     title: 'Input Mask 5',
     description: "Card expiry input formatted as MM / YY with a calendar icon in a side segment.",
     component: InputMask5,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/input-mask-5.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/input-mask-5.json',
     code: code5,
   },
   {
@@ -62,7 +62,7 @@ export const variants: UiVariant[] = [
     title: 'Input Mask 6',
     description: "Time input masked to HH:MM:SS in 24-hour format, with a clock icon.",
     component: InputMask6,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/input-mask-6.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/input-mask-6.json',
     code: code6,
   },
 ];

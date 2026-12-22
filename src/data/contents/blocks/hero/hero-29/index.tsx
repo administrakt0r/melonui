@@ -21,8 +21,8 @@ export default function Hero29({
   primaryActionText = 'Talk Strategy',
   consultationText = 'CALL US TODAY FOR FREE CONSULTATION',
   descriptionText = 'Gain clarity, reduce risk, and make confident decisions with expert guidance in finance, law, tax and strategy. Our team helps you turn complexity into opportunity.',
-  backgroundImage = 'https://assets.watermelon.sh/hero-29.avif',
-  avatarUrl = 'https://assets.watermelon.sh/wm_alex.png',
+  backgroundImage = '/media/placeholder-preview.svg',
+  avatarUrl = '/media/avatar-alex.svg',
 }: Hero29Props) {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const navItems = [
@@ -54,7 +54,7 @@ export default function Hero29({
         <div className="flex items-center gap-3 text-white">
           <LogoIcon className="size-8" />
           <span className="font-serif text-3xl tracking-wide italic">
-            Watermelon
+            MelonUI
           </span>
         </div>
 

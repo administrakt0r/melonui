@@ -567,7 +567,7 @@ export function Footer31({
   newsletterButtonText = 'Subscribe',
   columns = defaultColumns,
   brandDescription = 'Support your team with advanced clarity in analyzing pipeline activity and revenue trends.',
-  bigText = 'Watermelon',
+  bigText = 'MelonUI',
 }: Footer31Props) {
   return (
     <footer className="relative w-full overflow-hidden bg-[#FAFAFA] pt-20 pb-10 font-sans text-stone-900 antialiased">

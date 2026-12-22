@@ -48,7 +48,7 @@ const DropdownMenu12 = () => {
             <div className="relative">
               <Avatar className="h-9 w-9 rounded-full overflow-hidden">
                 <AvatarImage
-                  src="https://assets.watermelon.sh/wm_ben.png"
+                  src="/media/avatar-ben.svg"
                   alt="Ben"
                   className="rounded-full "
                 />

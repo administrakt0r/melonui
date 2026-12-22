@@ -123,7 +123,7 @@ export default function Hero41() {
           style={{ height: "68%" }}
         >
           <img
-            src="https://assets.watermelon.sh/bg-hero-41.avif"
+            src="/media/placeholder-preview.svg"
             alt="Peaceful winter landscape with snowy pine trees, mountains, and a cozy cabin"
             className="h-full w-full object-cover object-top"
           />
@@ -152,7 +152,7 @@ export default function Hero41() {
               className="text-lg font-semibold tracking-[-0.01em]"
               style={{ color: NAVY, fontFamily: "'Playfair Display', Georgia, serif" }}
             >
-              Watermelon
+              MelonUI
             </span>
 
             {/* Center nav links — hidden below md */}

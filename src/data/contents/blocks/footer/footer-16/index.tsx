@@ -76,7 +76,7 @@ const defaultSocials: Footer16Social[] = [
   { label: 'LinkedIn', href: '#', icon: 'linkedin' },
 ];
 
-const backgroundUrl = 'https://assets.watermelon.sh/footer-16-bg.avif';
+const backgroundUrl = '/media/placeholder-preview.svg';
 
 const sectionVariants: Variants = {
   hidden: { opacity: 0 },
@@ -141,7 +141,7 @@ export function Footer16({
   columns = defaultColumns,
   legalLinks = defaultLegalLinks,
   socials = defaultSocials,
-  copyright = '© 2026 Watermelon, Inc. All rights reserved.',
+  copyright = '© 2026 MelonUI, Inc. All rights reserved.',
   backgroundImage = backgroundUrl,
 }: Footer16Props) {
   return (

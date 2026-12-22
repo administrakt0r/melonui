@@ -7,78 +7,72 @@ export const catalog: CatalogData = {
   "components": [
     {
       "kind": "components",
-      "slug": "accordion-1",
+      "slug": "accordion-01",
       "title": "Accordion 1",
       "description": "FAQ accordion with the chevron moved to the left of each question and indented answers.",
       "category": "accordion",
       "path": "src/data/contents/components/accordion/variant-1.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/accordion",
-      "registryUrl": "https://registry.watermelon.sh/r/accordion-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/accordion-1.json",
+      "previewUrl": "https://melonui.pages.dev/components/accordion",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/accordion-1.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "accordion-2",
+      "slug": "accordion-02",
       "title": "Accordion 2",
       "description": "Accordion of separate card panels with soft shadows that deepen when a panel is open.",
       "category": "accordion",
       "path": "src/data/contents/components/accordion/variant-2.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/accordion",
-      "registryUrl": "https://registry.watermelon.sh/r/accordion-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/accordion-2.json",
+      "previewUrl": "https://melonui.pages.dev/components/accordion",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/accordion-2.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "accordion-3",
+      "slug": "accordion-03",
       "title": "Accordion 3",
       "description": "Payments FAQ accordion with a muted icon before each question, such as wallet and shield.",
       "category": "accordion",
       "path": "src/data/contents/components/accordion/variant-3.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/accordion",
-      "registryUrl": "https://registry.watermelon.sh/r/accordion-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/accordion-3.json",
+      "previewUrl": "https://melonui.pages.dev/components/accordion",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/accordion-3.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "accordion-4",
+      "slug": "accordion-04",
       "title": "Accordion 4",
       "description": "Card-style accordion panels using a plus icon that switches to a minus when expanded.",
       "category": "accordion",
       "path": "src/data/contents/components/accordion/variant-4.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/accordion",
-      "registryUrl": "https://registry.watermelon.sh/r/accordion-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/accordion-4.json",
+      "previewUrl": "https://melonui.pages.dev/components/accordion",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/accordion-4.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "accordion-5",
+      "slug": "accordion-05",
       "title": "Accordion 5",
       "description": "Accordion that turns the open item's title, chevron and bottom border blue.",
       "category": "accordion",
       "path": "src/data/contents/components/accordion/variant-5.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/accordion",
-      "registryUrl": "https://registry.watermelon.sh/r/accordion-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/accordion-5.json",
+      "previewUrl": "https://melonui.pages.dev/components/accordion",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/accordion-5.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "accordion-6",
+      "slug": "accordion-06",
       "title": "Accordion 6",
       "description": "Healthcare FAQ accordion with a leading plus or minus toggle followed by a topic icon.",
       "category": "accordion",
       "path": "src/data/contents/components/accordion/variant-6.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/accordion",
-      "registryUrl": "https://registry.watermelon.sh/r/accordion-6.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/accordion-6.json",
+      "previewUrl": "https://melonui.pages.dev/components/accordion",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/accordion-6.json",
       "dependencies": [
         "@radix-ui/react-accordion",
         "lucide-react"
@@ -86,26 +80,24 @@ export const catalog: CatalogData = {
     },
     {
       "kind": "components",
-      "slug": "accordion-7",
+      "slug": "accordion-07",
       "title": "Accordion 7",
       "description": "Team accordion where each row shows an avatar, name and role, revealing a note when opened.",
       "category": "accordion",
       "path": "src/data/contents/components/accordion/variant-7.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/accordion",
-      "registryUrl": "https://registry.watermelon.sh/r/accordion-7.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/accordion-7.json",
+      "previewUrl": "https://melonui.pages.dev/components/accordion",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/accordion-7.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "accordion-8",
+      "slug": "accordion-08",
       "title": "Accordion 8",
       "description": "Accordion with a boxed icon, title and subtitle per row and a plus that rotates into an X.",
       "category": "accordion",
       "path": "src/data/contents/components/accordion/variant-8.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/accordion",
-      "registryUrl": "https://registry.watermelon.sh/r/accordion-8.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/accordion-8.json",
+      "previewUrl": "https://melonui.pages.dev/components/accordion",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/accordion-8.json",
       "dependencies": [
         "@radix-ui/react-accordion",
         "lucide-react"
@@ -113,14 +105,13 @@ export const catalog: CatalogData = {
     },
     {
       "kind": "components",
-      "slug": "accordion-9",
+      "slug": "accordion-09",
       "title": "Accordion 9",
       "description": "Bordered card accordion with a right-pointing chevron on the left that turns down when open.",
       "category": "accordion",
       "path": "src/data/contents/components/accordion/variant-9.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/accordion",
-      "registryUrl": "https://registry.watermelon.sh/r/accordion-9.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/accordion-9.json",
+      "previewUrl": "https://melonui.pages.dev/components/accordion",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/accordion-9.json",
       "dependencies": [
         "@radix-ui/react-accordion",
         "lucide-react"
@@ -133,9 +124,8 @@ export const catalog: CatalogData = {
       "description": "Single bordered accordion box with plus and minus toggles and a blue title for open items.",
       "category": "accordion",
       "path": "src/data/contents/components/accordion/variant-10.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/accordion",
-      "registryUrl": "https://registry.watermelon.sh/r/accordion-10.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/accordion-10.json",
+      "previewUrl": "https://melonui.pages.dev/components/accordion",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/accordion-10.json",
       "dependencies": [
         "@radix-ui/react-accordion",
         "lucide-react"
@@ -148,9 +138,8 @@ export const catalog: CatalogData = {
       "description": "Accordion of bordered panels that get a light grey fill and up chevron when expanded.",
       "category": "accordion",
       "path": "src/data/contents/components/accordion/variant-11.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/accordion",
-      "registryUrl": "https://registry.watermelon.sh/r/accordion-11.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/accordion-11.json",
+      "previewUrl": "https://melonui.pages.dev/components/accordion",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/accordion-11.json",
       "dependencies": [
         "@radix-ui/react-accordion",
         "lucide-react"
@@ -163,9 +152,8 @@ export const catalog: CatalogData = {
       "description": "Borderless accordion panels that gain a border and shadow only while they are open.",
       "category": "accordion",
       "path": "src/data/contents/components/accordion/variant-12.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/accordion",
-      "registryUrl": "https://registry.watermelon.sh/r/accordion-12.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/accordion-12.json",
+      "previewUrl": "https://melonui.pages.dev/components/accordion",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/accordion-12.json",
       "dependencies": [
         "@radix-ui/react-accordion",
         "lucide-react"
@@ -178,9 +166,8 @@ export const catalog: CatalogData = {
       "description": "Accordion with round icon badges where each opened item reveals text and a cover image.",
       "category": "accordion",
       "path": "src/data/contents/components/accordion/variant-13.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/accordion",
-      "registryUrl": "https://registry.watermelon.sh/r/accordion-13.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/accordion-13.json",
+      "previewUrl": "https://melonui.pages.dev/components/accordion",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/accordion-13.json",
       "dependencies": [
         "lucide-react"
       ]
@@ -192,9 +179,8 @@ export const catalog: CatalogData = {
       "description": "Accordion panels with a circular outlined button that switches from plus to X when open.",
       "category": "accordion",
       "path": "src/data/contents/components/accordion/variant-14.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/accordion",
-      "registryUrl": "https://registry.watermelon.sh/r/accordion-14.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/accordion-14.json",
+      "previewUrl": "https://melonui.pages.dev/components/accordion",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/accordion-14.json",
       "dependencies": [
         "@radix-ui/react-accordion",
         "lucide-react"
@@ -207,9 +193,8 @@ export const catalog: CatalogData = {
       "description": "Two-level FAQ accordion with icon categories, each holding its own collapsible questions.",
       "category": "accordion",
       "path": "src/data/contents/components/accordion/variant-15.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/accordion",
-      "registryUrl": "https://registry.watermelon.sh/r/accordion-15.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/accordion-15.json",
+      "previewUrl": "https://melonui.pages.dev/components/accordion",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/accordion-15.json",
       "dependencies": [
         "@radix-ui/react-accordion",
         "lucide-react"
@@ -222,539 +207,499 @@ export const catalog: CatalogData = {
       "description": "Nested FAQ accordion of plain categories with inner questions that highlight grey when open.",
       "category": "accordion",
       "path": "src/data/contents/components/accordion/variant-16.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/accordion",
-      "registryUrl": "https://registry.watermelon.sh/r/accordion-16.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/accordion-16.json",
+      "previewUrl": "https://melonui.pages.dev/components/accordion",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/accordion-16.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "alert-1",
+      "slug": "alerts-01",
       "title": "Alert 1",
       "description": "Single-line bordered alert with an info icon and a short message title.",
       "category": "alerts",
       "path": "src/data/contents/components/alerts/variant-1.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/alerts",
-      "registryUrl": "https://registry.watermelon.sh/r/alert-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/alert-1.json",
+      "previewUrl": "https://melonui.pages.dev/components/alerts",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/alert-1.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "alert-2",
+      "slug": "alerts-02",
       "title": "Alert 2",
       "description": "Message notification with a sender avatar, a reply title and an unread count line.",
       "category": "alerts",
       "path": "src/data/contents/components/alerts/variant-2.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/alerts",
-      "registryUrl": "https://registry.watermelon.sh/r/alert-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/alert-2.json",
+      "previewUrl": "https://melonui.pages.dev/components/alerts",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/alert-2.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "alert-3",
+      "slug": "alerts-03",
       "title": "Alert 3",
       "description": "Dismissible alert with a title, description and a close button that hides it.",
       "category": "alerts",
       "path": "src/data/contents/components/alerts/variant-3.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/alerts",
-      "registryUrl": "https://registry.watermelon.sh/r/alert-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/alert-3.json",
+      "previewUrl": "https://melonui.pages.dev/components/alerts",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/alert-3.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "alert-4",
+      "slug": "alerts-04",
       "title": "Alert 4",
       "description": "Teal bordered single-line alert with an inline link that has a sliding arrow.",
       "category": "alerts",
       "path": "src/data/contents/components/alerts/variant-4.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/alerts",
-      "registryUrl": "https://registry.watermelon.sh/r/alert-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/alert-4.json",
+      "previewUrl": "https://melonui.pages.dev/components/alerts",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/alert-4.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "alert-5",
+      "slug": "alerts-05",
       "title": "Alert 5",
       "description": "Square-cornered file warning with a red icon block attached to the left edge.",
       "category": "alerts",
       "path": "src/data/contents/components/alerts/variant-5.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/alerts",
-      "registryUrl": "https://registry.watermelon.sh/r/alert-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/alert-5.json",
+      "previewUrl": "https://melonui.pages.dev/components/alerts",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/alert-5.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "alert-6",
+      "slug": "alerts-06",
       "title": "Alert 6",
       "description": "File warning with the alert icon inside a red rounded square avatar tile.",
       "category": "alerts",
       "path": "src/data/contents/components/alerts/variant-6.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/alerts",
-      "registryUrl": "https://registry.watermelon.sh/r/alert-6.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/alert-6.json",
+      "previewUrl": "https://melonui.pages.dev/components/alerts",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/alert-6.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "alert-7",
+      "slug": "alerts-07",
       "title": "Alert 7",
       "description": "File upload alert with a cyan progress bar, Cancel and Upload another actions, and close button.",
       "category": "alerts",
       "path": "src/data/contents/components/alerts/variant-7.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/alerts",
-      "registryUrl": "https://registry.watermelon.sh/r/alert-7.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/alert-7.json",
+      "previewUrl": "https://melonui.pages.dev/components/alerts",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/alert-7.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "alert-8",
+      "slug": "alerts-08",
       "title": "Alert 8",
       "description": "Dark primary filled update prompt with Later and Update now buttons and a close button.",
       "category": "alerts",
       "path": "src/data/contents/components/alerts/variant-8.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/alerts",
-      "registryUrl": "https://registry.watermelon.sh/r/alert-8.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/alert-8.json",
+      "previewUrl": "https://melonui.pages.dev/components/alerts",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/alert-8.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "alert-9",
+      "slug": "alerts-09",
       "title": "Alert 9",
       "description": "Task assignment alert with an assigner avatar, task details and a yellow progress bar.",
       "category": "alerts",
       "path": "src/data/contents/components/alerts/variant-9.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/alerts",
-      "registryUrl": "https://registry.watermelon.sh/r/alert-9.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/alert-9.json",
+      "previewUrl": "https://melonui.pages.dev/components/alerts",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/alert-9.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "alert-10",
+      "slug": "alerts-10",
       "title": "Alert 10",
       "description": "Dismissible email verification notice with a soft accent gradient fading top to bottom.",
       "category": "alerts",
       "path": "src/data/contents/components/alerts/variant-10.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/alerts",
-      "registryUrl": "https://registry.watermelon.sh/r/alert-10.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/alert-10.json",
+      "previewUrl": "https://melonui.pages.dev/components/alerts",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/alert-10.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "alert-11",
+      "slug": "alerts-11",
       "title": "Alert 11",
       "description": "Green success alert with a thick left border accent and a user check icon.",
       "category": "alerts",
       "path": "src/data/contents/components/alerts/variant-11.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/alerts",
-      "registryUrl": "https://registry.watermelon.sh/r/alert-11.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/alert-11.json",
+      "previewUrl": "https://melonui.pages.dev/components/alerts",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/alert-11.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "alert-12",
+      "slug": "alerts-12",
       "title": "Alert 12",
       "description": "Square red declined notice with a thick left border and a user remove icon.",
       "category": "alerts",
       "path": "src/data/contents/components/alerts/variant-12.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/alerts",
-      "registryUrl": "https://registry.watermelon.sh/r/alert-12.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/alert-12.json",
+      "previewUrl": "https://melonui.pages.dev/components/alerts",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/alert-12.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "alert-13",
+      "slug": "alerts-13",
       "title": "Alert 13",
       "description": "Single-line message alert with a ghost Open button aligned to the right.",
       "category": "alerts",
       "path": "src/data/contents/components/alerts/variant-13.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/alerts",
-      "registryUrl": "https://registry.watermelon.sh/r/alert-13.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/alert-13.json",
+      "previewUrl": "https://melonui.pages.dev/components/alerts",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/alert-13.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "alert-14",
+      "slug": "alerts-14",
       "title": "Alert 14",
       "description": "Error message using the built-in destructive alert variant with a warning icon.",
       "category": "alerts",
       "path": "src/data/contents/components/alerts/variant-14.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/alerts",
-      "registryUrl": "https://registry.watermelon.sh/r/alert-14.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/alert-14.json",
+      "previewUrl": "https://melonui.pages.dev/components/alerts",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/alert-14.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "alert-15",
+      "slug": "alerts-15",
       "title": "Alert 15",
       "description": "Payment failure error with a red border and faint red background tint.",
       "category": "alerts",
       "path": "src/data/contents/components/alerts/variant-15.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/alerts",
-      "registryUrl": "https://registry.watermelon.sh/r/alert-15.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/alert-15.json",
+      "previewUrl": "https://melonui.pages.dev/components/alerts",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/alert-15.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "alert-16",
+      "slug": "alerts-16",
       "title": "Alert 16",
       "description": "Minimal text-only alert on an accent background with no icon.",
       "category": "alerts",
       "path": "src/data/contents/components/alerts/variant-16.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/alerts",
-      "registryUrl": "https://registry.watermelon.sh/r/alert-16.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/alert-16.json",
+      "previewUrl": "https://melonui.pages.dev/components/alerts",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/alert-16.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "alert-17",
+      "slug": "alerts-17",
       "title": "Alert 17",
       "description": "Default bordered alert with an icon, a bold title and a supporting description.",
       "category": "alerts",
       "path": "src/data/contents/components/alerts/variant-17.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/alerts",
-      "registryUrl": "https://registry.watermelon.sh/r/alert-17.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/alert-17.json",
+      "previewUrl": "https://melonui.pages.dev/components/alerts",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/alert-17.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "alert-18",
+      "slug": "alerts-18",
       "title": "Alert 18",
       "description": "Sky blue info alert with a matching border, tinted background and description.",
       "category": "alerts",
       "path": "src/data/contents/components/alerts/variant-18.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/alerts",
-      "registryUrl": "https://registry.watermelon.sh/r/alert-18.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/alert-18.json",
+      "previewUrl": "https://melonui.pages.dev/components/alerts",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/alert-18.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "alert-19",
+      "slug": "alerts-19",
       "title": "Alert 19",
       "description": "Green success alert with a check circle icon for confirming a placed order.",
       "category": "alerts",
       "path": "src/data/contents/components/alerts/variant-19.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/alerts",
-      "registryUrl": "https://registry.watermelon.sh/r/alert-19.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/alert-19.json",
+      "previewUrl": "https://melonui.pages.dev/components/alerts",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/alert-19.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "alert-20",
+      "slug": "alerts-20",
       "title": "Alert 20",
       "description": "Yellow warning alert with border and tint for unstable connection messages.",
       "category": "alerts",
       "path": "src/data/contents/components/alerts/variant-20.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/alerts",
-      "registryUrl": "https://registry.watermelon.sh/r/alert-20.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/alert-20.json",
+      "previewUrl": "https://melonui.pages.dev/components/alerts",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/alert-20.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "alert-21",
+      "slug": "alerts-21",
       "title": "Alert 21",
       "description": "Borderless alert on a faint primary tint listing supported upload file formats.",
       "category": "alerts",
       "path": "src/data/contents/components/alerts/variant-21.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/alerts",
-      "registryUrl": "https://registry.watermelon.sh/r/alert-21.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/alert-21.json",
+      "previewUrl": "https://melonui.pages.dev/components/alerts",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/alert-21.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "alert-22",
+      "slug": "alerts-22",
       "title": "Alert 22",
       "description": "Borderless sky blue info callout giving upload format and size guidelines.",
       "category": "alerts",
       "path": "src/data/contents/components/alerts/variant-22.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/alerts",
-      "registryUrl": "https://registry.watermelon.sh/r/alert-22.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/alert-22.json",
+      "previewUrl": "https://melonui.pages.dev/components/alerts",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/alert-22.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "alert-23",
+      "slug": "alerts-23",
       "title": "Alert 23",
       "description": "Borderless soft green success callout with a check icon for completed uploads.",
       "category": "alerts",
       "path": "src/data/contents/components/alerts/variant-23.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/alerts",
-      "registryUrl": "https://registry.watermelon.sh/r/alert-23.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/alert-23.json",
+      "previewUrl": "https://melonui.pages.dev/components/alerts",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/alert-23.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "alert-24",
+      "slug": "alerts-24",
       "title": "Alert 24",
       "description": "Borderless soft yellow warning callout with an alert icon for large file uploads.",
       "category": "alerts",
       "path": "src/data/contents/components/alerts/variant-24.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/alerts",
-      "registryUrl": "https://registry.watermelon.sh/r/alert-24.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/alert-24.json",
+      "previewUrl": "https://melonui.pages.dev/components/alerts",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/alert-24.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "alert-25",
+      "slug": "alerts-25",
       "title": "Alert 25",
       "description": "Borderless soft red error callout for a request that could not be completed.",
       "category": "alerts",
       "path": "src/data/contents/components/alerts/variant-25.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/alerts",
-      "registryUrl": "https://registry.watermelon.sh/r/alert-25.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/alert-25.json",
+      "previewUrl": "https://melonui.pages.dev/components/alerts",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/alert-25.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "alert-26",
+      "slug": "alerts-26",
       "title": "Alert 26",
       "description": "Solid primary filled alert with inverted text for an unsaved settings reminder.",
       "category": "alerts",
       "path": "src/data/contents/components/alerts/variant-26.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/alerts",
-      "registryUrl": "https://registry.watermelon.sh/r/alert-26.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/alert-26.json",
+      "previewUrl": "https://melonui.pages.dev/components/alerts",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/alert-26.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "alert-27",
+      "slug": "alerts-27",
       "title": "Alert 27",
       "description": "Solid green filled alert with white text confirming saved preferences.",
       "category": "alerts",
       "path": "src/data/contents/components/alerts/variant-27.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/alerts",
-      "registryUrl": "https://registry.watermelon.sh/r/alert-27.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/alert-27.json",
+      "previewUrl": "https://melonui.pages.dev/components/alerts",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/alert-27.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "alert-28",
+      "slug": "alerts-28",
       "title": "Alert 28",
       "description": "Solid yellow filled alert with white text and a warning icon for incomplete setup.",
       "category": "alerts",
       "path": "src/data/contents/components/alerts/variant-28.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/alerts",
-      "registryUrl": "https://registry.watermelon.sh/r/alert-28.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/alert-28.json",
+      "previewUrl": "https://melonui.pages.dev/components/alerts",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/alert-28.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "alert-29",
+      "slug": "alerts-29",
       "title": "Alert 29",
       "description": "Solid blue filled alert with white text announcing a profile visibility change.",
       "category": "alerts",
       "path": "src/data/contents/components/alerts/variant-29.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/alerts",
-      "registryUrl": "https://registry.watermelon.sh/r/alert-29.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/alert-29.json",
+      "previewUrl": "https://melonui.pages.dev/components/alerts",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/alert-29.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "alert-30",
+      "slug": "alerts-30",
       "title": "Alert 30",
       "description": "Solid red filled alert with white text reporting a failed update.",
       "category": "alerts",
       "path": "src/data/contents/components/alerts/variant-30.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/alerts",
-      "registryUrl": "https://registry.watermelon.sh/r/alert-30.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/alert-30.json",
+      "previewUrl": "https://melonui.pages.dev/components/alerts",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/alert-30.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "avatar-1",
+      "slug": "avatar-01",
       "title": "Avatar 1",
       "description": "Basic circular avatar with a profile photo and an initials fallback when the image fails.",
       "category": "avatar",
       "path": "src/data/contents/components/avatar/variant-1.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/avatar",
-      "registryUrl": "https://registry.watermelon.sh/r/avatar-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/avatar-1.json",
+      "previewUrl": "https://melonui.pages.dev/components/avatar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/avatar-1.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "avatar-2",
+      "slug": "avatar-02",
       "title": "Avatar 2",
       "description": "Circular avatar outlined with a two pixel ring in the theme ring colour.",
       "category": "avatar",
       "path": "src/data/contents/components/avatar/variant-2.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/avatar",
-      "registryUrl": "https://registry.watermelon.sh/r/avatar-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/avatar-2.json",
+      "previewUrl": "https://melonui.pages.dev/components/avatar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/avatar-2.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "avatar-3",
+      "slug": "avatar-03",
       "title": "Avatar 3",
       "description": "Square avatar with slightly rounded corners instead of a circle, with an initials fallback.",
       "category": "avatar",
       "path": "src/data/contents/components/avatar/variant-3.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/avatar",
-      "registryUrl": "https://registry.watermelon.sh/r/avatar-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/avatar-3.json",
+      "previewUrl": "https://melonui.pages.dev/components/avatar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/avatar-3.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "avatar-4",
+      "slug": "avatar-04",
       "title": "Avatar 4",
       "description": "Larger 48 pixel avatar showing a profile photo with an initials fallback.",
       "category": "avatar",
       "path": "src/data/contents/components/avatar/variant-4.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/avatar",
-      "registryUrl": "https://registry.watermelon.sh/r/avatar-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/avatar-4.json",
+      "previewUrl": "https://melonui.pages.dev/components/avatar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/avatar-4.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "avatar-5",
+      "slug": "avatar-05",
       "title": "Avatar 5",
       "description": "Initials-only avatar that shows the person's name and role in a tooltip on hover.",
       "category": "avatar",
       "path": "src/data/contents/components/avatar/variant-5.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/avatar",
-      "registryUrl": "https://registry.watermelon.sh/r/avatar-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/avatar-5.json",
+      "previewUrl": "https://melonui.pages.dev/components/avatar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/avatar-5.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "avatar-6",
+      "slug": "avatar-06",
       "title": "Avatar 6",
       "description": "Icon avatar with a briefcase icon on a light emerald background, for teams or departments.",
       "category": "avatar",
       "path": "src/data/contents/components/avatar/variant-6.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/avatar",
-      "registryUrl": "https://registry.watermelon.sh/r/avatar-6.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/avatar-6.json",
+      "previewUrl": "https://melonui.pages.dev/components/avatar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/avatar-6.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "avatar-7",
+      "slug": "avatar-07",
       "title": "Avatar 7",
       "description": "Avatar with a small green status dot in the bottom corner to show availability.",
       "category": "avatar",
       "path": "src/data/contents/components/avatar/variant-7.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/avatar",
-      "registryUrl": "https://registry.watermelon.sh/r/avatar-7.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/avatar-7.json",
+      "previewUrl": "https://melonui.pages.dev/components/avatar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/avatar-7.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "avatar-8",
+      "slug": "avatar-08",
       "title": "Avatar 8",
       "description": "Avatar with an emerald ring and a check badge, marking a verified or selected user.",
       "category": "avatar",
       "path": "src/data/contents/components/avatar/variant-8.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/avatar",
-      "registryUrl": "https://registry.watermelon.sh/r/avatar-8.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/avatar-8.json",
+      "previewUrl": "https://melonui.pages.dev/components/avatar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/avatar-8.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "avatar-9",
+      "slug": "avatar-09",
       "title": "Avatar 9",
       "description": "Rounded-square avatar with an amber status dot placed on the top-right corner.",
       "category": "avatar",
       "path": "src/data/contents/components/avatar/variant-9.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/avatar",
-      "registryUrl": "https://registry.watermelon.sh/r/avatar-9.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/avatar-9.json",
+      "previewUrl": "https://melonui.pages.dev/components/avatar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/avatar-9.json",
       "dependencies": []
     },
     {
@@ -764,9 +709,8 @@ export const catalog: CatalogData = {
       "description": "Avatar with a plus-circle button on the bottom-right corner for an invite action.",
       "category": "avatar",
       "path": "src/data/contents/components/avatar/variant-10.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/avatar",
-      "registryUrl": "https://registry.watermelon.sh/r/avatar-10.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/avatar-10.json",
+      "previewUrl": "https://melonui.pages.dev/components/avatar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/avatar-10.json",
       "dependencies": [
         "lucide-react"
       ]
@@ -778,9 +722,8 @@ export const catalog: CatalogData = {
       "description": "Avatar with a dark numeric count badge on the top-right, like a notification counter.",
       "category": "avatar",
       "path": "src/data/contents/components/avatar/variant-11.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/avatar",
-      "registryUrl": "https://registry.watermelon.sh/r/avatar-11.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/avatar-11.json",
+      "previewUrl": "https://melonui.pages.dev/components/avatar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/avatar-11.json",
       "dependencies": []
     },
     {
@@ -790,9 +733,8 @@ export const catalog: CatalogData = {
       "description": "Avatar with a blue verified checkmark badge on the top-right corner.",
       "category": "avatar",
       "path": "src/data/contents/components/avatar/variant-12.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/avatar",
-      "registryUrl": "https://registry.watermelon.sh/r/avatar-12.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/avatar-12.json",
+      "previewUrl": "https://melonui.pages.dev/components/avatar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/avatar-12.json",
       "dependencies": [
         "lucide-react"
       ]
@@ -804,9 +746,8 @@ export const catalog: CatalogData = {
       "description": "Overlapping avatar stack of four people where each face shows a name tooltip on hover.",
       "category": "avatar",
       "path": "src/data/contents/components/avatar/variant-13.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/avatar",
-      "registryUrl": "https://registry.watermelon.sh/r/avatar-13.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/avatar-13.json",
+      "previewUrl": "https://melonui.pages.dev/components/avatar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/avatar-13.json",
       "dependencies": []
     },
     {
@@ -816,9 +757,8 @@ export const catalog: CatalogData = {
       "description": "Avatar group of four overlapping photos followed by a +6 overflow count bubble.",
       "category": "avatar",
       "path": "src/data/contents/components/avatar/variant-14.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/avatar",
-      "registryUrl": "https://registry.watermelon.sh/r/avatar-14.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/avatar-14.json",
+      "previewUrl": "https://melonui.pages.dev/components/avatar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/avatar-14.json",
       "dependencies": []
     },
     {
@@ -828,9 +768,8 @@ export const catalog: CatalogData = {
       "description": "Stack of four large 48 pixel overlapping avatars with rings and a soft shadow.",
       "category": "avatar",
       "path": "src/data/contents/components/avatar/variant-15.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/avatar",
-      "registryUrl": "https://registry.watermelon.sh/r/avatar-15.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/avatar-15.json",
+      "previewUrl": "https://melonui.pages.dev/components/avatar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/avatar-15.json",
       "dependencies": []
     },
     {
@@ -840,9 +779,8 @@ export const catalog: CatalogData = {
       "description": "Overlapping avatar stack where each avatar lifts up with a shadow when hovered.",
       "category": "avatar",
       "path": "src/data/contents/components/avatar/variant-16.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/avatar",
-      "registryUrl": "https://registry.watermelon.sh/r/avatar-16.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/avatar-16.json",
+      "previewUrl": "https://melonui.pages.dev/components/avatar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/avatar-16.json",
       "dependencies": []
     },
     {
@@ -852,9 +790,8 @@ export const catalog: CatalogData = {
       "description": "Overlapping avatar stack that spreads apart when the whole group is hovered.",
       "category": "avatar",
       "path": "src/data/contents/components/avatar/variant-17.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/avatar",
-      "registryUrl": "https://registry.watermelon.sh/r/avatar-17.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/avatar-17.json",
+      "previewUrl": "https://melonui.pages.dev/components/avatar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/avatar-17.json",
       "dependencies": []
     },
     {
@@ -864,9 +801,8 @@ export const catalog: CatalogData = {
       "description": "Avatar stack that fans out on group hover with an animated margin and name tooltips.",
       "category": "avatar",
       "path": "src/data/contents/components/avatar/variant-18.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/avatar",
-      "registryUrl": "https://registry.watermelon.sh/r/avatar-18.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/avatar-18.json",
+      "previewUrl": "https://melonui.pages.dev/components/avatar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/avatar-18.json",
       "dependencies": []
     },
     {
@@ -876,9 +812,8 @@ export const catalog: CatalogData = {
       "description": "Avatar stack showing three faces and a plus button that opens a dropdown of remaining people.",
       "category": "avatar",
       "path": "src/data/contents/components/avatar/variant-19.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/avatar",
-      "registryUrl": "https://registry.watermelon.sh/r/avatar-19.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/avatar-19.json",
+      "previewUrl": "https://melonui.pages.dev/components/avatar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/avatar-19.json",
       "dependencies": [
         "lucide-react"
       ]
@@ -890,9 +825,8 @@ export const catalog: CatalogData = {
       "description": "Pill-shaped container with overlapping avatars, name tooltips and a +3 more teammates count.",
       "category": "avatar",
       "path": "src/data/contents/components/avatar/variant-20.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/avatar",
-      "registryUrl": "https://registry.watermelon.sh/r/avatar-20.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/avatar-20.json",
+      "previewUrl": "https://melonui.pages.dev/components/avatar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/avatar-20.json",
       "dependencies": []
     },
     {
@@ -902,117 +836,107 @@ export const catalog: CatalogData = {
       "description": "Social proof pill with tiny overlapping avatars and a Used by 12K+ product teams line.",
       "category": "avatar",
       "path": "src/data/contents/components/avatar/variant-21.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/avatar",
-      "registryUrl": "https://registry.watermelon.sh/r/avatar-21.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/avatar-21.json",
+      "previewUrl": "https://melonui.pages.dev/components/avatar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/avatar-21.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "badge-1",
+      "slug": "badge-01",
       "title": "Badge 1",
       "description": "Solid badge in the primary color using the default shadcn badge variant.",
       "category": "badge",
       "path": "src/data/contents/components/badge/variant-1.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/badge",
-      "registryUrl": "https://registry.watermelon.sh/r/badge-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/badge-1.json",
+      "previewUrl": "https://melonui.pages.dev/components/badge",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/badge-1.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "badge-2",
+      "slug": "badge-02",
       "title": "Badge 2",
       "description": "Muted label using the secondary variant for low-emphasis tags and metadata.",
       "category": "badge",
       "path": "src/data/contents/components/badge/variant-2.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/badge",
-      "registryUrl": "https://registry.watermelon.sh/r/badge-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/badge-2.json",
+      "previewUrl": "https://melonui.pages.dev/components/badge",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/badge-2.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "badge-3",
+      "slug": "badge-03",
       "title": "Badge 3",
       "description": "Bordered label using the outline variant with a transparent background.",
       "category": "badge",
       "path": "src/data/contents/components/badge/variant-3.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/badge",
-      "registryUrl": "https://registry.watermelon.sh/r/badge-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/badge-3.json",
+      "previewUrl": "https://melonui.pages.dev/components/badge",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/badge-3.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "badge-4",
+      "slug": "badge-04",
       "title": "Badge 4",
       "description": "Solid badge with small rounded corners instead of the default full pill shape.",
       "category": "badge",
       "path": "src/data/contents/components/badge/variant-4.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/badge",
-      "registryUrl": "https://registry.watermelon.sh/r/badge-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/badge-4.json",
+      "previewUrl": "https://melonui.pages.dev/components/badge",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/badge-4.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "badge-5",
+      "slug": "badge-05",
       "title": "Badge 5",
       "description": "Larger solid badge with extra horizontal and vertical padding for more prominence.",
       "category": "badge",
       "path": "src/data/contents/components/badge/variant-5.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/badge",
-      "registryUrl": "https://registry.watermelon.sh/r/badge-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/badge-5.json",
+      "previewUrl": "https://melonui.pages.dev/components/badge",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/badge-5.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "badge-6",
+      "slug": "badge-06",
       "title": "Badge 6",
       "description": "Compact solid badge with slightly increased padding for small text labels.",
       "category": "badge",
       "path": "src/data/contents/components/badge/variant-6.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/badge",
-      "registryUrl": "https://registry.watermelon.sh/r/badge-6.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/badge-6.json",
+      "previewUrl": "https://melonui.pages.dev/components/badge",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/badge-6.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "badge-7",
+      "slug": "badge-07",
       "title": "Badge 7",
       "description": "Ghost badge with a small primary colored dot in front of the label.",
       "category": "badge",
       "path": "src/data/contents/components/badge/variant-7.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/badge",
-      "registryUrl": "https://registry.watermelon.sh/r/badge-7.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/badge-7.json",
+      "previewUrl": "https://melonui.pages.dev/components/badge",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/badge-7.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "badge-8",
+      "slug": "badge-08",
       "title": "Badge 8",
       "description": "Red badge using the destructive variant for errors or removal states.",
       "category": "badge",
       "path": "src/data/contents/components/badge/variant-8.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/badge",
-      "registryUrl": "https://registry.watermelon.sh/r/badge-8.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/badge-8.json",
+      "previewUrl": "https://melonui.pages.dev/components/badge",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/badge-8.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "badge-9",
+      "slug": "badge-09",
       "title": "Badge 9",
       "description": "Square-cornered numeric badge with tabular figures for showing counts.",
       "category": "badge",
       "path": "src/data/contents/components/badge/variant-9.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/badge",
-      "registryUrl": "https://registry.watermelon.sh/r/badge-9.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/badge-9.json",
+      "previewUrl": "https://melonui.pages.dev/components/badge",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/badge-9.json",
       "dependencies": []
     },
     {
@@ -1022,9 +946,8 @@ export const catalog: CatalogData = {
       "description": "Solid badge with a leading star icon, suited to GitHub star labels.",
       "category": "badge",
       "path": "src/data/contents/components/badge/variant-10.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/badge",
-      "registryUrl": "https://registry.watermelon.sh/r/badge-10.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/badge-10.json",
+      "previewUrl": "https://melonui.pages.dev/components/badge",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/badge-10.json",
       "dependencies": [
         "react-icons"
       ]
@@ -1036,9 +959,8 @@ export const catalog: CatalogData = {
       "description": "Dismissible tag with a small close button that removes the badge on click.",
       "category": "badge",
       "path": "src/data/contents/components/badge/variant-11.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/badge",
-      "registryUrl": "https://registry.watermelon.sh/r/badge-11.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/badge-11.json",
+      "previewUrl": "https://melonui.pages.dev/components/badge",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/badge-11.json",
       "dependencies": [
         "react-icons"
       ]
@@ -1050,9 +972,8 @@ export const catalog: CatalogData = {
       "description": "Soft sky blue status pill with a dot indicator labelled In Progress.",
       "category": "badge",
       "path": "src/data/contents/components/badge/variant-12.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/badge",
-      "registryUrl": "https://registry.watermelon.sh/r/badge-12.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/badge-12.json",
+      "previewUrl": "https://melonui.pages.dev/components/badge",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/badge-12.json",
       "dependencies": []
     },
     {
@@ -1062,9 +983,8 @@ export const catalog: CatalogData = {
       "description": "Soft red status pill with a dot indicator labelled Cancelled.",
       "category": "badge",
       "path": "src/data/contents/components/badge/variant-13.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/badge",
-      "registryUrl": "https://registry.watermelon.sh/r/badge-13.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/badge-13.json",
+      "previewUrl": "https://melonui.pages.dev/components/badge",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/badge-13.json",
       "dependencies": []
     },
     {
@@ -1074,9 +994,8 @@ export const catalog: CatalogData = {
       "description": "Clickable link badge with an arrow that slides right on hover.",
       "category": "badge",
       "path": "src/data/contents/components/badge/variant-14.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/badge",
-      "registryUrl": "https://registry.watermelon.sh/r/badge-14.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/badge-14.json",
+      "previewUrl": "https://melonui.pages.dev/components/badge",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/badge-14.json",
       "dependencies": [
         "react-icons"
       ]
@@ -1088,9 +1007,8 @@ export const catalog: CatalogData = {
       "description": "Soft green status pill with a dot indicator labelled Done.",
       "category": "badge",
       "path": "src/data/contents/components/badge/variant-15.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/badge",
-      "registryUrl": "https://registry.watermelon.sh/r/badge-15.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/badge-15.json",
+      "previewUrl": "https://melonui.pages.dev/components/badge",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/badge-15.json",
       "dependencies": []
     },
     {
@@ -1100,9 +1018,8 @@ export const catalog: CatalogData = {
       "description": "Outline badge with a small square logo image beside the brand name.",
       "category": "badge",
       "path": "src/data/contents/components/badge/variant-16.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/badge",
-      "registryUrl": "https://registry.watermelon.sh/r/badge-16.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/badge-16.json",
+      "previewUrl": "https://melonui.pages.dev/components/badge",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/badge-16.json",
       "dependencies": []
     },
     {
@@ -1112,9 +1029,8 @@ export const catalog: CatalogData = {
       "description": "Sky blue outlined status tag with an alert icon labelled Pending.",
       "category": "badge",
       "path": "src/data/contents/components/badge/variant-17.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/badge",
-      "registryUrl": "https://registry.watermelon.sh/r/badge-17.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/badge-17.json",
+      "previewUrl": "https://melonui.pages.dev/components/badge",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/badge-17.json",
       "dependencies": [
         "react-icons"
       ]
@@ -1126,9 +1042,8 @@ export const catalog: CatalogData = {
       "description": "Green outlined status tag with a filled check circle labelled Done.",
       "category": "badge",
       "path": "src/data/contents/components/badge/variant-18.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/badge",
-      "registryUrl": "https://registry.watermelon.sh/r/badge-18.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/badge-18.json",
+      "previewUrl": "https://melonui.pages.dev/components/badge",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/badge-18.json",
       "dependencies": [
         "react-icons"
       ]
@@ -1140,9 +1055,8 @@ export const catalog: CatalogData = {
       "description": "Red outlined status tag with a ban icon labelled Error.",
       "category": "badge",
       "path": "src/data/contents/components/badge/variant-19.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/badge",
-      "registryUrl": "https://registry.watermelon.sh/r/badge-19.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/badge-19.json",
+      "previewUrl": "https://melonui.pages.dev/components/badge",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/badge-19.json",
       "dependencies": [
         "react-icons"
       ]
@@ -1154,9 +1068,8 @@ export const catalog: CatalogData = {
       "description": "Plain badge wrapped in an orange to fuchsia gradient border ring.",
       "category": "badge",
       "path": "src/data/contents/components/badge/variant-20.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/badge",
-      "registryUrl": "https://registry.watermelon.sh/r/badge-20.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/badge-20.json",
+      "previewUrl": "https://melonui.pages.dev/components/badge",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/badge-20.json",
       "dependencies": []
     },
     {
@@ -1166,9 +1079,8 @@ export const catalog: CatalogData = {
       "description": "Badge filled with an orange, rose and fuchsia linear gradient and white text.",
       "category": "badge",
       "path": "src/data/contents/components/badge/variant-21.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/badge",
-      "registryUrl": "https://registry.watermelon.sh/r/badge-21.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/badge-21.json",
+      "previewUrl": "https://melonui.pages.dev/components/badge",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/badge-21.json",
       "dependencies": []
     },
     {
@@ -1178,9 +1090,8 @@ export const catalog: CatalogData = {
       "description": "Toggleable chip that switches from outline to secondary with a green check when selected.",
       "category": "badge",
       "path": "src/data/contents/components/badge/variant-22.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/badge",
-      "registryUrl": "https://registry.watermelon.sh/r/badge-22.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/badge-22.json",
+      "previewUrl": "https://melonui.pages.dev/components/badge",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/badge-22.json",
       "dependencies": [
         "react-icons"
       ]
@@ -1192,9 +1103,8 @@ export const catalog: CatalogData = {
       "description": "Square cart icon tile with a numeric count badge pinned to its top right corner.",
       "category": "badge",
       "path": "src/data/contents/components/badge/variant-23.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/badge",
-      "registryUrl": "https://registry.watermelon.sh/r/badge-23.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/badge-23.json",
+      "previewUrl": "https://melonui.pages.dev/components/badge",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/badge-23.json",
       "dependencies": [
         "react-icons"
       ]
@@ -1206,233 +1116,215 @@ export const catalog: CatalogData = {
       "description": "Avatar with a green online status dot on its bottom right corner.",
       "category": "badge",
       "path": "src/data/contents/components/badge/variant-24.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/badge",
-      "registryUrl": "https://registry.watermelon.sh/r/badge-24.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/badge-24.json",
+      "previewUrl": "https://melonui.pages.dev/components/badge",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/badge-24.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "breadcrumb-1",
+      "slug": "breadcrumb-01",
       "title": "Breadcrumb 1",
       "description": "Breadcrumb trail centred inside a rounded bordered bar with default chevron separators.",
       "category": "breadcrumb",
       "path": "src/data/contents/components/breadcrumb/variant-1.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/breadcrumb",
-      "registryUrl": "https://registry.watermelon.sh/r/breadcrumb-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/breadcrumb-1.json",
+      "previewUrl": "https://melonui.pages.dev/components/breadcrumb",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/breadcrumb-1.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "breadcrumb-2",
+      "slug": "breadcrumb-02",
       "title": "Breadcrumb 2",
       "description": "Breadcrumb with a grid icon on the first link, slash separators and an underlined current page.",
       "category": "breadcrumb",
       "path": "src/data/contents/components/breadcrumb/variant-2.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/breadcrumb",
-      "registryUrl": "https://registry.watermelon.sh/r/breadcrumb-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/breadcrumb-2.json",
+      "previewUrl": "https://melonui.pages.dev/components/breadcrumb",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/breadcrumb-2.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "breadcrumb-3",
+      "slug": "breadcrumb-03",
       "title": "Breadcrumb 3",
       "description": "Breadcrumb with an icon before every item, such as home, folder and file, and chevron separators.",
       "category": "breadcrumb",
       "path": "src/data/contents/components/breadcrumb/variant-3.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/breadcrumb",
-      "registryUrl": "https://registry.watermelon.sh/r/breadcrumb-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/breadcrumb-3.json",
+      "previewUrl": "https://melonui.pages.dev/components/breadcrumb",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/breadcrumb-3.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "breadcrumb-4",
+      "slug": "breadcrumb-04",
       "title": "Breadcrumb 4",
       "description": "Breadcrumb with dot separators and a softly shaded highlight behind the current page.",
       "category": "breadcrumb",
       "path": "src/data/contents/components/breadcrumb/variant-4.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/breadcrumb",
-      "registryUrl": "https://registry.watermelon.sh/r/breadcrumb-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/breadcrumb-4.json",
+      "previewUrl": "https://melonui.pages.dev/components/breadcrumb",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/breadcrumb-4.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "breadcrumb-5",
+      "slug": "breadcrumb-05",
       "title": "Breadcrumb 5",
       "description": "Breadcrumb where each step is an outline badge, joined by arrow separators.",
       "category": "breadcrumb",
       "path": "src/data/contents/components/breadcrumb/variant-5.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/breadcrumb",
-      "registryUrl": "https://registry.watermelon.sh/r/breadcrumb-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/breadcrumb-5.json",
+      "previewUrl": "https://melonui.pages.dev/components/breadcrumb",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/breadcrumb-5.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "breadcrumb-6",
+      "slug": "breadcrumb-06",
       "title": "Breadcrumb 6",
       "description": "Badge-style breadcrumb whose last item is a dropdown for switching between sibling pages.",
       "category": "breadcrumb",
       "path": "src/data/contents/components/breadcrumb/variant-6.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/breadcrumb",
-      "registryUrl": "https://registry.watermelon.sh/r/breadcrumb-6.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/breadcrumb-6.json",
+      "previewUrl": "https://melonui.pages.dev/components/breadcrumb",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/breadcrumb-6.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "breadcrumb-7",
+      "slug": "breadcrumb-07",
       "title": "Breadcrumb 7",
       "description": "Breadcrumb with an icon-only home link and a folder icon that opens a menu of hidden sections.",
       "category": "breadcrumb",
       "path": "src/data/contents/components/breadcrumb/variant-7.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/breadcrumb",
-      "registryUrl": "https://registry.watermelon.sh/r/breadcrumb-7.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/breadcrumb-7.json",
+      "previewUrl": "https://melonui.pages.dev/components/breadcrumb",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/breadcrumb-7.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "breadcrumb-8",
+      "slug": "breadcrumb-08",
       "title": "Breadcrumb 8",
       "description": "Compact pill-shaped breadcrumb with a home icon and slash separators.",
       "category": "breadcrumb",
       "path": "src/data/contents/components/breadcrumb/variant-8.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/breadcrumb",
-      "registryUrl": "https://registry.watermelon.sh/r/breadcrumb-8.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/breadcrumb-8.json",
+      "previewUrl": "https://melonui.pages.dev/components/breadcrumb",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/breadcrumb-8.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "button-1",
+      "slug": "button-01",
       "title": "Button 1",
       "description": "Plain solid button using the default shadcn variant with no icon or extra styling.",
       "category": "button",
       "path": "src/data/contents/components/button/variant-1.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button",
-      "registryUrl": "https://registry.watermelon.sh/r/button-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-1.json",
+      "previewUrl": "https://melonui.pages.dev/components/button",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-1.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "button-2",
+      "slug": "button-02",
       "title": "Button 2",
       "description": "Pair of outline Prev and Next buttons with left and right arrow icons for pagination.",
       "category": "button",
       "path": "src/data/contents/components/button/variant-2.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button",
-      "registryUrl": "https://registry.watermelon.sh/r/button-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-2.json",
+      "previewUrl": "https://melonui.pages.dev/components/button",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-2.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "button-3",
+      "slug": "button-03",
       "title": "Button 3",
       "description": "Secondary Discard button beside a primary Save button for form action rows.",
       "category": "button",
       "path": "src/data/contents/components/button/variant-3.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button",
-      "registryUrl": "https://registry.watermelon.sh/r/button-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-3.json",
+      "previewUrl": "https://melonui.pages.dev/components/button",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-3.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "button-4",
+      "slug": "button-04",
       "title": "Button 4",
       "description": "Solid Explore More button whose trailing arrow slides right and grows on hover.",
       "category": "button",
       "path": "src/data/contents/components/button/variant-4.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button",
-      "registryUrl": "https://registry.watermelon.sh/r/button-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-4.json",
+      "previewUrl": "https://melonui.pages.dev/components/button",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-4.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "button-5",
+      "slug": "button-05",
       "title": "Button 5",
       "description": "Disabled solid button with a ban icon showing an unavailable action state.",
       "category": "button",
       "path": "src/data/contents/components/button/variant-5.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button",
-      "registryUrl": "https://registry.watermelon.sh/r/button-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-5.json",
+      "previewUrl": "https://melonui.pages.dev/components/button",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-5.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "button-6",
+      "slug": "button-06",
       "title": "Button 6",
       "description": "Solid button rendered at the small size preset for compact layouts.",
       "category": "button",
       "path": "src/data/contents/components/button/variant-6.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button",
-      "registryUrl": "https://registry.watermelon.sh/r/button-6.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-6.json",
+      "previewUrl": "https://melonui.pages.dev/components/button",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-6.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "button-7",
+      "slug": "button-07",
       "title": "Button 7",
       "description": "Solid button rendered at the large size preset for prominent calls to action.",
       "category": "button",
       "path": "src/data/contents/components/button/variant-7.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button",
-      "registryUrl": "https://registry.watermelon.sh/r/button-7.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-7.json",
+      "previewUrl": "https://melonui.pages.dev/components/button",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-7.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "button-8",
+      "slug": "button-08",
       "title": "Button 8",
       "description": "Extra small solid button with a 24px height and tiny text for dense toolbars.",
       "category": "button",
       "path": "src/data/contents/components/button/variant-8.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button",
-      "registryUrl": "https://registry.watermelon.sh/r/button-8.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-8.json",
+      "previewUrl": "https://melonui.pages.dev/components/button",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-8.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "button-9",
+      "slug": "button-09",
       "title": "Button 9",
       "description": "Disabled loading button with three bouncing dots animated after the Loading label.",
       "category": "button",
       "path": "src/data/contents/components/button/variant-9.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button",
-      "registryUrl": "https://registry.watermelon.sh/r/button-9.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-9.json",
+      "previewUrl": "https://melonui.pages.dev/components/button",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-9.json",
       "dependencies": []
     },
     {
@@ -1442,9 +1334,8 @@ export const catalog: CatalogData = {
       "description": "Sky blue gradient Upgrade button with a lightning icon whose gradient shifts on hover.",
       "category": "button",
       "path": "src/data/contents/components/button/variant-10.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button",
-      "registryUrl": "https://registry.watermelon.sh/r/button-10.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-10.json",
+      "previewUrl": "https://melonui.pages.dev/components/button",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-10.json",
       "dependencies": [
         "react-icons"
       ]
@@ -1456,9 +1347,8 @@ export const catalog: CatalogData = {
       "description": "Destructive Delete button with a red border, tinted red background and trash icon.",
       "category": "button",
       "path": "src/data/contents/components/button/variant-11.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button",
-      "registryUrl": "https://registry.watermelon.sh/r/button-11.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-11.json",
+      "previewUrl": "https://melonui.pages.dev/components/button",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-11.json",
       "dependencies": [
         "react-icons"
       ]
@@ -1470,9 +1360,8 @@ export const catalog: CatalogData = {
       "description": "Fully rounded pill button with a star icon for a Favorite action.",
       "category": "button",
       "path": "src/data/contents/components/button/variant-12.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button",
-      "registryUrl": "https://registry.watermelon.sh/r/button-12.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-12.json",
+      "previewUrl": "https://melonui.pages.dev/components/button",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-12.json",
       "dependencies": [
         "react-icons"
       ]
@@ -1484,9 +1373,8 @@ export const catalog: CatalogData = {
       "description": "Blue outlined Copy button with a light blue tint and copy icon.",
       "category": "button",
       "path": "src/data/contents/components/button/variant-13.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button",
-      "registryUrl": "https://registry.watermelon.sh/r/button-13.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-13.json",
+      "previewUrl": "https://melonui.pages.dev/components/button",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-13.json",
       "dependencies": [
         "react-icons"
       ]
@@ -1498,9 +1386,8 @@ export const catalog: CatalogData = {
       "description": "Dashed border Download button with a primary tint and download icon.",
       "category": "button",
       "path": "src/data/contents/components/button/variant-14.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button",
-      "registryUrl": "https://registry.watermelon.sh/r/button-14.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-14.json",
+      "previewUrl": "https://melonui.pages.dev/components/button",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-14.json",
       "dependencies": [
         "react-icons"
       ]
@@ -1512,9 +1399,8 @@ export const catalog: CatalogData = {
       "description": "Read-only URL field with a truncated link and an attached blue icon-only copy button.",
       "category": "button",
       "path": "src/data/contents/components/button/variant-15.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button",
-      "registryUrl": "https://registry.watermelon.sh/r/button-15.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-15.json",
+      "previewUrl": "https://melonui.pages.dev/components/button",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-15.json",
       "dependencies": [
         "react-icons"
       ]
@@ -1526,9 +1412,8 @@ export const catalog: CatalogData = {
       "description": "Soft blue Save button with a tinted background, no border and a save icon.",
       "category": "button",
       "path": "src/data/contents/components/button/variant-16.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button",
-      "registryUrl": "https://registry.watermelon.sh/r/button-16.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-16.json",
+      "previewUrl": "https://melonui.pages.dev/components/button",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-16.json",
       "dependencies": [
         "react-icons"
       ]
@@ -1540,9 +1425,8 @@ export const catalog: CatalogData = {
       "description": "Soft yellow Warning button with a tinted background and warning triangle icon.",
       "category": "button",
       "path": "src/data/contents/components/button/variant-17.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button",
-      "registryUrl": "https://registry.watermelon.sh/r/button-17.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-17.json",
+      "previewUrl": "https://melonui.pages.dev/components/button",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-17.json",
       "dependencies": [
         "react-icons"
       ]
@@ -1554,9 +1438,8 @@ export const catalog: CatalogData = {
       "description": "Square-cornered Cancel and Confirm pair in soft red and green with trailing circle icons.",
       "category": "button",
       "path": "src/data/contents/components/button/variant-18.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button",
-      "registryUrl": "https://registry.watermelon.sh/r/button-18.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-18.json",
+      "previewUrl": "https://melonui.pages.dev/components/button",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-18.json",
       "dependencies": [
         "react-icons"
       ]
@@ -1568,9 +1451,8 @@ export const catalog: CatalogData = {
       "description": "Ghost Back button whose left arrow nudges further left on hover.",
       "category": "button",
       "path": "src/data/contents/components/button/variant-19.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button",
-      "registryUrl": "https://registry.watermelon.sh/r/button-19.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-19.json",
+      "previewUrl": "https://melonui.pages.dev/components/button",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-19.json",
       "dependencies": [
         "react-icons"
       ]
@@ -1582,9 +1464,8 @@ export const catalog: CatalogData = {
       "description": "Text link styled as a button with an underline that grows from the center on hover.",
       "category": "button",
       "path": "src/data/contents/components/button/variant-20.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button",
-      "registryUrl": "https://registry.watermelon.sh/r/button-20.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-20.json",
+      "previewUrl": "https://melonui.pages.dev/components/button",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-20.json",
       "dependencies": []
     },
     {
@@ -1594,9 +1475,8 @@ export const catalog: CatalogData = {
       "description": "Row of outline icon-only social login buttons for Google, X, Facebook and GitHub.",
       "category": "button",
       "path": "src/data/contents/components/button/variant-21.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button",
-      "registryUrl": "https://registry.watermelon.sh/r/button-21.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-21.json",
+      "previewUrl": "https://melonui.pages.dev/components/button",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-21.json",
       "dependencies": [
         "react-icons"
       ]
@@ -1608,9 +1488,8 @@ export const catalog: CatalogData = {
       "description": "Stacked full-width Continue with Google, X, Facebook and GitHub buttons in brand colors.",
       "category": "button",
       "path": "src/data/contents/components/button/variant-22.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button",
-      "registryUrl": "https://registry.watermelon.sh/r/button-22.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-22.json",
+      "previewUrl": "https://melonui.pages.dev/components/button",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-22.json",
       "dependencies": [
         "react-icons"
       ]
@@ -1622,9 +1501,8 @@ export const catalog: CatalogData = {
       "description": "Outline Inbox button with a bell icon and a red count badge pinned to the corner.",
       "category": "button",
       "path": "src/data/contents/components/button/variant-23.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button",
-      "registryUrl": "https://registry.watermelon.sh/r/button-23.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-23.json",
+      "previewUrl": "https://melonui.pages.dev/components/button",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-23.json",
       "dependencies": [
         "react-icons"
       ]
@@ -1636,9 +1514,8 @@ export const catalog: CatalogData = {
       "description": "Solid profile button with a small avatar image beside the username handle.",
       "category": "button",
       "path": "src/data/contents/components/button/variant-24.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button",
-      "registryUrl": "https://registry.watermelon.sh/r/button-24.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-24.json",
+      "previewUrl": "https://melonui.pages.dev/components/button",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-24.json",
       "dependencies": []
     },
     {
@@ -1648,9 +1525,8 @@ export const catalog: CatalogData = {
       "description": "Link-style submit button that spins while loading, then shows a green or red result.",
       "category": "button",
       "path": "src/data/contents/components/button/variant-25.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button",
-      "registryUrl": "https://registry.watermelon.sh/r/button-25.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-25.json",
+      "previewUrl": "https://melonui.pages.dev/components/button",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-25.json",
       "dependencies": [
         "react-icons"
       ]
@@ -1662,9 +1538,8 @@ export const catalog: CatalogData = {
       "description": "Icon-only theme toggle that swaps between a yellow sun and a blue moon on click.",
       "category": "button",
       "path": "src/data/contents/components/button/variant-26.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button",
-      "registryUrl": "https://registry.watermelon.sh/r/button-26.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-26.json",
+      "previewUrl": "https://melonui.pages.dev/components/button",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-26.json",
       "dependencies": [
         "react-icons"
       ]
@@ -1676,9 +1551,8 @@ export const catalog: CatalogData = {
       "description": "Ghost icon-only menu toggle that switches between a hamburger and a close icon.",
       "category": "button",
       "path": "src/data/contents/components/button/variant-27.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button",
-      "registryUrl": "https://registry.watermelon.sh/r/button-27.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-27.json",
+      "previewUrl": "https://melonui.pages.dev/components/button",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-27.json",
       "dependencies": [
         "react-icons"
       ]
@@ -1690,9 +1564,8 @@ export const catalog: CatalogData = {
       "description": "Round secondary plus icon button with a tooltip reading Add new item.",
       "category": "button",
       "path": "src/data/contents/components/button/variant-28.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button",
-      "registryUrl": "https://registry.watermelon.sh/r/button-28.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-28.json",
+      "previewUrl": "https://melonui.pages.dev/components/button",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-28.json",
       "dependencies": [
         "react-icons"
       ]
@@ -1704,9 +1577,8 @@ export const catalog: CatalogData = {
       "description": "Outline icon-only bookmark toggle that fills the bookmark in blue when active.",
       "category": "button",
       "path": "src/data/contents/components/button/variant-29.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button",
-      "registryUrl": "https://registry.watermelon.sh/r/button-29.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-29.json",
+      "previewUrl": "https://melonui.pages.dev/components/button",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-29.json",
       "dependencies": [
         "react-icons"
       ]
@@ -1718,9 +1590,8 @@ export const catalog: CatalogData = {
       "description": "Icon-only destructive gradient button with an alert triangle and hover gradient shift.",
       "category": "button",
       "path": "src/data/contents/components/button/variant-30.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button",
-      "registryUrl": "https://registry.watermelon.sh/r/button-30.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-30.json",
+      "previewUrl": "https://melonui.pages.dev/components/button",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-30.json",
       "dependencies": [
         "react-icons"
       ]
@@ -1732,9 +1603,8 @@ export const catalog: CatalogData = {
       "description": "Get Started button with a primary color gradient that shifts position on hover.",
       "category": "button",
       "path": "src/data/contents/components/button/variant-31.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button",
-      "registryUrl": "https://registry.watermelon.sh/r/button-31.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-31.json",
+      "previewUrl": "https://melonui.pages.dev/components/button",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-31.json",
       "dependencies": []
     },
     {
@@ -1744,9 +1614,8 @@ export const catalog: CatalogData = {
       "description": "Outline Post button with the share icon inside a filled square tile on the left.",
       "category": "button",
       "path": "src/data/contents/components/button/variant-32.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button",
-      "registryUrl": "https://registry.watermelon.sh/r/button-32.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-32.json",
+      "previewUrl": "https://melonui.pages.dev/components/button",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-32.json",
       "dependencies": [
         "react-icons"
       ]
@@ -1758,9 +1627,8 @@ export const catalog: CatalogData = {
       "description": "Outline Inbox button with a mail icon and an inline 99+ destructive badge.",
       "category": "button",
       "path": "src/data/contents/components/button/variant-33.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button",
-      "registryUrl": "https://registry.watermelon.sh/r/button-33.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-33.json",
+      "previewUrl": "https://melonui.pages.dev/components/button",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-33.json",
       "dependencies": [
         "react-icons"
       ]
@@ -1772,9 +1640,8 @@ export const catalog: CatalogData = {
       "description": "Outline copy-to-clipboard button that animates the icon to a green check and shows Copied.",
       "category": "button",
       "path": "src/data/contents/components/button/variant-34.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button",
-      "registryUrl": "https://registry.watermelon.sh/r/button-34.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-34.json",
+      "previewUrl": "https://melonui.pages.dev/components/button",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-34.json",
       "dependencies": [
         "react-icons"
       ]
@@ -1786,9 +1653,8 @@ export const catalog: CatalogData = {
       "description": "Destructive gradient Delete button with a trash icon and a hover gradient shift.",
       "category": "button",
       "path": "src/data/contents/components/button/variant-35.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button",
-      "registryUrl": "https://registry.watermelon.sh/r/button-35.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-35.json",
+      "previewUrl": "https://melonui.pages.dev/components/button",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-35.json",
       "dependencies": [
         "react-icons"
       ]
@@ -1800,9 +1666,8 @@ export const catalog: CatalogData = {
       "description": "Outline icon-only messages button with a primary count badge on its top corner.",
       "category": "button",
       "path": "src/data/contents/components/button/variant-36.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button",
-      "registryUrl": "https://registry.watermelon.sh/r/button-36.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-36.json",
+      "previewUrl": "https://melonui.pages.dev/components/button",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-36.json",
       "dependencies": [
         "react-icons"
       ]
@@ -1814,9 +1679,8 @@ export const catalog: CatalogData = {
       "description": "Soft green icon-only button with a double checkmark for confirming or marking done.",
       "category": "button",
       "path": "src/data/contents/components/button/variant-37.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button",
-      "registryUrl": "https://registry.watermelon.sh/r/button-37.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-37.json",
+      "previewUrl": "https://melonui.pages.dev/components/button",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-37.json",
       "dependencies": [
         "react-icons"
       ]
@@ -1828,135 +1692,125 @@ export const catalog: CatalogData = {
       "description": "Outline notification bell icon button with a small bouncing sky blue dot indicator.",
       "category": "button",
       "path": "src/data/contents/components/button/variant-38.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button",
-      "registryUrl": "https://registry.watermelon.sh/r/button-38.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-38.json",
+      "previewUrl": "https://melonui.pages.dev/components/button",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-38.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "button-group-1",
+      "slug": "button-group-01",
       "title": "ButtonGroup 1",
       "description": "Upload button joined to a static count segment that reads 24 files.",
       "category": "button-group",
       "path": "src/data/contents/components/button-group/variant-1.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button-group",
-      "registryUrl": "https://registry.watermelon.sh/r/button-group-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-group-1.json",
+      "previewUrl": "https://melonui.pages.dev/components/button-group",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-group-1.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "button-group-2",
+      "slug": "button-group-02",
       "title": "ButtonGroup 2",
       "description": "Save button with a counter segment, where clicking fills the bookmark icon and updates the count.",
       "category": "button-group",
       "path": "src/data/contents/components/button-group/variant-2.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button-group",
-      "registryUrl": "https://registry.watermelon.sh/r/button-group-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-group-2.json",
+      "previewUrl": "https://melonui.pages.dev/components/button-group",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-group-2.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "button-group-3",
+      "slug": "button-group-03",
       "title": "ButtonGroup 3",
       "description": "Toolbar of five outline icon buttons for layers, comment, style, trim and enhance, each with a tooltip.",
       "category": "button-group",
       "path": "src/data/contents/components/button-group/variant-3.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button-group",
-      "registryUrl": "https://registry.watermelon.sh/r/button-group-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-group-3.json",
+      "previewUrl": "https://melonui.pages.dev/components/button-group",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-group-3.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "button-group-4",
+      "slug": "button-group-04",
       "title": "ButtonGroup 4",
       "description": "Pill-shaped filled media control group with restart, play, pause and next icon buttons and tooltips.",
       "category": "button-group",
       "path": "src/data/contents/components/button-group/variant-4.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button-group",
-      "registryUrl": "https://registry.watermelon.sh/r/button-group-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-group-4.json",
+      "previewUrl": "https://melonui.pages.dev/components/button-group",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-group-4.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "button-group-5",
+      "slug": "button-group-05",
       "title": "ButtonGroup 5",
       "description": "Round-ended row of colour-coded icon links that tint their background in a matching colour on hover.",
       "category": "button-group",
       "path": "src/data/contents/components/button-group/variant-5.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button-group",
-      "registryUrl": "https://registry.watermelon.sh/r/button-group-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-group-5.json",
+      "previewUrl": "https://melonui.pages.dev/components/button-group",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-group-5.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "button-group-6",
+      "slug": "button-group-06",
       "title": "ButtonGroup 6",
       "description": "Quantity stepper with minus and plus buttons around a count limited from 0 to 5.",
       "category": "button-group",
       "path": "src/data/contents/components/button-group/variant-6.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button-group",
-      "registryUrl": "https://registry.watermelon.sh/r/button-group-6.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-group-6.json",
+      "previewUrl": "https://melonui.pages.dev/components/button-group",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-group-6.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "button-group-7",
+      "slug": "button-group-07",
       "title": "ButtonGroup 7",
       "description": "Filled width stepper that adjusts a pixel value in steps of 8 between 120 and 320.",
       "category": "button-group",
       "path": "src/data/contents/components/button-group/variant-7.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button-group",
-      "registryUrl": "https://registry.watermelon.sh/r/button-group-7.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-group-7.json",
+      "previewUrl": "https://melonui.pages.dev/components/button-group",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-group-7.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "button-group-8",
+      "slug": "button-group-08",
       "title": "ButtonGroup 8",
       "description": "Open preview link button joined to an icon button that opens the preview in a new tab.",
       "category": "button-group",
       "path": "src/data/contents/components/button-group/variant-8.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button-group",
-      "registryUrl": "https://registry.watermelon.sh/r/button-group-8.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-group-8.json",
+      "previewUrl": "https://melonui.pages.dev/components/button-group",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-group-8.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "button-group-9",
+      "slug": "button-group-09",
       "title": "ButtonGroup 9",
       "description": "Pill-shaped group of outline buttons with icons and labels for customize, clone and archive.",
       "category": "button-group",
       "path": "src/data/contents/components/button-group/variant-9.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button-group",
-      "registryUrl": "https://registry.watermelon.sh/r/button-group-9.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-group-9.json",
+      "previewUrl": "https://melonui.pages.dev/components/button-group",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-group-9.json",
       "dependencies": [
         "lucide-react"
       ]
@@ -1968,9 +1822,8 @@ export const catalog: CatalogData = {
       "description": "Dark rounded pair of icon buttons for rotating left and right.",
       "category": "button-group",
       "path": "src/data/contents/components/button-group/variant-10.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button-group",
-      "registryUrl": "https://registry.watermelon.sh/r/button-group-10.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-group-10.json",
+      "previewUrl": "https://melonui.pages.dev/components/button-group",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-group-10.json",
       "dependencies": [
         "lucide-react"
       ]
@@ -1982,9 +1835,8 @@ export const catalog: CatalogData = {
       "description": "Split button whose chevron opens a menu to choose the send action, each with a description.",
       "category": "button-group",
       "path": "src/data/contents/components/button-group/variant-11.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button-group",
-      "registryUrl": "https://registry.watermelon.sh/r/button-group-11.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-group-11.json",
+      "previewUrl": "https://melonui.pages.dev/components/button-group",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-group-11.json",
       "dependencies": [
         "lucide-react"
       ]
@@ -1996,129 +1848,119 @@ export const catalog: CatalogData = {
       "description": "Compact segmented bar of ghost buttons with small icons and labels inside a ringed tray.",
       "category": "button-group",
       "path": "src/data/contents/components/button-group/variant-12.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/button-group",
-      "registryUrl": "https://registry.watermelon.sh/r/button-group-12.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/button-group-12.json",
+      "previewUrl": "https://melonui.pages.dev/components/button-group",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/button-group-12.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "calendar-1",
+      "slug": "calendar-01",
       "title": "Calendar 1",
       "description": "Basic single-month date picker that preselects today and lets you choose one day.",
       "category": "calendar",
       "path": "src/data/contents/components/calendar/variant-1.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/calendar",
-      "registryUrl": "https://registry.watermelon.sh/r/calendar-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/calendar-1.json",
+      "previewUrl": "https://melonui.pages.dev/components/calendar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/calendar-1.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "calendar-2",
+      "slug": "calendar-02",
       "title": "Calendar 2",
       "description": "Two months shown side by side for picking a single date across a month boundary.",
       "category": "calendar",
       "path": "src/data/contents/components/calendar/variant-2.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/calendar",
-      "registryUrl": "https://registry.watermelon.sh/r/calendar-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/calendar-2.json",
+      "previewUrl": "https://melonui.pages.dev/components/calendar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/calendar-2.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "calendar-3",
+      "slug": "calendar-03",
       "title": "Calendar 3",
       "description": "Single-month calendar for selecting a start and end date range.",
       "category": "calendar",
       "path": "src/data/contents/components/calendar/variant-3.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/calendar",
-      "registryUrl": "https://registry.watermelon.sh/r/calendar-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/calendar-3.json",
+      "previewUrl": "https://melonui.pages.dev/components/calendar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/calendar-3.json",
       "dependencies": [
         "react-day-picker"
       ]
     },
     {
       "kind": "components",
-      "slug": "calendar-4",
+      "slug": "calendar-04",
       "title": "Calendar 4",
       "description": "Two-month range picker showing a longer date span across adjacent months.",
       "category": "calendar",
       "path": "src/data/contents/components/calendar/variant-4.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/calendar",
-      "registryUrl": "https://registry.watermelon.sh/r/calendar-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/calendar-4.json",
+      "previewUrl": "https://melonui.pages.dev/components/calendar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/calendar-4.json",
       "dependencies": [
         "react-day-picker"
       ]
     },
     {
       "kind": "components",
-      "slug": "calendar-5",
+      "slug": "calendar-05",
       "title": "Calendar 5",
       "description": "Range calendar that enforces a minimum span of five days between start and end.",
       "category": "calendar",
       "path": "src/data/contents/components/calendar/variant-5.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/calendar",
-      "registryUrl": "https://registry.watermelon.sh/r/calendar-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/calendar-5.json",
+      "previewUrl": "https://melonui.pages.dev/components/calendar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/calendar-5.json",
       "dependencies": [
         "react-day-picker"
       ]
     },
     {
       "kind": "components",
-      "slug": "calendar-6",
+      "slug": "calendar-06",
       "title": "Calendar 6",
       "description": "Single-date calendar that disables every day before a set minimum date.",
       "category": "calendar",
       "path": "src/data/contents/components/calendar/variant-6.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/calendar",
-      "registryUrl": "https://registry.watermelon.sh/r/calendar-6.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/calendar-6.json",
+      "previewUrl": "https://melonui.pages.dev/components/calendar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/calendar-6.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "calendar-7",
+      "slug": "calendar-07",
       "title": "Calendar 7",
       "description": "Range calendar with Saturdays and Sundays disabled and excluded from the selection.",
       "category": "calendar",
       "path": "src/data/contents/components/calendar/variant-7.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/calendar",
-      "registryUrl": "https://registry.watermelon.sh/r/calendar-7.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/calendar-7.json",
+      "previewUrl": "https://melonui.pages.dev/components/calendar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/calendar-7.json",
       "dependencies": [
         "react-day-picker"
       ]
     },
     {
       "kind": "components",
-      "slug": "calendar-8",
+      "slug": "calendar-08",
       "title": "Calendar 8",
       "description": "Range picker in a card with a language select that switches between English and Hindi numerals.",
       "category": "calendar",
       "path": "src/data/contents/components/calendar/variant-8.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/calendar",
-      "registryUrl": "https://registry.watermelon.sh/r/calendar-8.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/calendar-8.json",
+      "previewUrl": "https://melonui.pages.dev/components/calendar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/calendar-8.json",
       "dependencies": [
         "react-day-picker"
       ]
     },
     {
       "kind": "components",
-      "slug": "calendar-9",
+      "slug": "calendar-09",
       "title": "Calendar 9",
       "description": "Single-date calendar with month and year dropdowns in the header for fast jumping.",
       "category": "calendar",
       "path": "src/data/contents/components/calendar/variant-9.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/calendar",
-      "registryUrl": "https://registry.watermelon.sh/r/calendar-9.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/calendar-9.json",
+      "previewUrl": "https://melonui.pages.dev/components/calendar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/calendar-9.json",
       "dependencies": []
     },
     {
@@ -2128,9 +1970,8 @@ export const catalog: CatalogData = {
       "description": "Calendar with large day cells that scale with the width of their container.",
       "category": "calendar",
       "path": "src/data/contents/components/calendar/variant-10.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/calendar",
-      "registryUrl": "https://registry.watermelon.sh/r/calendar-10.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/calendar-10.json",
+      "previewUrl": "https://melonui.pages.dev/components/calendar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/calendar-10.json",
       "dependencies": []
     },
     {
@@ -2140,9 +1981,8 @@ export const catalog: CatalogData = {
       "description": "Calendar card with an agenda list of color-coded events and an add event button below.",
       "category": "calendar",
       "path": "src/data/contents/components/calendar/variant-11.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/calendar",
-      "registryUrl": "https://registry.watermelon.sh/r/calendar-11.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/calendar-11.json",
+      "previewUrl": "https://melonui.pages.dev/components/calendar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/calendar-11.json",
       "dependencies": [
         "little-date",
         "lucide-react"
@@ -2155,9 +1995,8 @@ export const catalog: CatalogData = {
       "description": "Multi-date calendar that lets you pick up to five separate days.",
       "category": "calendar",
       "path": "src/data/contents/components/calendar/variant-12.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/calendar",
-      "registryUrl": "https://registry.watermelon.sh/r/calendar-12.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/calendar-12.json",
+      "previewUrl": "https://melonui.pages.dev/components/calendar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/calendar-12.json",
       "dependencies": []
     },
     {
@@ -2167,9 +2006,8 @@ export const catalog: CatalogData = {
       "description": "Single-date calendar with circular day cells and an orange selected day.",
       "category": "calendar",
       "path": "src/data/contents/components/calendar/variant-13.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/calendar",
-      "registryUrl": "https://registry.watermelon.sh/r/calendar-13.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/calendar-13.json",
+      "previewUrl": "https://melonui.pages.dev/components/calendar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/calendar-13.json",
       "dependencies": []
     },
     {
@@ -2179,9 +2017,8 @@ export const catalog: CatalogData = {
       "description": "Range calendar with orange round start and end caps joined by a soft orange band.",
       "category": "calendar",
       "path": "src/data/contents/components/calendar/variant-14.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/calendar",
-      "registryUrl": "https://registry.watermelon.sh/r/calendar-14.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/calendar-14.json",
+      "previewUrl": "https://melonui.pages.dev/components/calendar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/calendar-14.json",
       "dependencies": [
         "react-day-picker"
       ]
@@ -2193,9 +2030,8 @@ export const catalog: CatalogData = {
       "description": "Calendar with the month title on the left and navigation arrows aligned right.",
       "category": "calendar",
       "path": "src/data/contents/components/calendar/variant-15.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/calendar",
-      "registryUrl": "https://registry.watermelon.sh/r/calendar-15.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/calendar-15.json",
+      "previewUrl": "https://melonui.pages.dev/components/calendar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/calendar-15.json",
       "dependencies": []
     },
     {
@@ -2205,9 +2041,8 @@ export const catalog: CatalogData = {
       "description": "Calendar with navigation arrows on the left and the month title aligned right.",
       "category": "calendar",
       "path": "src/data/contents/components/calendar/variant-16.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/calendar",
-      "registryUrl": "https://registry.watermelon.sh/r/calendar-16.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/calendar-16.json",
+      "previewUrl": "https://melonui.pages.dev/components/calendar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/calendar-16.json",
       "dependencies": []
     },
     {
@@ -2217,9 +2052,8 @@ export const catalog: CatalogData = {
       "description": "Single-date calendar that shows ISO week numbers in a column beside each row.",
       "category": "calendar",
       "path": "src/data/contents/components/calendar/variant-17.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/calendar",
-      "registryUrl": "https://registry.watermelon.sh/r/calendar-17.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/calendar-17.json",
+      "previewUrl": "https://melonui.pages.dev/components/calendar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/calendar-17.json",
       "dependencies": []
     },
     {
@@ -2229,9 +2063,8 @@ export const catalog: CatalogData = {
       "description": "Booking card calendar with a Today button that jumps back to the current date.",
       "category": "calendar",
       "path": "src/data/contents/components/calendar/variant-18.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/calendar",
-      "registryUrl": "https://registry.watermelon.sh/r/calendar-18.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/calendar-18.json",
+      "previewUrl": "https://melonui.pages.dev/components/calendar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/calendar-18.json",
       "dependencies": []
     },
     {
@@ -2241,9 +2074,8 @@ export const catalog: CatalogData = {
       "description": "Calendar card with a date input above that stays in sync with the selected day.",
       "category": "calendar",
       "path": "src/data/contents/components/calendar/variant-19.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/calendar",
-      "registryUrl": "https://registry.watermelon.sh/r/calendar-19.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/calendar-19.json",
+      "previewUrl": "https://melonui.pages.dev/components/calendar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/calendar-19.json",
       "dependencies": [
         "date-fns",
         "lucide-react"
@@ -2256,9 +2088,8 @@ export const catalog: CatalogData = {
       "description": "Calendar card paired with a time input with a clock icon for date and time entry.",
       "category": "calendar",
       "path": "src/data/contents/components/calendar/variant-20.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/calendar",
-      "registryUrl": "https://registry.watermelon.sh/r/calendar-20.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/calendar-20.json",
+      "previewUrl": "https://melonui.pages.dev/components/calendar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/calendar-20.json",
       "dependencies": [
         "lucide-react"
       ]
@@ -2270,9 +2101,8 @@ export const catalog: CatalogData = {
       "description": "Calendar whose month title opens a scrollable year and month grid from 1980 to 2030.",
       "category": "calendar",
       "path": "src/data/contents/components/calendar/variant-21.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/calendar",
-      "registryUrl": "https://registry.watermelon.sh/r/calendar-21.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/calendar-21.json",
+      "previewUrl": "https://melonui.pages.dev/components/calendar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/calendar-21.json",
       "dependencies": [
         "date-fns",
         "lucide-react",
@@ -2286,9 +2116,8 @@ export const catalog: CatalogData = {
       "description": "Single-date calendar with quick preset buttons such as Today, Tomorrow and In a week.",
       "category": "calendar",
       "path": "src/data/contents/components/calendar/variant-22.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/calendar",
-      "registryUrl": "https://registry.watermelon.sh/r/calendar-22.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/calendar-22.json",
+      "previewUrl": "https://melonui.pages.dev/components/calendar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/calendar-22.json",
       "dependencies": [
         "date-fns"
       ]
@@ -2300,9 +2129,8 @@ export const catalog: CatalogData = {
       "description": "Range calendar with preset buttons like Last 7 days, Month to date and Last year.",
       "category": "calendar",
       "path": "src/data/contents/components/calendar/variant-23.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/calendar",
-      "registryUrl": "https://registry.watermelon.sh/r/calendar-23.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/calendar-23.json",
+      "previewUrl": "https://melonui.pages.dev/components/calendar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/calendar-23.json",
       "dependencies": [
         "date-fns",
         "react-day-picker"
@@ -2315,9 +2143,8 @@ export const catalog: CatalogData = {
       "description": "Appointment booking card with booked days struck through and a scrolling list of time slots.",
       "category": "calendar",
       "path": "src/data/contents/components/calendar/variant-24.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/calendar",
-      "registryUrl": "https://registry.watermelon.sh/r/calendar-24.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/calendar-24.json",
+      "previewUrl": "https://melonui.pages.dev/components/calendar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/calendar-24.json",
       "dependencies": [
         "lucide-react"
       ]
@@ -2329,119 +2156,109 @@ export const catalog: CatalogData = {
       "description": "Calendar that shows a price under each day, highlighting cheaper days in green.",
       "category": "calendar",
       "path": "src/data/contents/components/calendar/variant-25.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/calendar",
-      "registryUrl": "https://registry.watermelon.sh/r/calendar-25.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/calendar-25.json",
+      "previewUrl": "https://melonui.pages.dev/components/calendar",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/calendar-25.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "card-1",
+      "slug": "card-01",
       "title": "Card 1",
       "description": "Sign-in card with work email and access code fields, a reset link and an email link option.",
       "category": "card",
       "path": "src/data/contents/components/card/variant-1.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/card",
-      "registryUrl": "https://registry.watermelon.sh/r/card-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/card-1.json",
+      "previewUrl": "https://melonui.pages.dev/components/card",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/card-1.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "card-2",
+      "slug": "card-02",
       "title": "Card 2",
       "description": "Meeting notes card with a numbered action list and overlapping collaborator avatars that show names on hover.",
       "category": "card",
       "path": "src/data/contents/components/card/variant-2.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/card",
-      "registryUrl": "https://registry.watermelon.sh/r/card-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/card-2.json",
+      "previewUrl": "https://melonui.pages.dev/components/card",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/card-2.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "card-3",
+      "slug": "card-03",
       "title": "Card 3",
       "description": "Team card listing members with avatars and roles in a two-column grid, plus an invite teammate tile.",
       "category": "card",
       "path": "src/data/contents/components/card/variant-3.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/card",
-      "registryUrl": "https://registry.watermelon.sh/r/card-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/card-3.json",
+      "previewUrl": "https://melonui.pages.dev/components/card",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/card-3.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "card-4",
+      "slug": "card-04",
       "title": "Card 4",
       "description": "Image card with the title and description placed above a rounded 4:3 photo.",
       "category": "card",
       "path": "src/data/contents/components/card/variant-4.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/card",
-      "registryUrl": "https://registry.watermelon.sh/r/card-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/card-4.json",
+      "previewUrl": "https://melonui.pages.dev/components/card",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/card-4.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "card-5",
+      "slug": "card-05",
       "title": "Card 5",
       "description": "Media card with a full-bleed image on top and View Details and Save Reference buttons below.",
       "category": "card",
       "path": "src/data/contents/components/card/variant-5.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/card",
-      "registryUrl": "https://registry.watermelon.sh/r/card-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/card-5.json",
+      "previewUrl": "https://melonui.pages.dev/components/card",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/card-5.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "card-6",
+      "slug": "card-06",
       "title": "Card 6",
       "description": "Horizontal media card with the image on the left and text with a single action on the right.",
       "category": "card",
       "path": "src/data/contents/components/card/variant-6.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/card",
-      "registryUrl": "https://registry.watermelon.sh/r/card-6.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/card-6.json",
+      "previewUrl": "https://melonui.pages.dev/components/card",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/card-6.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "card-7",
+      "slug": "card-07",
       "title": "Card 7",
       "description": "Image card with the title and description overlaid on a dark gradient at the bottom of the photo.",
       "category": "card",
       "path": "src/data/contents/components/card/variant-7.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/card",
-      "registryUrl": "https://registry.watermelon.sh/r/card-7.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/card-7.json",
+      "previewUrl": "https://melonui.pages.dev/components/card",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/card-7.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "card-8",
+      "slug": "card-08",
       "title": "Card 8",
       "description": "Plain text card with a title and body copy on a light sky blue background.",
       "category": "card",
       "path": "src/data/contents/components/card/variant-8.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/card",
-      "registryUrl": "https://registry.watermelon.sh/r/card-8.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/card-8.json",
+      "previewUrl": "https://melonui.pages.dev/components/card",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/card-8.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "card-9",
+      "slug": "card-09",
       "title": "Card 9",
       "description": "Square-cornered text card with a sky blue border, a sky blue title and a heavy drop shadow.",
       "category": "card",
       "path": "src/data/contents/components/card/variant-9.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/card",
-      "registryUrl": "https://registry.watermelon.sh/r/card-9.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/card-9.json",
+      "previewUrl": "https://melonui.pages.dev/components/card",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/card-9.json",
       "dependencies": []
     },
     {
@@ -2451,9 +2268,8 @@ export const catalog: CatalogData = {
       "description": "Card with Overview, Activity and Files tabs that swap the text content shown inside it.",
       "category": "card",
       "path": "src/data/contents/components/card/variant-10.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/card",
-      "registryUrl": "https://registry.watermelon.sh/r/card-10.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/card-10.json",
+      "previewUrl": "https://melonui.pages.dev/components/card",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/card-10.json",
       "dependencies": []
     },
     {
@@ -2463,9 +2279,8 @@ export const catalog: CatalogData = {
       "description": "Social post card with a verified author, square photo, toggleable like, comment, share, save and hashtags.",
       "category": "card",
       "path": "src/data/contents/components/card/variant-11.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/card",
-      "registryUrl": "https://registry.watermelon.sh/r/card-11.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/card-11.json",
+      "previewUrl": "https://melonui.pages.dev/components/card",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/card-11.json",
       "dependencies": [
         "lucide-react"
       ]
@@ -2477,9 +2292,8 @@ export const catalog: CatalogData = {
       "description": "Product card with a shoe image, heart favourite toggle, size and colour badges, price and Add to cart.",
       "category": "card",
       "path": "src/data/contents/components/card/variant-12.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/card",
-      "registryUrl": "https://registry.watermelon.sh/r/card-12.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/card-12.json",
+      "previewUrl": "https://melonui.pages.dev/components/card",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/card-12.json",
       "dependencies": [
         "lucide-react"
       ]
@@ -2491,9 +2305,8 @@ export const catalog: CatalogData = {
       "description": "Testimonial card with a dash-boxed highlighted phrase, author avatar and handle, and a five-star rating.",
       "category": "card",
       "path": "src/data/contents/components/card/variant-13.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/card",
-      "registryUrl": "https://registry.watermelon.sh/r/card-13.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/card-13.json",
+      "previewUrl": "https://melonui.pages.dev/components/card",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/card-13.json",
       "dependencies": [
         "lucide-react"
       ]
@@ -2505,9 +2318,8 @@ export const catalog: CatalogData = {
       "description": "Dismissible promo card with a sparkle icon, centred message and a Book a review button.",
       "category": "card",
       "path": "src/data/contents/components/card/variant-14.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/card",
-      "registryUrl": "https://registry.watermelon.sh/r/card-14.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/card-14.json",
+      "previewUrl": "https://melonui.pages.dev/components/card",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/card-14.json",
       "dependencies": [
         "lucide-react"
       ]
@@ -2519,32 +2331,30 @@ export const catalog: CatalogData = {
       "description": "Row of three joined gallery cards with wide images that stack vertically on smaller screens.",
       "category": "card",
       "path": "src/data/contents/components/card/variant-15.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/card",
+      "previewUrl": "https://melonui.pages.dev/components/card",
       "installCommand": "npx shadcn@latest add Card",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "checkbox-1",
+      "slug": "checkbox-01",
       "title": "Checkbox 1",
       "description": "Basic checkbox with a sky blue checked state and a clickable label beside it.",
       "category": "checkbox",
       "path": "src/data/contents/components/checkbox/variant-1.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/checkbox",
-      "registryUrl": "https://registry.watermelon.sh/r/checkbox-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/checkbox-1.json",
+      "previewUrl": "https://melonui.pages.dev/components/checkbox",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/checkbox-1.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "checkbox-2",
+      "slug": "checkbox-02",
       "title": "Checkbox 2",
       "description": "Checkbox that starts in an indeterminate state with a minus sign, plus a label and helper text.",
       "category": "checkbox",
       "path": "src/data/contents/components/checkbox/variant-2.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/checkbox",
-      "registryUrl": "https://registry.watermelon.sh/r/checkbox-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/checkbox-2.json",
+      "previewUrl": "https://melonui.pages.dev/components/checkbox",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/checkbox-2.json",
       "dependencies": [
         "@base-ui/react",
         "lucide-react"
@@ -2552,86 +2362,79 @@ export const catalog: CatalogData = {
     },
     {
       "kind": "components",
-      "slug": "checkbox-3",
+      "slug": "checkbox-03",
       "title": "Checkbox 3",
       "description": "Checkbox with a dashed border that fills sky blue when checked.",
       "category": "checkbox",
       "path": "src/data/contents/components/checkbox/variant-3.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/checkbox",
-      "registryUrl": "https://registry.watermelon.sh/r/checkbox-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/checkbox-3.json",
+      "previewUrl": "https://melonui.pages.dev/components/checkbox",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/checkbox-3.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "checkbox-4",
+      "slug": "checkbox-04",
       "title": "Checkbox 4",
       "description": "To-do style checkbox that strikes through and greys out its label when checked.",
       "category": "checkbox",
       "path": "src/data/contents/components/checkbox/variant-4.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/checkbox",
-      "registryUrl": "https://registry.watermelon.sh/r/checkbox-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/checkbox-4.json",
+      "previewUrl": "https://melonui.pages.dev/components/checkbox",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/checkbox-4.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "checkbox-5",
+      "slug": "checkbox-05",
       "title": "Checkbox 5",
       "description": "Three checkboxes side by side in default, medium and large sizes.",
       "category": "checkbox",
       "path": "src/data/contents/components/checkbox/variant-5.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/checkbox",
-      "registryUrl": "https://registry.watermelon.sh/r/checkbox-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/checkbox-5.json",
+      "previewUrl": "https://melonui.pages.dev/components/checkbox",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/checkbox-5.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "checkbox-6",
+      "slug": "checkbox-06",
       "title": "Checkbox 6",
       "description": "Selectable chip checkboxes for snack options, where the tick only appears inside selected chips.",
       "category": "checkbox",
       "path": "src/data/contents/components/checkbox/variant-6.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/checkbox",
-      "registryUrl": "https://registry.watermelon.sh/r/checkbox-6.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/checkbox-6.json",
+      "previewUrl": "https://melonui.pages.dev/components/checkbox",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/checkbox-6.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "checkbox-7",
+      "slug": "checkbox-07",
       "title": "Checkbox 7",
       "description": "Checkbox with a bold label and a smaller terms description underneath it.",
       "category": "checkbox",
       "path": "src/data/contents/components/checkbox/variant-7.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/checkbox",
-      "registryUrl": "https://registry.watermelon.sh/r/checkbox-7.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/checkbox-7.json",
+      "previewUrl": "https://melonui.pages.dev/components/checkbox",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/checkbox-7.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "checkbox-8",
+      "slug": "checkbox-08",
       "title": "Checkbox 8",
       "description": "Horizontal group of checkboxes under a Team roles heading for picking several options.",
       "category": "checkbox",
       "path": "src/data/contents/components/checkbox/variant-8.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/checkbox",
-      "registryUrl": "https://registry.watermelon.sh/r/checkbox-8.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/checkbox-8.json",
+      "previewUrl": "https://melonui.pages.dev/components/checkbox",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/checkbox-8.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "checkbox-9",
+      "slug": "checkbox-09",
       "title": "Checkbox 9",
       "description": "Vertical checkbox list of focus areas with an icon next to each option label.",
       "category": "checkbox",
       "path": "src/data/contents/components/checkbox/variant-9.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/checkbox",
-      "registryUrl": "https://registry.watermelon.sh/r/checkbox-9.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/checkbox-9.json",
+      "previewUrl": "https://melonui.pages.dev/components/checkbox",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/checkbox-9.json",
       "dependencies": [
         "lucide-react"
       ]
@@ -2643,9 +2446,8 @@ export const catalog: CatalogData = {
       "description": "Three slightly larger checkboxes in red, sky blue and green for destructive, info and success.",
       "category": "checkbox",
       "path": "src/data/contents/components/checkbox/variant-10.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/checkbox",
-      "registryUrl": "https://registry.watermelon.sh/r/checkbox-10.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/checkbox-10.json",
+      "previewUrl": "https://melonui.pages.dev/components/checkbox",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/checkbox-10.json",
       "dependencies": []
     },
     {
@@ -2655,9 +2457,8 @@ export const catalog: CatalogData = {
       "description": "Icon checkboxes using triangle, diamond and hexagon shapes that fill with colour when checked.",
       "category": "checkbox",
       "path": "src/data/contents/components/checkbox/variant-11.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/checkbox",
-      "registryUrl": "https://registry.watermelon.sh/r/checkbox-11.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/checkbox-11.json",
+      "previewUrl": "https://melonui.pages.dev/components/checkbox",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/checkbox-11.json",
       "dependencies": [
         "@base-ui/react",
         "lucide-react"
@@ -2670,9 +2471,8 @@ export const catalog: CatalogData = {
       "description": "Round coloured checkboxes in red, blue and green that show a white circle check when ticked.",
       "category": "checkbox",
       "path": "src/data/contents/components/checkbox/variant-12.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/checkbox",
-      "registryUrl": "https://registry.watermelon.sh/r/checkbox-12.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/checkbox-12.json",
+      "previewUrl": "https://melonui.pages.dev/components/checkbox",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/checkbox-12.json",
       "dependencies": [
         "@base-ui/react",
         "lucide-react"
@@ -2685,9 +2485,8 @@ export const catalog: CatalogData = {
       "description": "Settings option cards with a checkbox, label and description that tint blue when selected.",
       "category": "checkbox",
       "path": "src/data/contents/components/checkbox/variant-13.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/checkbox",
-      "registryUrl": "https://registry.watermelon.sh/r/checkbox-13.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/checkbox-13.json",
+      "previewUrl": "https://melonui.pages.dev/components/checkbox",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/checkbox-13.json",
       "dependencies": []
     },
     {
@@ -2697,9 +2496,8 @@ export const catalog: CatalogData = {
       "description": "Bordered list of skills with an icon and label on the left and a checkbox on the right.",
       "category": "checkbox",
       "path": "src/data/contents/components/checkbox/variant-14.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/checkbox",
-      "registryUrl": "https://registry.watermelon.sh/r/checkbox-14.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/checkbox-14.json",
+      "previewUrl": "https://melonui.pages.dev/components/checkbox",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/checkbox-14.json",
       "dependencies": [
         "lucide-react"
       ]
@@ -2711,9 +2509,8 @@ export const catalog: CatalogData = {
       "description": "Parent and child checkbox tree where Select all shows an indeterminate state for partial picks.",
       "category": "checkbox",
       "path": "src/data/contents/components/checkbox/variant-15.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/checkbox",
-      "registryUrl": "https://registry.watermelon.sh/r/checkbox-15.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/checkbox-15.json",
+      "previewUrl": "https://melonui.pages.dev/components/checkbox",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/checkbox-15.json",
       "dependencies": [
         "@base-ui/react",
         "lucide-react"
@@ -2726,257 +2523,238 @@ export const catalog: CatalogData = {
       "description": "Consent checkbox with a description and Reset and Continue buttons, Continue disabled until checked.",
       "category": "checkbox",
       "path": "src/data/contents/components/checkbox/variant-16.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/checkbox",
-      "registryUrl": "https://registry.watermelon.sh/r/checkbox-16.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/checkbox-16.json",
+      "previewUrl": "https://melonui.pages.dev/components/checkbox",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/checkbox-16.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "collapsible-1",
+      "slug": "collapsible-01",
       "title": "Collapsible 1",
       "description": "Shared notes list showing one file, with a chevron button that reveals the remaining files.",
       "category": "collapsible",
       "path": "src/data/contents/components/collapsible/variant-1.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/collapsible",
-      "registryUrl": "https://registry.watermelon.sh/r/collapsible-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/collapsible-1.json",
+      "previewUrl": "https://melonui.pages.dev/components/collapsible",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/collapsible-1.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "collapsible-2",
+      "slug": "collapsible-02",
       "title": "Collapsible 2",
       "description": "Nested file tree where each folder expands and collapses with a rotating chevron and open folder icon.",
       "category": "collapsible",
       "path": "src/data/contents/components/collapsible/variant-2.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/collapsible",
-      "registryUrl": "https://registry.watermelon.sh/r/collapsible-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/collapsible-2.json",
+      "previewUrl": "https://melonui.pages.dev/components/collapsible",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/collapsible-2.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "collapsible-3",
+      "slug": "collapsible-03",
       "title": "Collapsible 3",
       "description": "Team progress list showing two members, with a Show more button that reveals the rest.",
       "category": "collapsible",
       "path": "src/data/contents/components/collapsible/variant-3.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/collapsible",
-      "registryUrl": "https://registry.watermelon.sh/r/collapsible-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/collapsible-3.json",
+      "previewUrl": "https://melonui.pages.dev/components/collapsible",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/collapsible-3.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "collapsible-4",
+      "slug": "collapsible-04",
       "title": "Collapsible 4",
       "description": "List of user rows that each expand to show a bio, follower and project counts and a Follow button.",
       "category": "collapsible",
       "path": "src/data/contents/components/collapsible/variant-4.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/collapsible",
-      "registryUrl": "https://registry.watermelon.sh/r/collapsible-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/collapsible-4.json",
+      "previewUrl": "https://melonui.pages.dev/components/collapsible",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/collapsible-4.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "collapsible-5",
+      "slug": "collapsible-05",
       "title": "Collapsible 5",
       "description": "Product filter panel with collapsible price, rating, brand and battery sections of inputs and checkboxes.",
       "category": "collapsible",
       "path": "src/data/contents/components/collapsible/variant-5.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/collapsible",
-      "registryUrl": "https://registry.watermelon.sh/r/collapsible-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/collapsible-5.json",
+      "previewUrl": "https://melonui.pages.dev/components/collapsible",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/collapsible-5.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "collapsible-6",
+      "slug": "collapsible-06",
       "title": "Collapsible 6",
       "description": "FAQ list with Show answer and Hide answer text toggles under each question, the first open by default.",
       "category": "collapsible",
       "path": "src/data/contents/components/collapsible/variant-6.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/collapsible",
-      "registryUrl": "https://registry.watermelon.sh/r/collapsible-6.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/collapsible-6.json",
+      "previewUrl": "https://melonui.pages.dev/components/collapsible",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/collapsible-6.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "collapsible-7",
+      "slug": "collapsible-07",
       "title": "Collapsible 7",
       "description": "Help card with a question and a Show button that reveals the answer and a full-width photo.",
       "category": "collapsible",
       "path": "src/data/contents/components/collapsible/variant-7.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/collapsible",
-      "registryUrl": "https://registry.watermelon.sh/r/collapsible-7.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/collapsible-7.json",
+      "previewUrl": "https://melonui.pages.dev/components/collapsible",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/collapsible-7.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "collapsible-8",
+      "slug": "collapsible-08",
       "title": "Collapsible 8",
       "description": "Dropdown menu with collapsible Settings and Workspace sections nested inside it and a Log out item.",
       "category": "collapsible",
       "path": "src/data/contents/components/collapsible/variant-8.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/collapsible",
-      "registryUrl": "https://registry.watermelon.sh/r/collapsible-8.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/collapsible-8.json",
+      "previewUrl": "https://melonui.pages.dev/components/collapsible",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/collapsible-8.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "collapsible-9",
+      "slug": "collapsible-09",
       "title": "Collapsible 9",
       "description": "Checkout panel with collapsible delivery address fields using floating labels and priced delivery options.",
       "category": "collapsible",
       "path": "src/data/contents/components/collapsible/variant-9.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/collapsible",
-      "registryUrl": "https://registry.watermelon.sh/r/collapsible-9.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/collapsible-9.json",
+      "previewUrl": "https://melonui.pages.dev/components/collapsible",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/collapsible-9.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "combobox-1",
+      "slug": "combobox-01",
       "title": "Combobox 1",
       "description": "Searchable team picker with no field label, where selecting the current option again clears it.",
       "category": "combobox",
       "path": "src/data/contents/components/combobox/variant-1.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/combobox",
-      "registryUrl": "https://registry.watermelon.sh/r/combobox-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/combobox-1.json",
+      "previewUrl": "https://melonui.pages.dev/components/combobox",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/combobox-1.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "combobox-2",
+      "slug": "combobox-02",
       "title": "Combobox 2",
       "description": "Searchable combobox with options grouped under Product, Design and Operations headings.",
       "category": "combobox",
       "path": "src/data/contents/components/combobox/variant-2.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/combobox",
-      "registryUrl": "https://registry.watermelon.sh/r/combobox-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/combobox-2.json",
+      "previewUrl": "https://melonui.pages.dev/components/combobox",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/combobox-2.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "combobox-3",
+      "slug": "combobox-03",
       "title": "Combobox 3",
       "description": "Grouped combobox for workspace sections where some options are greyed out and cannot be selected.",
       "category": "combobox",
       "path": "src/data/contents/components/combobox/variant-3.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/combobox",
-      "registryUrl": "https://registry.watermelon.sh/r/combobox-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/combobox-3.json",
+      "previewUrl": "https://melonui.pages.dev/components/combobox",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/combobox-3.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "combobox-4",
+      "slug": "combobox-04",
       "title": "Combobox 4",
       "description": "Pill-shaped combobox with an icon beside each team area, also shown in the trigger once picked.",
       "category": "combobox",
       "path": "src/data/contents/components/combobox/variant-4.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/combobox",
-      "registryUrl": "https://registry.watermelon.sh/r/combobox-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/combobox-4.json",
+      "previewUrl": "https://melonui.pages.dev/components/combobox",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/combobox-4.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "combobox-5",
+      "slug": "combobox-05",
       "title": "Combobox 5",
       "description": "Labelled workflow stage combobox with search, a no results message and click again to deselect.",
       "category": "combobox",
       "path": "src/data/contents/components/combobox/variant-5.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/combobox",
-      "registryUrl": "https://registry.watermelon.sh/r/combobox-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/combobox-5.json",
+      "previewUrl": "https://melonui.pages.dev/components/combobox",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/combobox-5.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "combobox-6",
+      "slug": "combobox-06",
       "title": "Combobox 6",
       "description": "Workspace picker with a preselected value and a New workspace button at the bottom of the list.",
       "category": "combobox",
       "path": "src/data/contents/components/combobox/variant-6.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/combobox",
-      "registryUrl": "https://registry.watermelon.sh/r/combobox-6.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/combobox-6.json",
+      "previewUrl": "https://melonui.pages.dev/components/combobox",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/combobox-6.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "combobox-7",
+      "slug": "combobox-07",
       "title": "Combobox 7",
       "description": "Timezone combobox built from the browser's timezone list, sorted and labelled by GMT offset.",
       "category": "combobox",
       "path": "src/data/contents/components/combobox/variant-7.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/combobox",
-      "registryUrl": "https://registry.watermelon.sh/r/combobox-7.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/combobox-7.json",
+      "previewUrl": "https://melonui.pages.dev/components/combobox",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/combobox-7.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "combobox-8",
+      "slug": "combobox-08",
       "title": "Combobox 8",
       "description": "Assignee picker showing avatars with status dots, names and emails in a searchable list.",
       "category": "combobox",
       "path": "src/data/contents/components/combobox/variant-8.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/combobox",
-      "registryUrl": "https://registry.watermelon.sh/r/combobox-8.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/combobox-8.json",
+      "previewUrl": "https://melonui.pages.dev/components/combobox",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/combobox-8.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "combobox-9",
+      "slug": "combobox-09",
       "title": "Combobox 9",
       "description": "Country picker with flag images in the list and next to the selected country.",
       "category": "combobox",
       "path": "src/data/contents/components/combobox/variant-9.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/combobox",
-      "registryUrl": "https://registry.watermelon.sh/r/combobox-9.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/combobox-9.json",
+      "previewUrl": "https://melonui.pages.dev/components/combobox",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/combobox-9.json",
       "dependencies": [
         "lucide-react"
       ]
@@ -2988,9 +2766,8 @@ export const catalog: CatalogData = {
       "description": "Multi-select combobox that shows chosen tags as removable badges inside the trigger.",
       "category": "combobox",
       "path": "src/data/contents/components/combobox/variant-10.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/combobox",
-      "registryUrl": "https://registry.watermelon.sh/r/combobox-10.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/combobox-10.json",
+      "previewUrl": "https://melonui.pages.dev/components/combobox",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/combobox-10.json",
       "dependencies": [
         "lucide-react"
       ]
@@ -3002,9 +2779,8 @@ export const catalog: CatalogData = {
       "description": "Multi-select tag combobox that shows two badges and a +N more toggle to expand the rest.",
       "category": "combobox",
       "path": "src/data/contents/components/combobox/variant-11.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/combobox",
-      "registryUrl": "https://registry.watermelon.sh/r/combobox-11.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/combobox-11.json",
+      "previewUrl": "https://melonui.pages.dev/components/combobox",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/combobox-11.json",
       "dependencies": [
         "lucide-react"
       ]
@@ -3016,117 +2792,108 @@ export const catalog: CatalogData = {
       "description": "Multi-select combobox whose trigger shows a count of selected tags instead of badges.",
       "category": "combobox",
       "path": "src/data/contents/components/combobox/variant-12.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/combobox",
-      "registryUrl": "https://registry.watermelon.sh/r/combobox-12.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/combobox-12.json",
+      "previewUrl": "https://melonui.pages.dev/components/combobox",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/combobox-12.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "data-table-1",
+      "slug": "data-table-01",
       "title": "DataTable 1",
       "description": "Invoice table with row checkboxes, a select all header checkbox and right-aligned currency amounts.",
       "category": "data-table",
       "path": "src/data/contents/components/data-table/variant-1.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/data-table",
-      "registryUrl": "https://registry.watermelon.sh/r/data-table-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/data-table-1.json",
+      "previewUrl": "https://melonui.pages.dev/components/data-table",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/data-table-1.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "data-table-2",
+      "slug": "data-table-02",
       "title": "DataTable 2",
       "description": "Invoice table with a density select that switches rows between compact, standard and flexible spacing.",
       "category": "data-table",
       "path": "src/data/contents/components/data-table/variant-2.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/data-table",
-      "registryUrl": "https://registry.watermelon.sh/r/data-table-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/data-table-2.json",
+      "previewUrl": "https://melonui.pages.dev/components/data-table",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/data-table-2.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "data-table-3",
+      "slug": "data-table-03",
       "title": "DataTable 3",
       "description": "Invoice table with a Columns dropdown to show or hide each column, searchable and resettable.",
       "category": "data-table",
       "path": "src/data/contents/components/data-table/variant-3.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/data-table",
-      "registryUrl": "https://registry.watermelon.sh/r/data-table-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/data-table-3.json",
+      "previewUrl": "https://melonui.pages.dev/components/data-table",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/data-table-3.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "data-table-4",
+      "slug": "data-table-04",
       "title": "DataTable 4",
       "description": "Product table with a filter bar for name search, price and rating ranges and availability, plus thumbnails.",
       "category": "data-table",
       "path": "src/data/contents/components/data-table/variant-4.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/data-table",
-      "registryUrl": "https://registry.watermelon.sh/r/data-table-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/data-table-4.json",
+      "previewUrl": "https://melonui.pages.dev/components/data-table",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/data-table-4.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "data-table-5",
+      "slug": "data-table-05",
       "title": "DataTable 5",
       "description": "Selectable client invoice table whose column visibility menu has a search box and a Reset option.",
       "category": "data-table",
       "path": "src/data/contents/components/data-table/variant-5.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/data-table",
-      "registryUrl": "https://registry.watermelon.sh/r/data-table-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/data-table-5.json",
+      "previewUrl": "https://melonui.pages.dev/components/data-table",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/data-table-5.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "data-table-6",
+      "slug": "data-table-06",
       "title": "DataTable 6",
       "description": "Invoice table with drag-to-resize column edges that snap back to default width on double click.",
       "category": "data-table",
       "path": "src/data/contents/components/data-table/variant-6.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/data-table",
-      "registryUrl": "https://registry.watermelon.sh/r/data-table-6.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/data-table-6.json",
+      "previewUrl": "https://melonui.pages.dev/components/data-table",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/data-table-6.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "data-table-7",
+      "slug": "data-table-07",
       "title": "DataTable 7",
       "description": "Product inventory table where any column can be pinned to the left or right edge from a header menu.",
       "category": "data-table",
       "path": "src/data/contents/components/data-table/variant-7.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/data-table",
-      "registryUrl": "https://registry.watermelon.sh/r/data-table-7.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/data-table-7.json",
+      "previewUrl": "https://melonui.pages.dev/components/data-table",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/data-table-7.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "data-table-8",
+      "slug": "data-table-08",
       "title": "DataTable 8",
       "description": "Employee table with drag and drop column reordering and click-to-sort headers.",
       "category": "data-table",
       "path": "src/data/contents/components/data-table/variant-8.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/data-table",
-      "registryUrl": "https://registry.watermelon.sh/r/data-table-8.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/data-table-8.json",
+      "previewUrl": "https://melonui.pages.dev/components/data-table",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/data-table-8.json",
       "dependencies": [
         "@dnd-kit/core",
         "@dnd-kit/modifiers",
@@ -3137,14 +2904,13 @@ export const catalog: CatalogData = {
     },
     {
       "kind": "components",
-      "slug": "data-table-9",
+      "slug": "data-table-09",
       "title": "DataTable 9",
       "description": "Team table with expandable rows that open a nested table of each team's members.",
       "category": "data-table",
       "path": "src/data/contents/components/data-table/variant-9.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/data-table",
-      "registryUrl": "https://registry.watermelon.sh/r/data-table-9.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/data-table-9.json",
+      "previewUrl": "https://melonui.pages.dev/components/data-table",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/data-table-9.json",
       "dependencies": [
         "lucide-react"
       ]
@@ -3156,9 +2922,8 @@ export const catalog: CatalogData = {
       "description": "Sortable product table with a rows per page select, a range counter and first, previous, next and last buttons.",
       "category": "data-table",
       "path": "src/data/contents/components/data-table/variant-10.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/data-table",
-      "registryUrl": "https://registry.watermelon.sh/r/data-table-10.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/data-table-10.json",
+      "previewUrl": "https://melonui.pages.dev/components/data-table",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/data-table-10.json",
       "dependencies": [
         "lucide-react"
       ]
@@ -3170,9 +2935,8 @@ export const catalog: CatalogData = {
       "description": "Sortable product table with numbered page buttons, ellipses and a Page X of Y label.",
       "category": "data-table",
       "path": "src/data/contents/components/data-table/variant-11.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/data-table",
-      "registryUrl": "https://registry.watermelon.sh/r/data-table-11.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/data-table-11.json",
+      "previewUrl": "https://melonui.pages.dev/components/data-table",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/data-table-11.json",
       "dependencies": [
         "lucide-react"
       ]
@@ -3184,9 +2948,8 @@ export const catalog: CatalogData = {
       "description": "Payments table with search across all columns and export of selected or filtered rows to CSV, Excel or JSON.",
       "category": "data-table",
       "path": "src/data/contents/components/data-table/variant-12.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/data-table",
-      "registryUrl": "https://registry.watermelon.sh/r/data-table-12.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/data-table-12.json",
+      "previewUrl": "https://melonui.pages.dev/components/data-table",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/data-table-12.json",
       "dependencies": [
         "lucide-react",
         "papaparse",
@@ -3200,35 +2963,32 @@ export const catalog: CatalogData = {
       "description": "Editable table with inline text inputs, a status select and progress fields, plus a Refresh Data reset.",
       "category": "data-table",
       "path": "src/data/contents/components/data-table/variant-13.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/data-table",
-      "registryUrl": "https://registry.watermelon.sh/r/data-table-13.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/data-table-13.json",
+      "previewUrl": "https://melonui.pages.dev/components/data-table",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/data-table-13.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "date-picker-1",
+      "slug": "date-picker-01",
       "title": "DatePicker 1",
       "description": "Single date picker with a rounded trigger and a popover calendar that closes once a day is picked.",
       "category": "date-picker",
       "path": "src/data/contents/components/date-picker/variant-1.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/date-picker",
-      "registryUrl": "https://registry.watermelon.sh/r/date-picker-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/date-picker-1.json",
+      "previewUrl": "https://melonui.pages.dev/components/date-picker",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/date-picker-1.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "date-picker-2",
+      "slug": "date-picker-02",
       "title": "DatePicker 2",
       "description": "Date range picker that shows the start and end dates in the trigger and highlights the days between.",
       "category": "date-picker",
       "path": "src/data/contents/components/date-picker/variant-2.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/date-picker",
-      "registryUrl": "https://registry.watermelon.sh/r/date-picker-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/date-picker-2.json",
+      "previewUrl": "https://melonui.pages.dev/components/date-picker",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/date-picker-2.json",
       "dependencies": [
         "lucide-react",
         "react-day-picker"
@@ -3236,42 +2996,39 @@ export const catalog: CatalogData = {
     },
     {
       "kind": "components",
-      "slug": "date-picker-3",
+      "slug": "date-picker-03",
       "title": "DatePicker 3",
       "description": "Single date picker with a calendar icon shown inside the trigger next to the chosen date.",
       "category": "date-picker",
       "path": "src/data/contents/components/date-picker/variant-3.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/date-picker",
-      "registryUrl": "https://registry.watermelon.sh/r/date-picker-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/date-picker-3.json",
+      "previewUrl": "https://melonui.pages.dev/components/date-picker",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/date-picker-3.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "date-picker-4",
+      "slug": "date-picker-04",
       "title": "DatePicker 4",
       "description": "Typed date input with a calendar button, where pressing the down arrow key also opens the calendar.",
       "category": "date-picker",
       "path": "src/data/contents/components/date-picker/variant-4.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/date-picker",
-      "registryUrl": "https://registry.watermelon.sh/r/date-picker-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/date-picker-4.json",
+      "previewUrl": "https://melonui.pages.dev/components/date-picker",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/date-picker-4.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "date-picker-5",
+      "slug": "date-picker-05",
       "title": "DatePicker 5",
       "description": "Natural language date input that understands phrases like In 2 days and shows the scheduled date below.",
       "category": "date-picker",
       "path": "src/data/contents/components/date-picker/variant-5.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/date-picker",
-      "registryUrl": "https://registry.watermelon.sh/r/date-picker-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/date-picker-5.json",
+      "previewUrl": "https://melonui.pages.dev/components/date-picker",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/date-picker-5.json",
       "dependencies": [
         "chrono-node",
         "lucide-react"
@@ -3279,14 +3036,13 @@ export const catalog: CatalogData = {
     },
     {
       "kind": "components",
-      "slug": "date-picker-6",
+      "slug": "date-picker-06",
       "title": "DatePicker 6",
       "description": "Range picker preset to a five-day span, shown in the trigger as a short formatted date range.",
       "category": "date-picker",
       "path": "src/data/contents/components/date-picker/variant-6.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/date-picker",
-      "registryUrl": "https://registry.watermelon.sh/r/date-picker-6.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/date-picker-6.json",
+      "previewUrl": "https://melonui.pages.dev/components/date-picker",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/date-picker-6.json",
       "dependencies": [
         "little-date",
         "lucide-react",
@@ -3295,40 +3051,37 @@ export const catalog: CatalogData = {
     },
     {
       "kind": "components",
-      "slug": "date-picker-7",
+      "slug": "date-picker-07",
       "title": "DatePicker 7",
       "description": "Single date picker whose calendar hides the trailing days from the previous and next months.",
       "category": "date-picker",
       "path": "src/data/contents/components/date-picker/variant-7.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/date-picker",
-      "registryUrl": "https://registry.watermelon.sh/r/date-picker-7.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/date-picker-7.json",
+      "previewUrl": "https://melonui.pages.dev/components/date-picker",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/date-picker-7.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "date-picker-8",
+      "slug": "date-picker-08",
       "title": "DatePicker 8",
       "description": "Time input with hours, minutes and seconds in a rounded field.",
       "category": "date-picker",
       "path": "src/data/contents/components/date-picker/variant-8.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/date-picker",
-      "registryUrl": "https://registry.watermelon.sh/r/date-picker-8.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/date-picker-8.json",
+      "previewUrl": "https://melonui.pages.dev/components/date-picker",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/date-picker-8.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "date-picker-9",
+      "slug": "date-picker-09",
       "title": "DatePicker 9",
       "description": "Time input with a clock icon placed at the start of the field.",
       "category": "date-picker",
       "path": "src/data/contents/components/date-picker/variant-9.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/date-picker",
-      "registryUrl": "https://registry.watermelon.sh/r/date-picker-9.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/date-picker-9.json",
+      "previewUrl": "https://melonui.pages.dev/components/date-picker",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/date-picker-9.json",
       "dependencies": [
         "lucide-react"
       ]
@@ -3340,9 +3093,8 @@ export const catalog: CatalogData = {
       "description": "Date picker button and a separate time input placed side by side.",
       "category": "date-picker",
       "path": "src/data/contents/components/date-picker/variant-10.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/date-picker",
-      "registryUrl": "https://registry.watermelon.sh/r/date-picker-10.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/date-picker-10.json",
+      "previewUrl": "https://melonui.pages.dev/components/date-picker",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/date-picker-10.json",
       "dependencies": [
         "lucide-react"
       ]
@@ -3354,9 +3106,8 @@ export const catalog: CatalogData = {
       "description": "Date picker above a pair of From and To time inputs for choosing a time window.",
       "category": "date-picker",
       "path": "src/data/contents/components/date-picker/variant-11.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/date-picker",
-      "registryUrl": "https://registry.watermelon.sh/r/date-picker-11.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/date-picker-11.json",
+      "previewUrl": "https://melonui.pages.dev/components/date-picker",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/date-picker-11.json",
       "dependencies": [
         "lucide-react"
       ]
@@ -3368,9 +3119,8 @@ export const catalog: CatalogData = {
       "description": "Start and end date pickers, each with a time input, where end dates before the start are disabled.",
       "category": "date-picker",
       "path": "src/data/contents/components/date-picker/variant-12.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/date-picker",
-      "registryUrl": "https://registry.watermelon.sh/r/date-picker-12.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/date-picker-12.json",
+      "previewUrl": "https://melonui.pages.dev/components/date-picker",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/date-picker-12.json",
       "dependencies": [
         "lucide-react"
       ]
@@ -3382,9 +3132,8 @@ export const catalog: CatalogData = {
       "description": "Sales bar chart card with a date range picker that filters the January daily data shown.",
       "category": "date-picker",
       "path": "src/data/contents/components/date-picker/variant-13.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/date-picker",
-      "registryUrl": "https://registry.watermelon.sh/r/date-picker-13.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/date-picker-13.json",
+      "previewUrl": "https://melonui.pages.dev/components/date-picker",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/date-picker-13.json",
       "dependencies": [
         "lucide-react",
         "react-day-picker",
@@ -3393,122 +3142,113 @@ export const catalog: CatalogData = {
     },
     {
       "kind": "components",
-      "slug": "dialog-1",
+      "slug": "dialog-01",
       "title": "Dialog 1",
       "description": "Confirmation alert dialog on a frosted blurred panel with a grey Cancel and a pill-shaped Continue button.",
       "category": "dialog",
       "path": "src/data/contents/components/dialog/variant-1.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/dialog",
-      "registryUrl": "https://registry.watermelon.sh/r/dialog-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/dialog-1.json",
+      "previewUrl": "https://melonui.pages.dev/components/dialog",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/dialog-1.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "dialog-2",
+      "slug": "dialog-02",
       "title": "Dialog 2",
       "description": "Informational alert dialog with a blue info icon, a support email link and a blue OK button.",
       "category": "dialog",
       "path": "src/data/contents/components/dialog/variant-2.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/dialog",
-      "registryUrl": "https://registry.watermelon.sh/r/dialog-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/dialog-2.json",
+      "previewUrl": "https://melonui.pages.dev/components/dialog",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/dialog-2.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "dialog-3",
+      "slug": "dialog-03",
       "title": "Dialog 3",
       "description": "Destructive alert dialog with a red warning icon, an acknowledgement checkbox and a red Delete button.",
       "category": "dialog",
       "path": "src/data/contents/components/dialog/variant-3.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/dialog",
-      "registryUrl": "https://registry.watermelon.sh/r/dialog-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/dialog-3.json",
+      "previewUrl": "https://melonui.pages.dev/components/dialog",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/dialog-3.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "dialog-4",
+      "slug": "dialog-04",
       "title": "Dialog 4",
       "description": "Scrollable dialog for long release notes, with a fixed title and Back and Read More footer buttons.",
       "category": "dialog",
       "path": "src/data/contents/components/dialog/variant-4.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/dialog",
-      "registryUrl": "https://registry.watermelon.sh/r/dialog-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/dialog-4.json",
+      "previewUrl": "https://melonui.pages.dev/components/dialog",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/dialog-4.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "dialog-5",
+      "slug": "dialog-05",
       "title": "Dialog 5",
       "description": "Dialog with a bordered sticky header above scrolling terms text, ending in Decline and I Agree buttons.",
       "category": "dialog",
       "path": "src/data/contents/components/dialog/variant-5.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/dialog",
-      "registryUrl": "https://registry.watermelon.sh/r/dialog-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/dialog-5.json",
+      "previewUrl": "https://melonui.pages.dev/components/dialog",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/dialog-5.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "dialog-6",
+      "slug": "dialog-06",
       "title": "Dialog 6",
       "description": "Dialog whose footer stays pinned while the header and a long audit report scroll above it.",
       "category": "dialog",
       "path": "src/data/contents/components/dialog/variant-6.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/dialog",
-      "registryUrl": "https://registry.watermelon.sh/r/dialog-6.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/dialog-6.json",
+      "previewUrl": "https://melonui.pages.dev/components/dialog",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/dialog-6.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "dialog-7",
+      "slug": "dialog-07",
       "title": "Dialog 7",
       "description": "Fullscreen dialog filling the viewport with scrollable product details, testimonials and a footer action bar.",
       "category": "dialog",
       "path": "src/data/contents/components/dialog/variant-7.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/dialog",
-      "registryUrl": "https://registry.watermelon.sh/r/dialog-7.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/dialog-7.json",
+      "previewUrl": "https://melonui.pages.dev/components/dialog",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/dialog-7.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "dialog-8",
+      "slug": "dialog-08",
       "title": "Dialog 8",
       "description": "Terms and conditions dialog with numbered legal sections, a tinted header and Cancel and I Agree buttons.",
       "category": "dialog",
       "path": "src/data/contents/components/dialog/variant-8.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/dialog",
-      "registryUrl": "https://registry.watermelon.sh/r/dialog-8.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/dialog-8.json",
+      "previewUrl": "https://melonui.pages.dev/components/dialog",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/dialog-8.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "dialog-9",
+      "slug": "dialog-09",
       "title": "Dialog 9",
       "description": "Newsletter subscribe dialog with an email field and a Join Now button placed inline beside it.",
       "category": "dialog",
       "path": "src/data/contents/components/dialog/variant-9.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/dialog",
-      "registryUrl": "https://registry.watermelon.sh/r/dialog-9.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/dialog-9.json",
+      "previewUrl": "https://melonui.pages.dev/components/dialog",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/dialog-9.json",
       "dependencies": []
     },
     {
@@ -3518,9 +3258,8 @@ export const catalog: CatalogData = {
       "description": "Refer-a-friend dialog with an email input, consent checkbox and an overlapping avatar stack with a +10 count.",
       "category": "dialog",
       "path": "src/data/contents/components/dialog/variant-10.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/dialog",
-      "registryUrl": "https://registry.watermelon.sh/r/dialog-10.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/dialog-10.json",
+      "previewUrl": "https://melonui.pages.dev/components/dialog",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/dialog-10.json",
       "dependencies": []
     },
     {
@@ -3530,9 +3269,8 @@ export const catalog: CatalogData = {
       "description": "Feedback dialog with a five-face emoji rating scale, a comments textarea and a consent checkbox.",
       "category": "dialog",
       "path": "src/data/contents/components/dialog/variant-11.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/dialog",
-      "registryUrl": "https://registry.watermelon.sh/r/dialog-11.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/dialog-11.json",
+      "previewUrl": "https://melonui.pages.dev/components/dialog",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/dialog-11.json",
       "dependencies": [
         "lucide-react"
       ]
@@ -3544,9 +3282,8 @@ export const catalog: CatalogData = {
       "description": "OTP verification dialog with a five-digit code input that checks on completion and shows a success state.",
       "category": "dialog",
       "path": "src/data/contents/components/dialog/variant-12.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/dialog",
-      "registryUrl": "https://registry.watermelon.sh/r/dialog-12.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/dialog-12.json",
+      "previewUrl": "https://melonui.pages.dev/components/dialog",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/dialog-12.json",
       "dependencies": [
         "input-otp",
         "lucide-react"
@@ -3559,9 +3296,8 @@ export const catalog: CatalogData = {
       "description": "Sign-up dialog with first and last name fields, password, a terms checkbox and a Continue with Google button.",
       "category": "dialog",
       "path": "src/data/contents/components/dialog/variant-13.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/dialog",
-      "registryUrl": "https://registry.watermelon.sh/r/dialog-13.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/dialog-13.json",
+      "previewUrl": "https://melonui.pages.dev/components/dialog",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/dialog-13.json",
       "dependencies": []
     },
     {
@@ -3571,9 +3307,8 @@ export const catalog: CatalogData = {
       "description": "Sign-in dialog with a centred login icon, email and password fields and four social login buttons.",
       "category": "dialog",
       "path": "src/data/contents/components/dialog/variant-14.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/dialog",
-      "registryUrl": "https://registry.watermelon.sh/r/dialog-14.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/dialog-14.json",
+      "previewUrl": "https://melonui.pages.dev/components/dialog",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/dialog-14.json",
       "dependencies": [
         "lucide-react"
       ]
@@ -3585,9 +3320,8 @@ export const catalog: CatalogData = {
       "description": "Team invite dialog with a name and email form plus a list of contacts, each with an Invite button.",
       "category": "dialog",
       "path": "src/data/contents/components/dialog/variant-15.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/dialog",
-      "registryUrl": "https://registry.watermelon.sh/r/dialog-15.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/dialog-15.json",
+      "previewUrl": "https://melonui.pages.dev/components/dialog",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/dialog-15.json",
       "dependencies": [
         "lucide-react"
       ]
@@ -3599,9 +3333,8 @@ export const catalog: CatalogData = {
       "description": "Profile settings dialog anchored to the top-left corner of the screen on larger viewports.",
       "category": "dialog",
       "path": "src/data/contents/components/dialog/variant-16.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/dialog",
-      "registryUrl": "https://registry.watermelon.sh/r/dialog-16.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/dialog-16.json",
+      "previewUrl": "https://melonui.pages.dev/components/dialog",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/dialog-16.json",
       "dependencies": []
     },
     {
@@ -3611,9 +3344,8 @@ export const catalog: CatalogData = {
       "description": "Profile settings dialog pinned to the top centre of the screen instead of the middle.",
       "category": "dialog",
       "path": "src/data/contents/components/dialog/variant-17.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/dialog",
-      "registryUrl": "https://registry.watermelon.sh/r/dialog-17.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/dialog-17.json",
+      "previewUrl": "https://melonui.pages.dev/components/dialog",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/dialog-17.json",
       "dependencies": []
     },
     {
@@ -3623,9 +3355,8 @@ export const catalog: CatalogData = {
       "description": "Profile settings dialog anchored to the top-right corner of the screen on larger viewports.",
       "category": "dialog",
       "path": "src/data/contents/components/dialog/variant-18.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/dialog",
-      "registryUrl": "https://registry.watermelon.sh/r/dialog-18.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/dialog-18.json",
+      "previewUrl": "https://melonui.pages.dev/components/dialog",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/dialog-18.json",
       "dependencies": []
     },
     {
@@ -3635,9 +3366,8 @@ export const catalog: CatalogData = {
       "description": "Profile settings dialog docked to the left edge and vertically centred on larger viewports.",
       "category": "dialog",
       "path": "src/data/contents/components/dialog/variant-19.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/dialog",
-      "registryUrl": "https://registry.watermelon.sh/r/dialog-19.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/dialog-19.json",
+      "previewUrl": "https://melonui.pages.dev/components/dialog",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/dialog-19.json",
       "dependencies": []
     },
     {
@@ -3647,9 +3377,8 @@ export const catalog: CatalogData = {
       "description": "Profile settings dialog docked to the right edge and vertically centred on larger viewports.",
       "category": "dialog",
       "path": "src/data/contents/components/dialog/variant-20.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/dialog",
-      "registryUrl": "https://registry.watermelon.sh/r/dialog-20.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/dialog-20.json",
+      "previewUrl": "https://melonui.pages.dev/components/dialog",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/dialog-20.json",
       "dependencies": []
     },
     {
@@ -3659,9 +3388,8 @@ export const catalog: CatalogData = {
       "description": "Profile settings dialog anchored to the bottom-left corner of the screen on larger viewports.",
       "category": "dialog",
       "path": "src/data/contents/components/dialog/variant-21.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/dialog",
-      "registryUrl": "https://registry.watermelon.sh/r/dialog-21.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/dialog-21.json",
+      "previewUrl": "https://melonui.pages.dev/components/dialog",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/dialog-21.json",
       "dependencies": []
     },
     {
@@ -3671,9 +3399,8 @@ export const catalog: CatalogData = {
       "description": "Profile settings dialog pinned to the bottom centre of the screen instead of the middle.",
       "category": "dialog",
       "path": "src/data/contents/components/dialog/variant-22.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/dialog",
-      "registryUrl": "https://registry.watermelon.sh/r/dialog-22.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/dialog-22.json",
+      "previewUrl": "https://melonui.pages.dev/components/dialog",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/dialog-22.json",
       "dependencies": []
     },
     {
@@ -3683,131 +3410,121 @@ export const catalog: CatalogData = {
       "description": "Profile settings dialog anchored to the bottom-right corner of the screen on larger viewports.",
       "category": "dialog",
       "path": "src/data/contents/components/dialog/variant-23.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/dialog",
-      "registryUrl": "https://registry.watermelon.sh/r/dialog-23.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/dialog-23.json",
+      "previewUrl": "https://melonui.pages.dev/components/dialog",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/dialog-23.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "dropdown-menu-1",
+      "slug": "dropdown-menu-01",
       "title": "Dropdown Menu 1",
       "description": "Settings menu with a Dashboard header, icon items for account, notifications and privacy, and a red Logout.",
       "category": "dropdown-menu",
       "path": "src/data/contents/components/dropdown-menu/variant-1.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/dropdown-menu",
-      "registryUrl": "https://registry.watermelon.sh/r/dropdown-menu-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/dropdown-menu-1.json",
+      "previewUrl": "https://melonui.pages.dev/components/dropdown-menu",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/dropdown-menu-1.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "dropdown-menu-2",
+      "slug": "dropdown-menu-02",
       "title": "Dropdown Menu 2",
       "description": "Account menu opened from an avatar button, with a shaded header and a short description under each item.",
       "category": "dropdown-menu",
       "path": "src/data/contents/components/dropdown-menu/variant-2.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/dropdown-menu",
-      "registryUrl": "https://registry.watermelon.sh/r/dropdown-menu-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/dropdown-menu-2.json",
+      "previewUrl": "https://melonui.pages.dev/components/dropdown-menu",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/dropdown-menu-2.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "dropdown-menu-3",
+      "slug": "dropdown-menu-03",
       "title": "Dropdown Menu 3",
       "description": "Text formatting menu opened from a font icon button, each tool shown in a grey icon tile with a hint.",
       "category": "dropdown-menu",
       "path": "src/data/contents/components/dropdown-menu/variant-3.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/dropdown-menu",
-      "registryUrl": "https://registry.watermelon.sh/r/dropdown-menu-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/dropdown-menu-3.json",
+      "previewUrl": "https://melonui.pages.dev/components/dropdown-menu",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/dropdown-menu-3.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "dropdown-menu-4",
+      "slug": "dropdown-menu-04",
       "title": "Dropdown Menu 4",
       "description": "Item actions menu with described Edit, Duplicate and Favorite options and a destructive Delete at the bottom.",
       "category": "dropdown-menu",
       "path": "src/data/contents/components/dropdown-menu/variant-4.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/dropdown-menu",
-      "registryUrl": "https://registry.watermelon.sh/r/dropdown-menu-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/dropdown-menu-4.json",
+      "previewUrl": "https://melonui.pages.dev/components/dropdown-menu",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/dropdown-menu-4.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "dropdown-menu-5",
+      "slug": "dropdown-menu-05",
       "title": "Dropdown Menu 5",
       "description": "File menu with New File, Open Project, Downloads and Settings items showing keyboard shortcuts on the right.",
       "category": "dropdown-menu",
       "path": "src/data/contents/components/dropdown-menu/variant-5.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/dropdown-menu",
-      "registryUrl": "https://registry.watermelon.sh/r/dropdown-menu-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/dropdown-menu-5.json",
+      "previewUrl": "https://melonui.pages.dev/components/dropdown-menu",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/dropdown-menu-5.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "dropdown-menu-6",
+      "slug": "dropdown-menu-06",
       "title": "Dropdown Menu 6",
       "description": "Inbox menu listing developer messages with avatars, timestamps and unread count badges.",
       "category": "dropdown-menu",
       "path": "src/data/contents/components/dropdown-menu/variant-6.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/dropdown-menu",
-      "registryUrl": "https://registry.watermelon.sh/r/dropdown-menu-6.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/dropdown-menu-6.json",
+      "previewUrl": "https://melonui.pages.dev/components/dropdown-menu",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/dropdown-menu-6.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "dropdown-menu-7",
+      "slug": "dropdown-menu-07",
       "title": "Dropdown Menu 7",
       "description": "Team member menu with online status dots, a remove button per person and an Add Member button.",
       "category": "dropdown-menu",
       "path": "src/data/contents/components/dropdown-menu/variant-7.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/dropdown-menu",
-      "registryUrl": "https://registry.watermelon.sh/r/dropdown-menu-7.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/dropdown-menu-7.json",
+      "previewUrl": "https://melonui.pages.dev/components/dropdown-menu",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/dropdown-menu-7.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "dropdown-menu-8",
+      "slug": "dropdown-menu-08",
       "title": "Dropdown Menu 8",
       "description": "Compact account menu with five icon items and a Logout whose icon slides right on hover.",
       "category": "dropdown-menu",
       "path": "src/data/contents/components/dropdown-menu/variant-8.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/dropdown-menu",
-      "registryUrl": "https://registry.watermelon.sh/r/dropdown-menu-8.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/dropdown-menu-8.json",
+      "previewUrl": "https://melonui.pages.dev/components/dropdown-menu",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/dropdown-menu-8.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "dropdown-menu-9",
+      "slug": "dropdown-menu-09",
       "title": "Dropdown Menu 9",
       "description": "Theme menu with Light, Dark and System radio options, where the System option is disabled.",
       "category": "dropdown-menu",
       "path": "src/data/contents/components/dropdown-menu/variant-9.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/dropdown-menu",
-      "registryUrl": "https://registry.watermelon.sh/r/dropdown-menu-9.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/dropdown-menu-9.json",
+      "previewUrl": "https://melonui.pages.dev/components/dropdown-menu",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/dropdown-menu-9.json",
       "dependencies": [
         "react-icons"
       ]
@@ -3819,9 +3536,8 @@ export const catalog: CatalogData = {
       "description": "Preferences menu of checkbox items like Auto Save and Code Hints, with Debug Mode disabled.",
       "category": "dropdown-menu",
       "path": "src/data/contents/components/dropdown-menu/variant-10.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/dropdown-menu",
-      "registryUrl": "https://registry.watermelon.sh/r/dropdown-menu-10.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/dropdown-menu-10.json",
+      "previewUrl": "https://melonui.pages.dev/components/dropdown-menu",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/dropdown-menu-10.json",
       "dependencies": [
         "react-icons"
       ]
@@ -3833,9 +3549,8 @@ export const catalog: CatalogData = {
       "description": "Notification level menu with colour-coded volume icons and the selected level highlighted.",
       "category": "dropdown-menu",
       "path": "src/data/contents/components/dropdown-menu/variant-11.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/dropdown-menu",
-      "registryUrl": "https://registry.watermelon.sh/r/dropdown-menu-11.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/dropdown-menu-11.json",
+      "previewUrl": "https://melonui.pages.dev/components/dropdown-menu",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/dropdown-menu-11.json",
       "dependencies": [
         "react-icons"
       ]
@@ -3847,9 +3562,8 @@ export const catalog: CatalogData = {
       "description": "Profile menu with an online avatar header and a nested Share Workspace submenu for email or link.",
       "category": "dropdown-menu",
       "path": "src/data/contents/components/dropdown-menu/variant-12.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/dropdown-menu",
-      "registryUrl": "https://registry.watermelon.sh/r/dropdown-menu-12.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/dropdown-menu-12.json",
+      "previewUrl": "https://melonui.pages.dev/components/dropdown-menu",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/dropdown-menu-12.json",
       "dependencies": [
         "react-icons"
       ]
@@ -3861,9 +3575,8 @@ export const catalog: CatalogData = {
       "description": "Daily schedule menu with coloured time chips, attendee avatars and a switch to toggle each session.",
       "category": "dropdown-menu",
       "path": "src/data/contents/components/dropdown-menu/variant-13.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/dropdown-menu",
-      "registryUrl": "https://registry.watermelon.sh/r/dropdown-menu-13.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/dropdown-menu-13.json",
+      "previewUrl": "https://melonui.pages.dev/components/dropdown-menu",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/dropdown-menu-13.json",
       "dependencies": [
         "react-icons"
       ]
@@ -3875,23 +3588,21 @@ export const catalog: CatalogData = {
       "description": "Workspace switcher with a recent section, plan and member counts, a check on the current one and create options.",
       "category": "dropdown-menu",
       "path": "src/data/contents/components/dropdown-menu/variant-14.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/dropdown-menu",
-      "registryUrl": "https://registry.watermelon.sh/r/dropdown-menu-14.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/dropdown-menu-14.json",
+      "previewUrl": "https://melonui.pages.dev/components/dropdown-menu",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/dropdown-menu-14.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "form-1",
+      "slug": "form-01",
       "title": "Form 1",
       "description": "Verification form with a six-digit OTP field, zod validation for a complete code and a success toast.",
       "category": "form",
       "path": "src/data/contents/components/form/variant-1.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/form",
-      "registryUrl": "https://registry.watermelon.sh/r/form-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/form-1.json",
+      "previewUrl": "https://melonui.pages.dev/components/form",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/form-1.json",
       "dependencies": [
         "@hookform/resolvers",
         "react-hook-form",
@@ -3902,14 +3613,13 @@ export const catalog: CatalogData = {
     },
     {
       "kind": "components",
-      "slug": "form-2",
+      "slug": "form-02",
       "title": "Form 2",
       "description": "Account recovery form with a select listing accounts by avatar and email, validated with zod.",
       "category": "form",
       "path": "src/data/contents/components/form/variant-2.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/form",
-      "registryUrl": "https://registry.watermelon.sh/r/form-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/form-2.json",
+      "previewUrl": "https://melonui.pages.dev/components/form",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/form-2.json",
       "dependencies": [
         "@hookform/resolvers",
         "react-hook-form",
@@ -3920,14 +3630,13 @@ export const catalog: CatalogData = {
     },
     {
       "kind": "components",
-      "slug": "form-3",
+      "slug": "form-03",
       "title": "Form 3",
       "description": "Birth date form with a calendar popover that blocks future dates and dates before 1900.",
       "category": "form",
       "path": "src/data/contents/components/form/variant-3.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/form",
-      "registryUrl": "https://registry.watermelon.sh/r/form-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/form-3.json",
+      "previewUrl": "https://melonui.pages.dev/components/form",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/form-3.json",
       "dependencies": [
         "@hookform/resolvers",
         "date-fns",
@@ -3939,14 +3648,13 @@ export const catalog: CatalogData = {
     },
     {
       "kind": "components",
-      "slug": "form-4",
+      "slug": "form-04",
       "title": "Form 4",
       "description": "Mode picker form with radio option cards and an error if submitted without a choice.",
       "category": "form",
       "path": "src/data/contents/components/form/variant-4.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/form",
-      "registryUrl": "https://registry.watermelon.sh/r/form-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/form-4.json",
+      "previewUrl": "https://melonui.pages.dev/components/form",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/form-4.json",
       "dependencies": [
         "@hookform/resolvers",
         "react-hook-form",
@@ -3957,14 +3665,13 @@ export const catalog: CatalogData = {
     },
     {
       "kind": "components",
-      "slug": "form-5",
+      "slug": "form-05",
       "title": "Form 5",
       "description": "Consent form with a bordered checkbox card that must be ticked before Get Started succeeds.",
       "category": "form",
       "path": "src/data/contents/components/form/variant-5.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/form",
-      "registryUrl": "https://registry.watermelon.sh/r/form-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/form-5.json",
+      "previewUrl": "https://melonui.pages.dev/components/form",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/form-5.json",
       "dependencies": [
         "@hookform/resolvers",
         "react-hook-form",
@@ -3975,14 +3682,13 @@ export const catalog: CatalogData = {
     },
     {
       "kind": "components",
-      "slug": "form-6",
+      "slug": "form-06",
       "title": "Form 6",
       "description": "Settings form with a switch in a bordered row that must be turned on to continue.",
       "category": "form",
       "path": "src/data/contents/components/form/variant-6.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/form",
-      "registryUrl": "https://registry.watermelon.sh/r/form-6.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/form-6.json",
+      "previewUrl": "https://melonui.pages.dev/components/form",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/form-6.json",
       "dependencies": [
         "@hookform/resolvers",
         "react-hook-form",
@@ -3993,14 +3699,13 @@ export const catalog: CatalogData = {
     },
     {
       "kind": "components",
-      "slug": "form-7",
+      "slug": "form-07",
       "title": "Form 7",
       "description": "Feedback form with a textarea validated to between 30 and 300 characters.",
       "category": "form",
       "path": "src/data/contents/components/form/variant-7.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/form",
-      "registryUrl": "https://registry.watermelon.sh/r/form-7.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/form-7.json",
+      "previewUrl": "https://melonui.pages.dev/components/form",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/form-7.json",
       "dependencies": [
         "@hookform/resolvers",
         "react-hook-form",
@@ -4011,14 +3716,13 @@ export const catalog: CatalogData = {
     },
     {
       "kind": "components",
-      "slug": "form-8",
+      "slug": "form-08",
       "title": "Form 8",
       "description": "Category form with a searchable combobox, an icon for each option and a check on the chosen one.",
       "category": "form",
       "path": "src/data/contents/components/form/variant-8.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/form",
-      "registryUrl": "https://registry.watermelon.sh/r/form-8.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/form-8.json",
+      "previewUrl": "https://melonui.pages.dev/components/form",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/form-8.json",
       "dependencies": [
         "@hookform/resolvers",
         "lucide-react",
@@ -4030,14 +3734,13 @@ export const catalog: CatalogData = {
     },
     {
       "kind": "components",
-      "slug": "form-9",
+      "slug": "form-09",
       "title": "Form 9",
       "description": "Invite form with a single email input validated for a correct address before sending.",
       "category": "form",
       "path": "src/data/contents/components/form/variant-9.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/form",
-      "registryUrl": "https://registry.watermelon.sh/r/form-9.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/form-9.json",
+      "previewUrl": "https://melonui.pages.dev/components/form",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/form-9.json",
       "dependencies": [
         "@hookform/resolvers",
         "react-hook-form",
@@ -4053,9 +3756,8 @@ export const catalog: CatalogData = {
       "description": "Project setup card form with email, project type select, goal toggles and a brief textarea, all validated.",
       "category": "form",
       "path": "src/data/contents/components/form/variant-10.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/form",
-      "registryUrl": "https://registry.watermelon.sh/r/form-10.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/form-10.json",
+      "previewUrl": "https://melonui.pages.dev/components/form",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/form-10.json",
       "dependencies": [
         "@hookform/resolvers",
         "react-hook-form",
@@ -4066,14 +3768,13 @@ export const catalog: CatalogData = {
     },
     {
       "kind": "components",
-      "slug": "input-mask-1",
+      "slug": "input-mask-01",
       "title": "Input Mask 1",
       "description": "License code input masked to two letters, two digits, a space and three letters.",
       "category": "input-mask",
       "path": "src/data/contents/components/input-mask/variant-1.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/input-mask",
-      "registryUrl": "https://registry.watermelon.sh/r/input-mask-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/input-mask-1.json",
+      "previewUrl": "https://melonui.pages.dev/components/input-mask",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/input-mask-1.json",
       "dependencies": [
         "react-icons",
         "use-mask-input"
@@ -4081,14 +3782,13 @@ export const catalog: CatalogData = {
     },
     {
       "kind": "components",
-      "slug": "input-mask-2",
+      "slug": "input-mask-02",
       "title": "Input Mask 2",
       "description": "Card number input that formats digits as you type and shows the detected card brand logo.",
       "category": "input-mask",
       "path": "src/data/contents/components/input-mask/variant-2.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/input-mask",
-      "registryUrl": "https://registry.watermelon.sh/r/input-mask-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/input-mask-2.json",
+      "previewUrl": "https://melonui.pages.dev/components/input-mask",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/input-mask-2.json",
       "dependencies": [
         "react-icons",
         "react-payment-inputs"
@@ -4096,14 +3796,13 @@ export const catalog: CatalogData = {
     },
     {
       "kind": "components",
-      "slug": "input-mask-3",
+      "slug": "input-mask-03",
       "title": "Input Mask 3",
       "description": "Card security code input limited to three or four digits, with a lock icon.",
       "category": "input-mask",
       "path": "src/data/contents/components/input-mask/variant-3.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/input-mask",
-      "registryUrl": "https://registry.watermelon.sh/r/input-mask-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/input-mask-3.json",
+      "previewUrl": "https://melonui.pages.dev/components/input-mask",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/input-mask-3.json",
       "dependencies": [
         "react-icons",
         "react-payment-inputs"
@@ -4111,14 +3810,13 @@ export const catalog: CatalogData = {
     },
     {
       "kind": "components",
-      "slug": "input-mask-4",
+      "slug": "input-mask-04",
       "title": "Input Mask 4",
       "description": "Combined card details field with joined number, expiry and CVC inputs and card brand detection.",
       "category": "input-mask",
       "path": "src/data/contents/components/input-mask/variant-4.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/input-mask",
-      "registryUrl": "https://registry.watermelon.sh/r/input-mask-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/input-mask-4.json",
+      "previewUrl": "https://melonui.pages.dev/components/input-mask",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/input-mask-4.json",
       "dependencies": [
         "react-icons",
         "react-payment-inputs"
@@ -4126,14 +3824,13 @@ export const catalog: CatalogData = {
     },
     {
       "kind": "components",
-      "slug": "input-mask-5",
+      "slug": "input-mask-05",
       "title": "Input Mask 5",
       "description": "Card expiry input formatted as MM / YY with a calendar icon in a side segment.",
       "category": "input-mask",
       "path": "src/data/contents/components/input-mask/variant-5.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/input-mask",
-      "registryUrl": "https://registry.watermelon.sh/r/input-mask-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/input-mask-5.json",
+      "previewUrl": "https://melonui.pages.dev/components/input-mask",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/input-mask-5.json",
       "dependencies": [
         "react-icons",
         "react-payment-inputs"
@@ -4141,14 +3838,13 @@ export const catalog: CatalogData = {
     },
     {
       "kind": "components",
-      "slug": "input-mask-6",
+      "slug": "input-mask-06",
       "title": "Input Mask 6",
       "description": "Time input masked to HH:MM:SS in 24-hour format, with a clock icon.",
       "category": "input-mask",
       "path": "src/data/contents/components/input-mask/variant-6.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/input-mask",
-      "registryUrl": "https://registry.watermelon.sh/r/input-mask-6.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/input-mask-6.json",
+      "previewUrl": "https://melonui.pages.dev/components/input-mask",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/input-mask-6.json",
       "dependencies": [
         "react-icons",
         "use-mask-input"
@@ -4156,116 +3852,107 @@ export const catalog: CatalogData = {
     },
     {
       "kind": "components",
-      "slug": "input-otp-1",
+      "slug": "input-otp-01",
       "title": "Input OTP 1",
       "description": "Four separate digit-only OTP boxes, centred under an Enter OTP label.",
       "category": "input-otp",
       "path": "src/data/contents/components/input-otp/variant-1.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/input-otp",
-      "registryUrl": "https://registry.watermelon.sh/r/input-otp-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/input-otp-1.json",
+      "previewUrl": "https://melonui.pages.dev/components/input-otp",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/input-otp-1.json",
       "dependencies": [
         "input-otp"
       ]
     },
     {
       "kind": "components",
-      "slug": "input-otp-2",
+      "slug": "input-otp-02",
       "title": "Input OTP 2",
       "description": "Four-digit code input with a 30 second countdown that enables a Resend link when it ends.",
       "category": "input-otp",
       "path": "src/data/contents/components/input-otp/variant-2.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/input-otp",
-      "registryUrl": "https://registry.watermelon.sh/r/input-otp-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/input-otp-2.json",
+      "previewUrl": "https://melonui.pages.dev/components/input-otp",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/input-otp-2.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "input-otp-3",
+      "slug": "input-otp-03",
       "title": "Input OTP 3",
       "description": "Four-character code input that accepts both letters and numbers, with a case-insensitive tip.",
       "category": "input-otp",
       "path": "src/data/contents/components/input-otp/variant-3.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/input-otp",
-      "registryUrl": "https://registry.watermelon.sh/r/input-otp-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/input-otp-3.json",
+      "previewUrl": "https://melonui.pages.dev/components/input-otp",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/input-otp-3.json",
       "dependencies": [
         "input-otp"
       ]
     },
     {
       "kind": "components",
-      "slug": "input-otp-4",
+      "slug": "input-otp-04",
       "title": "Input OTP 4",
       "description": "Joined four-slot code input on a muted background with a Resend link underneath.",
       "category": "input-otp",
       "path": "src/data/contents/components/input-otp/variant-4.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/input-otp",
-      "registryUrl": "https://registry.watermelon.sh/r/input-otp-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/input-otp-4.json",
+      "previewUrl": "https://melonui.pages.dev/components/input-otp",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/input-otp-4.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "input-otp-5",
+      "slug": "input-otp-05",
       "title": "Input OTP 5",
       "description": "Four spaced grey OTP boxes where the active slot grows slightly and gets a ring when focused.",
       "category": "input-otp",
       "path": "src/data/contents/components/input-otp/variant-5.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/input-otp",
-      "registryUrl": "https://registry.watermelon.sh/r/input-otp-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/input-otp-5.json",
+      "previewUrl": "https://melonui.pages.dev/components/input-otp",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/input-otp-5.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "input-otp-6",
+      "slug": "input-otp-06",
       "title": "Input OTP 6",
       "description": "Four-digit OTP input with a shield icon heading and smaller rounded boxes that highlight on hover.",
       "category": "input-otp",
       "path": "src/data/contents/components/input-otp/variant-6.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/input-otp",
-      "registryUrl": "https://registry.watermelon.sh/r/input-otp-6.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/input-otp-6.json",
+      "previewUrl": "https://melonui.pages.dev/components/input-otp",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/input-otp-6.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "input-otp-7",
+      "slug": "input-otp-07",
       "title": "Input OTP 7",
       "description": "Six-digit OTP input split into two joined groups of three with a dash between them.",
       "category": "input-otp",
       "path": "src/data/contents/components/input-otp/variant-7.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/input-otp",
-      "registryUrl": "https://registry.watermelon.sh/r/input-otp-7.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/input-otp-7.json",
+      "previewUrl": "https://melonui.pages.dev/components/input-otp",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/input-otp-7.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "input-otp-8",
+      "slug": "input-otp-08",
       "title": "Input OTP 8",
       "description": "Underline-style OTP input with no boxes, where a primary line animates under each slot.",
       "category": "input-otp",
       "path": "src/data/contents/components/input-otp/variant-8.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/input-otp",
-      "registryUrl": "https://registry.watermelon.sh/r/input-otp-8.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/input-otp-8.json",
+      "previewUrl": "https://melonui.pages.dev/components/input-otp",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/input-otp-8.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "input-otp-9",
+      "slug": "input-otp-09",
       "title": "Input OTP 9",
       "description": "Six-digit OTP with two groups of three separately spaced grey boxes divided by a long dash.",
       "category": "input-otp",
       "path": "src/data/contents/components/input-otp/variant-9.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/input-otp",
-      "registryUrl": "https://registry.watermelon.sh/r/input-otp-9.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/input-otp-9.json",
+      "previewUrl": "https://melonui.pages.dev/components/input-otp",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/input-otp-9.json",
       "dependencies": []
     },
     {
@@ -4275,121 +3962,111 @@ export const catalog: CatalogData = {
       "description": "Compact six-slot code input with small boxes and a dot separator between the two halves.",
       "category": "input-otp",
       "path": "src/data/contents/components/input-otp/variant-10.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/input-otp",
-      "registryUrl": "https://registry.watermelon.sh/r/input-otp-10.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/input-otp-10.json",
+      "previewUrl": "https://melonui.pages.dev/components/input-otp",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/input-otp-10.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "pagination-1",
+      "slug": "pagination-01",
       "title": "Pagination 1",
       "description": "Numbered pagination with Back and Next text links and an enlarged, shadowed active page.",
       "category": "pagination",
       "path": "src/data/contents/components/pagination/variant-1.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/pagination",
-      "registryUrl": "https://registry.watermelon.sh/r/pagination-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/pagination-1.json",
+      "previewUrl": "https://melonui.pages.dev/components/pagination",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/pagination-1.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "pagination-2",
+      "slug": "pagination-02",
       "title": "Pagination 2",
       "description": "Pagination with chevron icon arrows on soft grey tiles around borderless rounded page numbers.",
       "category": "pagination",
       "path": "src/data/contents/components/pagination/variant-2.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/pagination",
-      "registryUrl": "https://registry.watermelon.sh/r/pagination-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/pagination-2.json",
+      "previewUrl": "https://melonui.pages.dev/components/pagination",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/pagination-2.json",
       "dependencies": [
         "@tabler/icons-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "pagination-3",
+      "slug": "pagination-03",
       "title": "Pagination 3",
       "description": "Pagination with a glowing orange active page and Prev and Next links that turn orange on hover.",
       "category": "pagination",
       "path": "src/data/contents/components/pagination/variant-3.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/pagination",
-      "registryUrl": "https://registry.watermelon.sh/r/pagination-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/pagination-3.json",
+      "previewUrl": "https://melonui.pages.dev/components/pagination",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/pagination-3.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "pagination-4",
+      "slug": "pagination-04",
       "title": "Pagination 4",
       "description": "Pagination with an emerald tinted active page between green Back and Forward text links.",
       "category": "pagination",
       "path": "src/data/contents/components/pagination/variant-4.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/pagination",
-      "registryUrl": "https://registry.watermelon.sh/r/pagination-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/pagination-4.json",
+      "previewUrl": "https://melonui.pages.dev/components/pagination",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/pagination-4.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "pagination-5",
+      "slug": "pagination-05",
       "title": "Pagination 5",
       "description": "Joined pagination bar with dividers between square cells and a solid dark active page.",
       "category": "pagination",
       "path": "src/data/contents/components/pagination/variant-5.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/pagination",
-      "registryUrl": "https://registry.watermelon.sh/r/pagination-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/pagination-5.json",
+      "previewUrl": "https://melonui.pages.dev/components/pagination",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/pagination-5.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "pagination-6",
+      "slug": "pagination-06",
       "title": "Pagination 6",
       "description": "Pagination with bordered grey Prev and Next buttons and lightly shadowed rounded page numbers.",
       "category": "pagination",
       "path": "src/data/contents/components/pagination/variant-6.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/pagination",
-      "registryUrl": "https://registry.watermelon.sh/r/pagination-6.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/pagination-6.json",
+      "previewUrl": "https://melonui.pages.dev/components/pagination",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/pagination-6.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "pagination-7",
+      "slug": "pagination-07",
       "title": "Pagination 7",
       "description": "Pagination in a grey tray with first, previous, next and last icon buttons around the pages.",
       "category": "pagination",
       "path": "src/data/contents/components/pagination/variant-7.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/pagination",
-      "registryUrl": "https://registry.watermelon.sh/r/pagination-7.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/pagination-7.json",
+      "previewUrl": "https://melonui.pages.dev/components/pagination",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/pagination-7.json",
       "dependencies": [
         "@tabler/icons-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "pagination-8",
+      "slug": "pagination-08",
       "title": "Pagination 8",
       "description": "Pagination with an ellipsis item that shows a Search 10+ more tooltip on hover.",
       "category": "pagination",
       "path": "src/data/contents/components/pagination/variant-8.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/pagination",
-      "registryUrl": "https://registry.watermelon.sh/r/pagination-8.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/pagination-8.json",
+      "previewUrl": "https://melonui.pages.dev/components/pagination",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/pagination-8.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "pagination-9",
+      "slug": "pagination-09",
       "title": "Pagination 9",
       "description": "Minimal pagination where the active page is marked by an indigo underline bar instead of a box.",
       "category": "pagination",
       "path": "src/data/contents/components/pagination/variant-9.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/pagination",
-      "registryUrl": "https://registry.watermelon.sh/r/pagination-9.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/pagination-9.json",
+      "previewUrl": "https://melonui.pages.dev/components/pagination",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/pagination-9.json",
       "dependencies": []
     },
     {
@@ -4399,9 +4076,8 @@ export const catalog: CatalogData = {
       "description": "Pagination wrapped in a floating translucent card with a blurred backdrop and a deep shadow.",
       "category": "pagination",
       "path": "src/data/contents/components/pagination/variant-10.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/pagination",
-      "registryUrl": "https://registry.watermelon.sh/r/pagination-10.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/pagination-10.json",
+      "previewUrl": "https://melonui.pages.dev/components/pagination",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/pagination-10.json",
       "dependencies": []
     },
     {
@@ -4411,9 +4087,8 @@ export const catalog: CatalogData = {
       "description": "Previous and Next Step buttons spread across a dashed container with no page numbers, suited to step flows.",
       "category": "pagination",
       "path": "src/data/contents/components/pagination/variant-11.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/pagination",
-      "registryUrl": "https://registry.watermelon.sh/r/pagination-11.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/pagination-11.json",
+      "previewUrl": "https://melonui.pages.dev/components/pagination",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/pagination-11.json",
       "dependencies": []
     },
     {
@@ -4423,9 +4098,8 @@ export const catalog: CatalogData = {
       "description": "Previous and next buttons at either end with a centred Page 02 / 05 counter pill.",
       "category": "pagination",
       "path": "src/data/contents/components/pagination/variant-12.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/pagination",
-      "registryUrl": "https://registry.watermelon.sh/r/pagination-12.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/pagination-12.json",
+      "previewUrl": "https://melonui.pages.dev/components/pagination",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/pagination-12.json",
       "dependencies": []
     },
     {
@@ -4435,9 +4109,8 @@ export const catalog: CatalogData = {
       "description": "Compact pill pagination with round arrow buttons on each side of a 2 / 5 page counter.",
       "category": "pagination",
       "path": "src/data/contents/components/pagination/variant-13.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/pagination",
-      "registryUrl": "https://registry.watermelon.sh/r/pagination-13.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/pagination-13.json",
+      "previewUrl": "https://melonui.pages.dev/components/pagination",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/pagination-13.json",
       "dependencies": [
         "@tabler/icons-react"
       ]
@@ -4449,9 +4122,8 @@ export const catalog: CatalogData = {
       "description": "Pagination with first and last buttons and a select dropdown to jump straight to any of 10 pages.",
       "category": "pagination",
       "path": "src/data/contents/components/pagination/variant-14.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/pagination",
-      "registryUrl": "https://registry.watermelon.sh/r/pagination-14.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/pagination-14.json",
+      "previewUrl": "https://melonui.pages.dev/components/pagination",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/pagination-14.json",
       "dependencies": [
         "@tabler/icons-react"
       ]
@@ -4463,135 +4135,125 @@ export const catalog: CatalogData = {
       "description": "Table footer pagination with a rows per page select, a Showing 1-10 of 100 label and jump buttons.",
       "category": "pagination",
       "path": "src/data/contents/components/pagination/variant-15.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/pagination",
-      "registryUrl": "https://registry.watermelon.sh/r/pagination-15.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/pagination-15.json",
+      "previewUrl": "https://melonui.pages.dev/components/pagination",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/pagination-15.json",
       "dependencies": [
         "@tabler/icons-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "popover-1",
+      "slug": "popover-01",
       "title": "Popover 1",
       "description": "Reviews popover with an average star score, a live activity badge and progress bars for each star rating.",
       "category": "popover",
       "path": "src/data/contents/components/popover/variant-1.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/popover",
-      "registryUrl": "https://registry.watermelon.sh/r/popover-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/popover-1.json",
+      "previewUrl": "https://melonui.pages.dev/components/popover",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/popover-1.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "popover-2",
+      "slug": "popover-02",
       "title": "Popover 2",
       "description": "Dimensions popover with labelled inputs for width, max width, height and max height.",
       "category": "popover",
       "path": "src/data/contents/components/popover/variant-2.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/popover",
-      "registryUrl": "https://registry.watermelon.sh/r/popover-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/popover-2.json",
+      "previewUrl": "https://melonui.pages.dev/components/popover",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/popover-2.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "popover-3",
+      "slug": "popover-03",
       "title": "Popover 3",
       "description": "Pricing popover showing a plan name, monthly price, description and an Early Access savings note.",
       "category": "popover",
       "path": "src/data/contents/components/popover/variant-3.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/popover",
-      "registryUrl": "https://registry.watermelon.sh/r/popover-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/popover-3.json",
+      "previewUrl": "https://melonui.pages.dev/components/popover",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/popover-3.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "popover-4",
+      "slug": "popover-04",
       "title": "Popover 4",
       "description": "Volume popover with an orange slider, a live percentage readout and Mute and Maximum buttons.",
       "category": "popover",
       "path": "src/data/contents/components/popover/variant-4.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/popover",
-      "registryUrl": "https://registry.watermelon.sh/r/popover-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/popover-4.json",
+      "previewUrl": "https://melonui.pages.dev/components/popover",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/popover-4.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "popover-5",
+      "slug": "popover-05",
       "title": "Popover 5",
       "description": "Info popover with a centred product intro, a Get started external link button and a build number.",
       "category": "popover",
       "path": "src/data/contents/components/popover/variant-5.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/popover",
-      "registryUrl": "https://registry.watermelon.sh/r/popover-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/popover-5.json",
+      "previewUrl": "https://melonui.pages.dev/components/popover",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/popover-5.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "popover-6",
+      "slug": "popover-06",
       "title": "Popover 6",
       "description": "Sync popover with an animated progress bar that starts on open, with pause, resume and cancel controls.",
       "category": "popover",
       "path": "src/data/contents/components/popover/variant-6.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/popover",
-      "registryUrl": "https://registry.watermelon.sh/r/popover-6.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/popover-6.json",
+      "previewUrl": "https://melonui.pages.dev/components/popover",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/popover-6.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "popover-7",
+      "slug": "popover-07",
       "title": "Popover 7",
       "description": "Confirmation popover with a red warning icon, a Reset Session prompt and Go Back or Reset buttons.",
       "category": "popover",
       "path": "src/data/contents/components/popover/variant-7.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/popover",
-      "registryUrl": "https://registry.watermelon.sh/r/popover-7.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/popover-7.json",
+      "previewUrl": "https://melonui.pages.dev/components/popover",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/popover-7.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "popover-8",
+      "slug": "popover-08",
       "title": "Popover 8",
       "description": "Notes popover with a textarea and Discard and green Save Note buttons.",
       "category": "popover",
       "path": "src/data/contents/components/popover/variant-8.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/popover",
-      "registryUrl": "https://registry.watermelon.sh/r/popover-8.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/popover-8.json",
+      "previewUrl": "https://melonui.pages.dev/components/popover",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/popover-8.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "popover-9",
+      "slug": "popover-09",
       "title": "Popover 9",
       "description": "Filter popover with category checkboxes, a budget slider and a Reset all button.",
       "category": "popover",
       "path": "src/data/contents/components/popover/variant-9.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/popover",
-      "registryUrl": "https://registry.watermelon.sh/r/popover-9.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/popover-9.json",
+      "previewUrl": "https://melonui.pages.dev/components/popover",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/popover-9.json",
       "dependencies": [
         "lucide-react"
       ]
@@ -4603,9 +4265,8 @@ export const catalog: CatalogData = {
       "description": "Search popover with debounced filtering, a loading spinner, colour-coded results and keyboard shortcut hints.",
       "category": "popover",
       "path": "src/data/contents/components/popover/variant-10.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/popover",
-      "registryUrl": "https://registry.watermelon.sh/r/popover-10.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/popover-10.json",
+      "previewUrl": "https://melonui.pages.dev/components/popover",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/popover-10.json",
       "dependencies": [
         "lucide-react"
       ]
@@ -4617,9 +4278,8 @@ export const catalog: CatalogData = {
       "description": "Notifications popover with unread alerts, a new count badge, mark all as read and a View all button.",
       "category": "popover",
       "path": "src/data/contents/components/popover/variant-11.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/popover",
-      "registryUrl": "https://registry.watermelon.sh/r/popover-11.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/popover-11.json",
+      "previewUrl": "https://melonui.pages.dev/components/popover",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/popover-11.json",
       "dependencies": [
         "lucide-react"
       ]
@@ -4631,125 +4291,115 @@ export const catalog: CatalogData = {
       "description": "Wide location popover with an operational status badge, a description and a photo on the right side.",
       "category": "popover",
       "path": "src/data/contents/components/popover/variant-12.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/popover",
-      "registryUrl": "https://registry.watermelon.sh/r/popover-12.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/popover-12.json",
+      "previewUrl": "https://melonui.pages.dev/components/popover",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/popover-12.json",
       "dependencies": [
         "lucide-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "radio-group-1",
+      "slug": "radio-group-01",
       "title": "Radio Group 1",
       "description": "Notification channel radio list with rounded square radio buttons for email, SMS and push.",
       "category": "radio-group",
       "path": "src/data/contents/components/radiogroup/variant-1.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/radio-group",
-      "registryUrl": "https://registry.watermelon.sh/r/radio-group-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/radio-group-1.json",
+      "previewUrl": "https://melonui.pages.dev/components/radio-group",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/radio-group-1.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "radio-group-2",
+      "slug": "radio-group-02",
       "title": "Radio Group 2",
       "description": "Billing period radio list with dashed outline radios for monthly, quarterly and yearly plans.",
       "category": "radio-group",
       "path": "src/data/contents/components/radiogroup/variant-2.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/radio-group",
-      "registryUrl": "https://registry.watermelon.sh/r/radio-group-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/radio-group-2.json",
+      "previewUrl": "https://melonui.pages.dev/components/radio-group",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/radio-group-2.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "radio-group-3",
+      "slug": "radio-group-03",
       "title": "Radio Group 3",
       "description": "Theme picker radio list with sun, moon and desktop icons and radios that fill when selected.",
       "category": "radio-group",
       "path": "src/data/contents/components/radiogroup/variant-3.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/radio-group",
-      "registryUrl": "https://registry.watermelon.sh/r/radio-group-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/radio-group-3.json",
+      "previewUrl": "https://melonui.pages.dev/components/radio-group",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/radio-group-3.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "radio-group-4",
+      "slug": "radio-group-04",
       "title": "Radio Group 4",
       "description": "Plan selection radio cards with icons, prices and descriptions that tint the whole card when checked.",
       "category": "radio-group",
       "path": "src/data/contents/components/radiogroup/variant-4.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/radio-group",
-      "registryUrl": "https://registry.watermelon.sh/r/radio-group-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/radio-group-4.json",
+      "previewUrl": "https://melonui.pages.dev/components/radio-group",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/radio-group-4.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "radio-group-5",
+      "slug": "radio-group-05",
       "title": "Radio Group 5",
       "description": "Plan radio list joined into one stacked block, with icons, prices and a Best Seller badge.",
       "category": "radio-group",
       "path": "src/data/contents/components/radiogroup/variant-5.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/radio-group",
-      "registryUrl": "https://registry.watermelon.sh/r/radio-group-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/radio-group-5.json",
+      "previewUrl": "https://melonui.pages.dev/components/radio-group",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/radio-group-5.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "radio-group-6",
+      "slug": "radio-group-06",
       "title": "Radio Group 6",
       "description": "Two plan radio cards with larger radios, a price beside each label and a description line.",
       "category": "radio-group",
       "path": "src/data/contents/components/radiogroup/variant-6.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/radio-group",
-      "registryUrl": "https://registry.watermelon.sh/r/radio-group-6.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/radio-group-6.json",
+      "previewUrl": "https://melonui.pages.dev/components/radio-group",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/radio-group-6.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "radio-group-7",
+      "slug": "radio-group-07",
       "title": "Radio Group 7",
       "description": "Inline pair of radio options, each wrapped in its own bordered and shadowed box.",
       "category": "radio-group",
       "path": "src/data/contents/components/radiogroup/variant-7.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/radio-group",
-      "registryUrl": "https://registry.watermelon.sh/r/radio-group-7.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/radio-group-7.json",
+      "previewUrl": "https://melonui.pages.dev/components/radio-group",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/radio-group-7.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "radio-group-8",
+      "slug": "radio-group-08",
       "title": "Radio Group 8",
       "description": "Inline radio options in three sizes, default, medium and large, for comparing radio scale.",
       "category": "radio-group",
       "path": "src/data/contents/components/radiogroup/variant-8.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/radio-group",
-      "registryUrl": "https://registry.watermelon.sh/r/radio-group-8.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/radio-group-8.json",
+      "previewUrl": "https://melonui.pages.dev/components/radio-group",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/radio-group-8.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "radio-group-9",
+      "slug": "radio-group-09",
       "title": "Radio Group 9",
       "description": "Inline radios coloured amber, emerald and indigo for warning, positive and neutral states.",
       "category": "radio-group",
       "path": "src/data/contents/components/radiogroup/variant-9.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/radio-group",
-      "registryUrl": "https://registry.watermelon.sh/r/radio-group-9.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/radio-group-9.json",
+      "previewUrl": "https://melonui.pages.dev/components/radio-group",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/radio-group-9.json",
       "dependencies": []
     },
     {
@@ -4759,9 +4409,8 @@ export const catalog: CatalogData = {
       "description": "Plan radio list where the selected row gets a tinted background, with a Popular badge on one plan.",
       "category": "radio-group",
       "path": "src/data/contents/components/radiogroup/variant-10.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/radio-group",
-      "registryUrl": "https://registry.watermelon.sh/r/radio-group-10.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/radio-group-10.json",
+      "previewUrl": "https://melonui.pages.dev/components/radio-group",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/radio-group-10.json",
       "dependencies": []
     },
     {
@@ -4771,9 +4420,8 @@ export const catalog: CatalogData = {
       "description": "Plan cards with the radio dot hidden, so the whole bordered card acts as the selector.",
       "category": "radio-group",
       "path": "src/data/contents/components/radiogroup/variant-11.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/radio-group",
-      "registryUrl": "https://registry.watermelon.sh/r/radio-group-11.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/radio-group-11.json",
+      "previewUrl": "https://melonui.pages.dev/components/radio-group",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/radio-group-11.json",
       "dependencies": []
     },
     {
@@ -4783,9 +4431,8 @@ export const catalog: CatalogData = {
       "description": "Two centred plan tiles side by side, each with an icon, title, description and its own radio.",
       "category": "radio-group",
       "path": "src/data/contents/components/radiogroup/variant-12.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/radio-group",
-      "registryUrl": "https://registry.watermelon.sh/r/radio-group-12.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/radio-group-12.json",
+      "previewUrl": "https://melonui.pages.dev/components/radio-group",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/radio-group-12.json",
       "dependencies": [
         "react-icons"
       ]
@@ -4797,121 +4444,111 @@ export const catalog: CatalogData = {
       "description": "Device picker grid of icon tiles backed by hidden radios, with one option disabled.",
       "category": "radio-group",
       "path": "src/data/contents/components/radiogroup/variant-13.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/radio-group",
-      "registryUrl": "https://registry.watermelon.sh/r/radio-group-13.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/radio-group-13.json",
+      "previewUrl": "https://melonui.pages.dev/components/radio-group",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/radio-group-13.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "select-1",
+      "slug": "select-01",
       "title": "Select 1",
       "description": "Native HTML select with a label and rounded border for picking an account role.",
       "category": "select",
       "path": "src/data/contents/components/select/variant-1.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/select",
-      "registryUrl": "https://registry.watermelon.sh/r/select-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/select-1.json",
+      "previewUrl": "https://melonui.pages.dev/components/select",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/select-1.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "select-2",
+      "slug": "select-02",
       "title": "Select 2",
       "description": "Native select that opens on a disabled placeholder option until a choice is made.",
       "category": "select",
       "path": "src/data/contents/components/select/variant-2.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/select",
-      "registryUrl": "https://registry.watermelon.sh/r/select-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/select-2.json",
+      "previewUrl": "https://melonui.pages.dev/components/select",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/select-2.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "select-3",
+      "slug": "select-03",
       "title": "Select 3",
       "description": "Native select with a database icon placed inside the field on the left.",
       "category": "select",
       "path": "src/data/contents/components/select/variant-3.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/select",
-      "registryUrl": "https://registry.watermelon.sh/r/select-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/select-3.json",
+      "previewUrl": "https://melonui.pages.dev/components/select",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/select-3.json",
       "dependencies": [
         "@tabler/icons-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "select-4",
+      "slug": "select-04",
       "title": "Select 4",
       "description": "Native select with a muted helper text line below explaining the choice.",
       "category": "select",
       "path": "src/data/contents/components/select/variant-4.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/select",
-      "registryUrl": "https://registry.watermelon.sh/r/select-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/select-4.json",
+      "previewUrl": "https://melonui.pages.dev/components/select",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/select-4.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "select-5",
+      "slug": "select-05",
       "title": "Select 5",
       "description": "Native select in an invalid state with a red border and red error message.",
       "category": "select",
       "path": "src/data/contents/components/select/variant-5.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/select",
-      "registryUrl": "https://registry.watermelon.sh/r/select-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/select-5.json",
+      "previewUrl": "https://melonui.pages.dev/components/select",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/select-5.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "select-6",
+      "slug": "select-06",
       "title": "Select 6",
       "description": "Required native select with a red asterisk next to its label.",
       "category": "select",
       "path": "src/data/contents/components/select/variant-6.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/select",
-      "registryUrl": "https://registry.watermelon.sh/r/select-6.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/select-6.json",
+      "previewUrl": "https://melonui.pages.dev/components/select",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/select-6.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "select-7",
+      "slug": "select-07",
       "title": "Select 7",
       "description": "Native select with options split into labelled optgroup sections.",
       "category": "select",
       "path": "src/data/contents/components/select/variant-7.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/select",
-      "registryUrl": "https://registry.watermelon.sh/r/select-7.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/select-7.json",
+      "previewUrl": "https://melonui.pages.dev/components/select",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/select-7.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "select-8",
+      "slug": "select-08",
       "title": "Select 8",
       "description": "Native select with a floating label that sits on the top border and darkens on focus.",
       "category": "select",
       "path": "src/data/contents/components/select/variant-8.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/select",
-      "registryUrl": "https://registry.watermelon.sh/r/select-8.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/select-8.json",
+      "previewUrl": "https://melonui.pages.dev/components/select",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/select-8.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "select-9",
+      "slug": "select-09",
       "title": "Select 9",
       "description": "Native select inside a bordered box with a small uppercase label above the value.",
       "category": "select",
       "path": "src/data/contents/components/select/variant-9.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/select",
-      "registryUrl": "https://registry.watermelon.sh/r/select-9.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/select-9.json",
+      "previewUrl": "https://melonui.pages.dev/components/select",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/select-9.json",
       "dependencies": []
     },
     {
@@ -4921,9 +4558,8 @@ export const catalog: CatalogData = {
       "description": "Custom dropdown select with a preselected value and a labelled group heading in the menu.",
       "category": "select",
       "path": "src/data/contents/components/select/variant-10.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/select",
-      "registryUrl": "https://registry.watermelon.sh/r/select-10.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/select-10.json",
+      "previewUrl": "https://melonui.pages.dev/components/select",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/select-10.json",
       "dependencies": []
     },
     {
@@ -4933,9 +4569,8 @@ export const catalog: CatalogData = {
       "description": "Custom dropdown that shows placeholder text until a grouped option is picked.",
       "category": "select",
       "path": "src/data/contents/components/select/variant-11.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/select",
-      "registryUrl": "https://registry.watermelon.sh/r/select-11.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/select-11.json",
+      "previewUrl": "https://melonui.pages.dev/components/select",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/select-11.json",
       "dependencies": []
     },
     {
@@ -4945,9 +4580,8 @@ export const catalog: CatalogData = {
       "description": "Custom dropdown with a desktop icon shown before the selected value in the trigger.",
       "category": "select",
       "path": "src/data/contents/components/select/variant-12.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/select",
-      "registryUrl": "https://registry.watermelon.sh/r/select-12.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/select-12.json",
+      "previewUrl": "https://melonui.pages.dev/components/select",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/select-12.json",
       "dependencies": [
         "@tabler/icons-react"
       ]
@@ -4959,9 +4593,8 @@ export const catalog: CatalogData = {
       "description": "Custom dropdown select with a muted description line underneath the field.",
       "category": "select",
       "path": "src/data/contents/components/select/variant-13.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/select",
-      "registryUrl": "https://registry.watermelon.sh/r/select-13.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/select-13.json",
+      "previewUrl": "https://melonui.pages.dev/components/select",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/select-13.json",
       "dependencies": []
     },
     {
@@ -4971,9 +4604,8 @@ export const catalog: CatalogData = {
       "description": "Custom dropdown in an amber warning state with a matching border and alert message.",
       "category": "select",
       "path": "src/data/contents/components/select/variant-14.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/select",
-      "registryUrl": "https://registry.watermelon.sh/r/select-14.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/select-14.json",
+      "previewUrl": "https://melonui.pages.dev/components/select",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/select-14.json",
       "dependencies": []
     },
     {
@@ -4983,9 +4615,8 @@ export const catalog: CatalogData = {
       "description": "Three stacked dropdowns showing small, default and large trigger sizes.",
       "category": "select",
       "path": "src/data/contents/components/select/variant-15.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/select",
-      "registryUrl": "https://registry.watermelon.sh/r/select-15.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/select-15.json",
+      "previewUrl": "https://melonui.pages.dev/components/select",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/select-15.json",
       "dependencies": []
     },
     {
@@ -4995,9 +4626,8 @@ export const catalog: CatalogData = {
       "description": "Custom dropdown for picking a P1 to P4 priority level with a soft focus ring.",
       "category": "select",
       "path": "src/data/contents/components/select/variant-16.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/select",
-      "registryUrl": "https://registry.watermelon.sh/r/select-16.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/select-16.json",
+      "previewUrl": "https://melonui.pages.dev/components/select",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/select-16.json",
       "dependencies": []
     },
     {
@@ -5007,9 +4637,8 @@ export const catalog: CatalogData = {
       "description": "Filled dropdown with a light gray background and no shadow instead of a white field.",
       "category": "select",
       "path": "src/data/contents/components/select/variant-17.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/select",
-      "registryUrl": "https://registry.watermelon.sh/r/select-17.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/select-17.json",
+      "previewUrl": "https://melonui.pages.dev/components/select",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/select-17.json",
       "dependencies": []
     },
     {
@@ -5019,9 +4648,8 @@ export const catalog: CatalogData = {
       "description": "Borderless ghost dropdown with a transparent trigger that only tints on hover.",
       "category": "select",
       "path": "src/data/contents/components/select/variant-18.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/select",
-      "registryUrl": "https://registry.watermelon.sh/r/select-18.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/select-18.json",
+      "previewUrl": "https://melonui.pages.dev/components/select",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/select-18.json",
       "dependencies": []
     },
     {
@@ -5031,9 +4659,8 @@ export const catalog: CatalogData = {
       "description": "Disabled dropdown that is faded and locked to its preselected value.",
       "category": "select",
       "path": "src/data/contents/components/select/variant-19.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/select",
-      "registryUrl": "https://registry.watermelon.sh/r/select-19.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/select-19.json",
+      "previewUrl": "https://melonui.pages.dev/components/select",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/select-19.json",
       "dependencies": []
     },
     {
@@ -5043,9 +4670,8 @@ export const catalog: CatalogData = {
       "description": "Dropdown where some options are disabled and greyed out as full or offline.",
       "category": "select",
       "path": "src/data/contents/components/select/variant-20.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/select",
-      "registryUrl": "https://registry.watermelon.sh/r/select-20.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/select-20.json",
+      "previewUrl": "https://melonui.pages.dev/components/select",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/select-20.json",
       "dependencies": []
     },
     {
@@ -5055,9 +4681,8 @@ export const catalog: CatalogData = {
       "description": "Required custom dropdown with a red asterisk beside the label.",
       "category": "select",
       "path": "src/data/contents/components/select/variant-21.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/select",
-      "registryUrl": "https://registry.watermelon.sh/r/select-21.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/select-21.json",
+      "previewUrl": "https://melonui.pages.dev/components/select",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/select-21.json",
       "dependencies": []
     },
     {
@@ -5067,9 +4692,8 @@ export const catalog: CatalogData = {
       "description": "Dropdown menu with options organised under two labelled groups.",
       "category": "select",
       "path": "src/data/contents/components/select/variant-22.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/select",
-      "registryUrl": "https://registry.watermelon.sh/r/select-22.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/select-22.json",
+      "previewUrl": "https://melonui.pages.dev/components/select",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/select-22.json",
       "dependencies": []
     },
     {
@@ -5079,9 +4703,8 @@ export const catalog: CatalogData = {
       "description": "Grouped dropdown menu with a divider line separating the two option groups.",
       "category": "select",
       "path": "src/data/contents/components/select/variant-23.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/select",
-      "registryUrl": "https://registry.watermelon.sh/r/select-23.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/select-23.json",
+      "previewUrl": "https://melonui.pages.dev/components/select",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/select-23.json",
       "dependencies": []
     },
     {
@@ -5091,9 +4714,8 @@ export const catalog: CatalogData = {
       "description": "Custom dropdown with a floating label resting on the top border of the trigger.",
       "category": "select",
       "path": "src/data/contents/components/select/variant-24.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/select",
-      "registryUrl": "https://registry.watermelon.sh/r/select-24.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/select-24.json",
+      "previewUrl": "https://melonui.pages.dev/components/select",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/select-24.json",
       "dependencies": []
     },
     {
@@ -5103,9 +4725,8 @@ export const catalog: CatalogData = {
       "description": "Dropdown nested in a bordered card with an uppercase label and borderless trigger.",
       "category": "select",
       "path": "src/data/contents/components/select/variant-25.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/select",
-      "registryUrl": "https://registry.watermelon.sh/r/select-25.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/select-25.json",
+      "previewUrl": "https://melonui.pages.dev/components/select",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/select-25.json",
       "dependencies": []
     },
     {
@@ -5115,9 +4736,8 @@ export const catalog: CatalogData = {
       "description": "Dropdown with read and write permission groups for choosing an API access scope.",
       "category": "select",
       "path": "src/data/contents/components/select/variant-26.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/select",
-      "registryUrl": "https://registry.watermelon.sh/r/select-26.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/select-26.json",
+      "previewUrl": "https://melonui.pages.dev/components/select",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/select-26.json",
       "dependencies": []
     },
     {
@@ -5127,9 +4747,8 @@ export const catalog: CatalogData = {
       "description": "Dropdown where each option shows a small icon before its label.",
       "category": "select",
       "path": "src/data/contents/components/select/variant-27.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/select",
-      "registryUrl": "https://registry.watermelon.sh/r/select-27.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/select-27.json",
+      "previewUrl": "https://melonui.pages.dev/components/select",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/select-27.json",
       "dependencies": [
         "@tabler/icons-react"
       ]
@@ -5141,9 +4760,8 @@ export const catalog: CatalogData = {
       "description": "Dropdown whose trigger shows a fixed prefix label before the selected value.",
       "category": "select",
       "path": "src/data/contents/components/select/variant-28.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/select",
-      "registryUrl": "https://registry.watermelon.sh/r/select-28.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/select-28.json",
+      "previewUrl": "https://melonui.pages.dev/components/select",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/select-28.json",
       "dependencies": []
     },
     {
@@ -5153,9 +4771,8 @@ export const catalog: CatalogData = {
       "description": "Dropdown with colored status dots for draft, live, archived and legacy states.",
       "category": "select",
       "path": "src/data/contents/components/select/variant-29.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/select",
-      "registryUrl": "https://registry.watermelon.sh/r/select-29.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/select-29.json",
+      "previewUrl": "https://melonui.pages.dev/components/select",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/select-29.json",
       "dependencies": [
         "@tabler/icons-react"
       ]
@@ -5167,9 +4784,8 @@ export const catalog: CatalogData = {
       "description": "Dropdown listing regions with country flag images beside each option.",
       "category": "select",
       "path": "src/data/contents/components/select/variant-30.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/select",
-      "registryUrl": "https://registry.watermelon.sh/r/select-30.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/select-30.json",
+      "previewUrl": "https://melonui.pages.dev/components/select",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/select-30.json",
       "dependencies": []
     },
     {
@@ -5179,9 +4795,8 @@ export const catalog: CatalogData = {
       "description": "Dropdown for assigning a team member with an avatar beside each name.",
       "category": "select",
       "path": "src/data/contents/components/select/variant-31.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/select",
-      "registryUrl": "https://registry.watermelon.sh/r/select-31.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/select-31.json",
+      "previewUrl": "https://melonui.pages.dev/components/select",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/select-31.json",
       "dependencies": []
     },
     {
@@ -5191,9 +4806,8 @@ export const catalog: CatalogData = {
       "description": "Multi-select popover with checkmarks that shows a count once several items are chosen.",
       "category": "select",
       "path": "src/data/contents/components/select/variant-32.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/select",
-      "registryUrl": "https://registry.watermelon.sh/r/select-32.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/select-32.json",
+      "previewUrl": "https://melonui.pages.dev/components/select",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/select-32.json",
       "dependencies": [
         "@tabler/icons-react"
       ]
@@ -5205,9 +4819,8 @@ export const catalog: CatalogData = {
       "description": "Multi-select popover for notification channels with a helper note under the field.",
       "category": "select",
       "path": "src/data/contents/components/select/variant-33.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/select",
-      "registryUrl": "https://registry.watermelon.sh/r/select-33.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/select-33.json",
+      "previewUrl": "https://melonui.pages.dev/components/select",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/select-33.json",
       "dependencies": [
         "@tabler/icons-react"
       ]
@@ -5219,9 +4832,8 @@ export const catalog: CatalogData = {
       "description": "Native multiple select showing all options in a tall list box with a Cmd or Ctrl hint.",
       "category": "select",
       "path": "src/data/contents/components/select/variant-34.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/select",
-      "registryUrl": "https://registry.watermelon.sh/r/select-34.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/select-34.json",
+      "previewUrl": "https://melonui.pages.dev/components/select",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/select-34.json",
       "dependencies": []
     },
     {
@@ -5231,9 +4843,8 @@ export const catalog: CatalogData = {
       "description": "Always-visible single-select list box with a description under each option and a disabled item.",
       "category": "select",
       "path": "src/data/contents/components/select/variant-35.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/select",
-      "registryUrl": "https://registry.watermelon.sh/r/select-35.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/select-35.json",
+      "previewUrl": "https://melonui.pages.dev/components/select",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/select-35.json",
       "dependencies": [
         "react-aria-components"
       ]
@@ -5245,9 +4856,8 @@ export const catalog: CatalogData = {
       "description": "Always-visible multi-select list box with two headed sections, a divider and checkmarks.",
       "category": "select",
       "path": "src/data/contents/components/select/variant-36.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/select",
-      "registryUrl": "https://registry.watermelon.sh/r/select-36.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/select-36.json",
+      "previewUrl": "https://melonui.pages.dev/components/select",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/select-36.json",
       "dependencies": [
         "@tabler/icons-react",
         "react-aria-components"
@@ -5255,80 +4865,74 @@ export const catalog: CatalogData = {
     },
     {
       "kind": "components",
-      "slug": "sheet-1",
+      "slug": "sheet-01",
       "title": "Sheet 1",
       "description": "Preferences side sheet with appearance, language and display name fields in shaded cards.",
       "category": "sheet",
       "path": "src/data/contents/components/sheet/variant-1.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/sheet",
-      "registryUrl": "https://registry.watermelon.sh/r/sheet-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/sheet-1.json",
+      "previewUrl": "https://melonui.pages.dev/components/sheet",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/sheet-1.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "sheet-2",
+      "slug": "sheet-02",
       "title": "Sheet 2",
       "description": "Four icon buttons that open the same profile sheet from the top, right, bottom or left.",
       "category": "sheet",
       "path": "src/data/contents/components/sheet/variant-2.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/sheet",
-      "registryUrl": "https://registry.watermelon.sh/r/sheet-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/sheet-2.json",
+      "previewUrl": "https://melonui.pages.dev/components/sheet",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/sheet-2.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "sheet-3",
+      "slug": "sheet-03",
       "title": "Sheet 3",
       "description": "Wide documentation sheet with a scrollable list of module cards and Export and Close buttons.",
       "category": "sheet",
       "path": "src/data/contents/components/sheet/variant-3.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/sheet",
-      "registryUrl": "https://registry.watermelon.sh/r/sheet-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/sheet-3.json",
+      "previewUrl": "https://melonui.pages.dev/components/sheet",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/sheet-3.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "sheet-4",
+      "slug": "sheet-04",
       "title": "Sheet 4",
       "description": "Left navigation sheet with a nested menu where categories expand to reveal their pages.",
       "category": "sheet",
       "path": "src/data/contents/components/sheet/variant-4.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/sheet",
-      "registryUrl": "https://registry.watermelon.sh/r/sheet-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/sheet-4.json",
+      "previewUrl": "https://melonui.pages.dev/components/sheet",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/sheet-4.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "sheet-5",
+      "slug": "sheet-05",
       "title": "Sheet 5",
       "description": "Non-modal sheet with a create workspace form for name, URL and owner email.",
       "category": "sheet",
       "path": "src/data/contents/components/sheet/variant-5.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/sheet",
-      "registryUrl": "https://registry.watermelon.sh/r/sheet-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/sheet-5.json",
+      "previewUrl": "https://melonui.pages.dev/components/sheet",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/sheet-5.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "sheet-6",
+      "slug": "sheet-06",
       "title": "Sheet 6",
       "description": "Sign-up sheet with name, email, digits-only phone and password fields and an error toast if any are empty.",
       "category": "sheet",
       "path": "src/data/contents/components/sheet/variant-6.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/sheet",
-      "registryUrl": "https://registry.watermelon.sh/r/sheet-6.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/sheet-6.json",
+      "previewUrl": "https://melonui.pages.dev/components/sheet",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/sheet-6.json",
       "dependencies": [
         "react-icons",
         "sonner"
@@ -5336,56 +4940,52 @@ export const catalog: CatalogData = {
     },
     {
       "kind": "components",
-      "slug": "sheet-7",
+      "slug": "sheet-07",
       "title": "Sheet 7",
       "description": "Searchable user list with a New User sheet that adds a user with role and status selects.",
       "category": "sheet",
       "path": "src/data/contents/components/sheet/variant-7.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/sheet",
-      "registryUrl": "https://registry.watermelon.sh/r/sheet-7.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/sheet-7.json",
+      "previewUrl": "https://melonui.pages.dev/components/sheet",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/sheet-7.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "sonner-1",
+      "slug": "sonner-01",
       "title": "Sonner 1",
       "description": "Success toast for a deployment with a description and a green left border accent.",
       "category": "sonner",
       "path": "src/data/contents/components/sonner/variant-1.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/sonner",
-      "registryUrl": "https://registry.watermelon.sh/r/sonner-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/sonner-1.json",
+      "previewUrl": "https://melonui.pages.dev/components/sonner",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/sonner-1.json",
       "dependencies": [
         "sonner"
       ]
     },
     {
       "kind": "components",
-      "slug": "sonner-2",
+      "slug": "sonner-02",
       "title": "Sonner 2",
       "description": "Plain event reminder toast with a meeting time description and a sky blue left border.",
       "category": "sonner",
       "path": "src/data/contents/components/sonner/variant-2.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/sonner",
-      "registryUrl": "https://registry.watermelon.sh/r/sonner-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/sonner-2.json",
+      "previewUrl": "https://melonui.pages.dev/components/sonner",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/sonner-2.json",
       "dependencies": [
         "sonner"
       ]
     },
     {
       "kind": "components",
-      "slug": "sonner-3",
+      "slug": "sonner-03",
       "title": "Sonner 3",
       "description": "Custom delivery toast with a truck icon in an orange tile beside a title and subtitle.",
       "category": "sonner",
       "path": "src/data/contents/components/sonner/variant-3.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/sonner",
-      "registryUrl": "https://registry.watermelon.sh/r/sonner-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/sonner-3.json",
+      "previewUrl": "https://melonui.pages.dev/components/sonner",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/sonner-3.json",
       "dependencies": [
         "lucide-react",
         "sonner"
@@ -5393,84 +4993,78 @@ export const catalog: CatalogData = {
     },
     {
       "kind": "components",
-      "slug": "sonner-4",
+      "slug": "sonner-04",
       "title": "Sonner 4",
       "description": "Profile update toast with a user avatar on the left of the title and message.",
       "category": "sonner",
       "path": "src/data/contents/components/sonner/variant-4.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/sonner",
-      "registryUrl": "https://registry.watermelon.sh/r/sonner-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/sonner-4.json",
+      "previewUrl": "https://melonui.pages.dev/components/sonner",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/sonner-4.json",
       "dependencies": [
         "sonner"
       ]
     },
     {
       "kind": "components",
-      "slug": "sonner-5",
+      "slug": "sonner-05",
       "title": "Sonner 5",
       "description": "Dismissible toast with a close button that can also auto-close on its own.",
       "category": "sonner",
       "path": "src/data/contents/components/sonner/variant-5.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/sonner",
-      "registryUrl": "https://registry.watermelon.sh/r/sonner-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/sonner-5.json",
+      "previewUrl": "https://melonui.pages.dev/components/sonner",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/sonner-5.json",
       "dependencies": [
         "sonner"
       ]
     },
     {
       "kind": "components",
-      "slug": "sonner-6",
+      "slug": "sonner-06",
       "title": "Sonner 6",
       "description": "Archive notification toast with an Undo action button to reverse the change.",
       "category": "sonner",
       "path": "src/data/contents/components/sonner/variant-6.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/sonner",
-      "registryUrl": "https://registry.watermelon.sh/r/sonner-6.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/sonner-6.json",
+      "previewUrl": "https://melonui.pages.dev/components/sonner",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/sonner-6.json",
       "dependencies": [
         "sonner"
       ]
     },
     {
       "kind": "components",
-      "slug": "sonner-7",
+      "slug": "sonner-07",
       "title": "Sonner 7",
       "description": "Promise toast that shows a loading message, then a success or error result after syncing.",
       "category": "sonner",
       "path": "src/data/contents/components/sonner/variant-7.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/sonner",
-      "registryUrl": "https://registry.watermelon.sh/r/sonner-7.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/sonner-7.json",
+      "previewUrl": "https://melonui.pages.dev/components/sonner",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/sonner-7.json",
       "dependencies": [
         "sonner"
       ]
     },
     {
       "kind": "components",
-      "slug": "sonner-8",
+      "slug": "sonner-08",
       "title": "Sonner 8",
       "description": "Grid of six buttons that open a toast in each screen position, from top left to bottom right.",
       "category": "sonner",
       "path": "src/data/contents/components/sonner/variant-8.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/sonner",
-      "registryUrl": "https://registry.watermelon.sh/r/sonner-8.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/sonner-8.json",
+      "previewUrl": "https://melonui.pages.dev/components/sonner",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/sonner-8.json",
       "dependencies": [
         "sonner"
       ]
     },
     {
       "kind": "components",
-      "slug": "sonner-9",
+      "slug": "sonner-09",
       "title": "Sonner 9",
       "description": "Soft info toast with a pale sky blue tint, blue text and a blue border.",
       "category": "sonner",
       "path": "src/data/contents/components/sonner/variant-9.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/sonner",
-      "registryUrl": "https://registry.watermelon.sh/r/sonner-9.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/sonner-9.json",
+      "previewUrl": "https://melonui.pages.dev/components/sonner",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/sonner-9.json",
       "dependencies": [
         "sonner"
       ]
@@ -5482,9 +5076,8 @@ export const catalog: CatalogData = {
       "description": "Soft success toast with a pale green tint for a completed file upload.",
       "category": "sonner",
       "path": "src/data/contents/components/sonner/variant-10.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/sonner",
-      "registryUrl": "https://registry.watermelon.sh/r/sonner-10.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/sonner-10.json",
+      "previewUrl": "https://melonui.pages.dev/components/sonner",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/sonner-10.json",
       "dependencies": [
         "sonner"
       ]
@@ -5496,9 +5089,8 @@ export const catalog: CatalogData = {
       "description": "Soft warning toast with a pale amber tint for a low storage alert.",
       "category": "sonner",
       "path": "src/data/contents/components/sonner/variant-11.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/sonner",
-      "registryUrl": "https://registry.watermelon.sh/r/sonner-11.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/sonner-11.json",
+      "previewUrl": "https://melonui.pages.dev/components/sonner",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/sonner-11.json",
       "dependencies": [
         "sonner"
       ]
@@ -5510,9 +5102,8 @@ export const catalog: CatalogData = {
       "description": "Soft destructive toast with a pale red tint for a permanent deletion warning.",
       "category": "sonner",
       "path": "src/data/contents/components/sonner/variant-12.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/sonner",
-      "registryUrl": "https://registry.watermelon.sh/r/sonner-12.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/sonner-12.json",
+      "previewUrl": "https://melonui.pages.dev/components/sonner",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/sonner-12.json",
       "dependencies": [
         "sonner"
       ]
@@ -5524,9 +5115,8 @@ export const catalog: CatalogData = {
       "description": "Outline info toast on the normal background with a sky blue border and text.",
       "category": "sonner",
       "path": "src/data/contents/components/sonner/variant-13.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/sonner",
-      "registryUrl": "https://registry.watermelon.sh/r/sonner-13.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/sonner-13.json",
+      "previewUrl": "https://melonui.pages.dev/components/sonner",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/sonner-13.json",
       "dependencies": [
         "sonner"
       ]
@@ -5538,9 +5128,8 @@ export const catalog: CatalogData = {
       "description": "Outline success toast on the normal background with a green border for a received payment.",
       "category": "sonner",
       "path": "src/data/contents/components/sonner/variant-14.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/sonner",
-      "registryUrl": "https://registry.watermelon.sh/r/sonner-14.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/sonner-14.json",
+      "previewUrl": "https://melonui.pages.dev/components/sonner",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/sonner-14.json",
       "dependencies": [
         "sonner"
       ]
@@ -5552,9 +5141,8 @@ export const catalog: CatalogData = {
       "description": "Outline warning toast with an amber border and text for an unrecognised login attempt.",
       "category": "sonner",
       "path": "src/data/contents/components/sonner/variant-15.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/sonner",
-      "registryUrl": "https://registry.watermelon.sh/r/sonner-15.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/sonner-15.json",
+      "previewUrl": "https://melonui.pages.dev/components/sonner",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/sonner-15.json",
       "dependencies": [
         "sonner"
       ]
@@ -5566,9 +5154,8 @@ export const catalog: CatalogData = {
       "description": "Outline error toast with a red border and text for revoked account access.",
       "category": "sonner",
       "path": "src/data/contents/components/sonner/variant-16.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/sonner",
-      "registryUrl": "https://registry.watermelon.sh/r/sonner-16.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/sonner-16.json",
+      "previewUrl": "https://melonui.pages.dev/components/sonner",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/sonner-16.json",
       "dependencies": [
         "sonner"
       ]
@@ -5580,9 +5167,8 @@ export const catalog: CatalogData = {
       "description": "Solid info toast with a filled sky blue background and white text.",
       "category": "sonner",
       "path": "src/data/contents/components/sonner/variant-17.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/sonner",
-      "registryUrl": "https://registry.watermelon.sh/r/sonner-17.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/sonner-17.json",
+      "previewUrl": "https://melonui.pages.dev/components/sonner",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/sonner-17.json",
       "dependencies": [
         "sonner"
       ]
@@ -5594,9 +5180,8 @@ export const catalog: CatalogData = {
       "description": "Solid success toast with a filled green background and white text for a finished backup.",
       "category": "sonner",
       "path": "src/data/contents/components/sonner/variant-18.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/sonner",
-      "registryUrl": "https://registry.watermelon.sh/r/sonner-18.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/sonner-18.json",
+      "previewUrl": "https://melonui.pages.dev/components/sonner",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/sonner-18.json",
       "dependencies": [
         "sonner"
       ]
@@ -5608,9 +5193,8 @@ export const catalog: CatalogData = {
       "description": "Solid warning toast with a filled amber background and white text for unusual activity.",
       "category": "sonner",
       "path": "src/data/contents/components/sonner/variant-19.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/sonner",
-      "registryUrl": "https://registry.watermelon.sh/r/sonner-19.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/sonner-19.json",
+      "previewUrl": "https://melonui.pages.dev/components/sonner",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/sonner-19.json",
       "dependencies": [
         "sonner"
       ]
@@ -5622,121 +5206,111 @@ export const catalog: CatalogData = {
       "description": "Solid error toast with a filled red background and white text for a critical failure.",
       "category": "sonner",
       "path": "src/data/contents/components/sonner/variant-20.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/sonner",
-      "registryUrl": "https://registry.watermelon.sh/r/sonner-20.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/sonner-20.json",
+      "previewUrl": "https://melonui.pages.dev/components/sonner",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/sonner-20.json",
       "dependencies": [
         "sonner"
       ]
     },
     {
       "kind": "components",
-      "slug": "switch-1",
+      "slug": "switch-01",
       "title": "Switch 1",
       "description": "Basic toggle switch with a clickable Enable Notifications label beside it.",
       "category": "switch",
       "path": "src/data/contents/components/switch/variant-1.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/switch",
-      "registryUrl": "https://registry.watermelon.sh/r/switch-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/switch-1.json",
+      "previewUrl": "https://melonui.pages.dev/components/switch",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/switch-1.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "switch-2",
+      "slug": "switch-02",
       "title": "Switch 2",
       "description": "Square-cornered switch with a square thumb instead of the usual pill shape.",
       "category": "switch",
       "path": "src/data/contents/components/switch/variant-2.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/switch",
-      "registryUrl": "https://registry.watermelon.sh/r/switch-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/switch-2.json",
+      "previewUrl": "https://melonui.pages.dev/components/switch",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/switch-2.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "switch-3",
+      "slug": "switch-03",
       "title": "Switch 3",
       "description": "Four solid colour switches in red, teal, blue and amber for destructive, success, info and warning.",
       "category": "switch",
       "path": "src/data/contents/components/switch/variant-3.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/switch",
-      "registryUrl": "https://registry.watermelon.sh/r/switch-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/switch-3.json",
+      "previewUrl": "https://melonui.pages.dev/components/switch",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/switch-3.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "switch-4",
+      "slug": "switch-04",
       "title": "Switch 4",
       "description": "Gradient switch whose track goes from yellow when off to blue and indigo when on.",
       "category": "switch",
       "path": "src/data/contents/components/switch/variant-4.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/switch",
-      "registryUrl": "https://registry.watermelon.sh/r/switch-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/switch-4.json",
+      "previewUrl": "https://melonui.pages.dev/components/switch",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/switch-4.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "switch-5",
+      "slug": "switch-05",
       "title": "Switch 5",
       "description": "Outline switches in red, teal, blue and yellow with a tinted track and coloured thumb when on.",
       "category": "switch",
       "path": "src/data/contents/components/switch/variant-5.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/switch",
-      "registryUrl": "https://registry.watermelon.sh/r/switch-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/switch-5.json",
+      "previewUrl": "https://melonui.pages.dev/components/switch",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/switch-5.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "switch-6",
+      "slug": "switch-06",
       "title": "Switch 6",
       "description": "Mini switch with a thin three pixel track and an oversized bordered thumb.",
       "category": "switch",
       "path": "src/data/contents/components/switch/variant-6.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/switch",
-      "registryUrl": "https://registry.watermelon.sh/r/switch-6.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/switch-6.json",
+      "previewUrl": "https://melonui.pages.dev/components/switch",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/switch-6.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "switch-7",
+      "slug": "switch-07",
       "title": "Switch 7",
       "description": "Three switches side by side in small, medium and large sizes.",
       "category": "switch",
       "path": "src/data/contents/components/switch/variant-7.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/switch",
-      "registryUrl": "https://registry.watermelon.sh/r/switch-7.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/switch-7.json",
+      "previewUrl": "https://melonui.pages.dev/components/switch",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/switch-7.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "switch-8",
+      "slug": "switch-08",
       "title": "Switch 8",
       "description": "Switch with check and X icons beside it that highlight to match the current state.",
       "category": "switch",
       "path": "src/data/contents/components/switch/variant-8.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/switch",
-      "registryUrl": "https://registry.watermelon.sh/r/switch-8.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/switch-8.json",
+      "previewUrl": "https://melonui.pages.dev/components/switch",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/switch-8.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "switch-9",
+      "slug": "switch-09",
       "title": "Switch 9",
       "description": "Wide switch with check and X icons inside the track and a thumb that slides over them.",
       "category": "switch",
       "path": "src/data/contents/components/switch/variant-9.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/switch",
-      "registryUrl": "https://registry.watermelon.sh/r/switch-9.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/switch-9.json",
+      "previewUrl": "https://melonui.pages.dev/components/switch",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/switch-9.json",
       "dependencies": [
         "react-icons"
       ]
@@ -5748,9 +5322,8 @@ export const catalog: CatalogData = {
       "description": "Rounded-square theme switch with moon and sun icons inside and a half-width sliding thumb.",
       "category": "switch",
       "path": "src/data/contents/components/switch/variant-10.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/switch",
-      "registryUrl": "https://registry.watermelon.sh/r/switch-10.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/switch-10.json",
+      "previewUrl": "https://melonui.pages.dev/components/switch",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/switch-10.json",
       "dependencies": [
         "react-icons"
       ]
@@ -5762,9 +5335,8 @@ export const catalog: CatalogData = {
       "description": "Bordered settings card for Auto Sync with a description and a sync icon that rotates when on.",
       "category": "switch",
       "path": "src/data/contents/components/switch/variant-11.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/switch",
-      "registryUrl": "https://registry.watermelon.sh/r/switch-11.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/switch-11.json",
+      "previewUrl": "https://melonui.pages.dev/components/switch",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/switch-11.json",
       "dependencies": [
         "react-icons"
       ]
@@ -5776,9 +5348,8 @@ export const catalog: CatalogData = {
       "description": "Preference list of three switches for privacy, notifications and dark theme, each with an icon.",
       "category": "switch",
       "path": "src/data/contents/components/switch/variant-12.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/switch",
-      "registryUrl": "https://registry.watermelon.sh/r/switch-12.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/switch-12.json",
+      "previewUrl": "https://melonui.pages.dev/components/switch",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/switch-12.json",
       "dependencies": [
         "react-icons"
       ]
@@ -5790,9 +5361,8 @@ export const catalog: CatalogData = {
       "description": "Email updates settings card that gets a primary border and glow ring when switched on.",
       "category": "switch",
       "path": "src/data/contents/components/switch/variant-13.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/switch",
-      "registryUrl": "https://registry.watermelon.sh/r/switch-13.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/switch-13.json",
+      "previewUrl": "https://melonui.pages.dev/components/switch",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/switch-13.json",
       "dependencies": [
         "react-icons"
       ]
@@ -5804,9 +5374,8 @@ export const catalog: CatalogData = {
       "description": "Cloud backup card on a grey background that gains a dark ring and raised shadow when on.",
       "category": "switch",
       "path": "src/data/contents/components/switch/variant-14.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/switch",
-      "registryUrl": "https://registry.watermelon.sh/r/switch-14.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/switch-14.json",
+      "previewUrl": "https://melonui.pages.dev/components/switch",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/switch-14.json",
       "dependencies": [
         "react-icons"
       ]
@@ -5818,9 +5387,8 @@ export const catalog: CatalogData = {
       "description": "Switch whose label text changes between Notifications On and Notifications Off.",
       "category": "switch",
       "path": "src/data/contents/components/switch/variant-15.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/switch",
-      "registryUrl": "https://registry.watermelon.sh/r/switch-15.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/switch-15.json",
+      "previewUrl": "https://melonui.pages.dev/components/switch",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/switch-15.json",
       "dependencies": []
     },
     {
@@ -5830,9 +5398,8 @@ export const catalog: CatalogData = {
       "description": "Light and dark mode switch with clickable sun and moon icons on either side.",
       "category": "switch",
       "path": "src/data/contents/components/switch/variant-16.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/switch",
-      "registryUrl": "https://registry.watermelon.sh/r/switch-16.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/switch-16.json",
+      "previewUrl": "https://melonui.pages.dev/components/switch",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/switch-16.json",
       "dependencies": [
         "react-icons"
       ]
@@ -5844,9 +5411,8 @@ export const catalog: CatalogData = {
       "description": "Switch with a single label icon that swaps between a moon and a sun as it toggles.",
       "category": "switch",
       "path": "src/data/contents/components/switch/variant-17.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/switch",
-      "registryUrl": "https://registry.watermelon.sh/r/switch-17.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/switch-17.json",
+      "previewUrl": "https://melonui.pages.dev/components/switch",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/switch-17.json",
       "dependencies": [
         "react-icons"
       ]
@@ -5858,9 +5424,8 @@ export const catalog: CatalogData = {
       "description": "Yes or No switch with clickable text labels on both sides that dim when inactive.",
       "category": "switch",
       "path": "src/data/contents/components/switch/variant-18.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/switch",
-      "registryUrl": "https://registry.watermelon.sh/r/switch-18.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/switch-18.json",
+      "previewUrl": "https://melonui.pages.dev/components/switch",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/switch-18.json",
       "dependencies": []
     },
     {
@@ -5870,9 +5435,8 @@ export const catalog: CatalogData = {
       "description": "Auto sync row on a muted panel with helper text that changes with the switch state.",
       "category": "switch",
       "path": "src/data/contents/components/switch/variant-19.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/switch",
-      "registryUrl": "https://registry.watermelon.sh/r/switch-19.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/switch-19.json",
+      "previewUrl": "https://melonui.pages.dev/components/switch",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/switch-19.json",
       "dependencies": []
     },
     {
@@ -5882,125 +5446,115 @@ export const catalog: CatalogData = {
       "description": "Pill-shaped alerts toggle with a bell icon that swaps to a muted bell and text when paused.",
       "category": "switch",
       "path": "src/data/contents/components/switch/variant-20.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/switch",
-      "registryUrl": "https://registry.watermelon.sh/r/switch-20.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/switch-20.json",
+      "previewUrl": "https://melonui.pages.dev/components/switch",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/switch-20.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "table-1",
+      "slug": "table-01",
       "title": "Table 1",
       "description": "Recent orders table with a cart icon per order, coloured status icons and a revenue total footer.",
       "category": "table",
       "path": "src/data/contents/components/table/variant-1.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/table",
-      "registryUrl": "https://registry.watermelon.sh/r/table-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/table-1.json",
+      "previewUrl": "https://melonui.pages.dev/components/table",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/table-1.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "table-2",
+      "slug": "table-02",
       "title": "Table 2",
       "description": "User subscription table with vertical cell borders, a shaded header and icon-led status column.",
       "category": "table",
       "path": "src/data/contents/components/table/variant-2.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/table",
-      "registryUrl": "https://registry.watermelon.sh/r/table-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/table-2.json",
+      "previewUrl": "https://melonui.pages.dev/components/table",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/table-2.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "table-3",
+      "slug": "table-03",
       "title": "Table 3",
       "description": "Product inventory table with zebra-striped alternating rows and a total value footer.",
       "category": "table",
       "path": "src/data/contents/components/table/variant-3.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/table",
-      "registryUrl": "https://registry.watermelon.sh/r/table-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/table-3.json",
+      "previewUrl": "https://melonui.pages.dev/components/table",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/table-3.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "table-4",
+      "slug": "table-04",
       "title": "Table 4",
       "description": "Project tracking table with striped rows and colour-coded status badges for each project.",
       "category": "table",
       "path": "src/data/contents/components/table/variant-4.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/table",
-      "registryUrl": "https://registry.watermelon.sh/r/table-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/table-4.json",
+      "previewUrl": "https://melonui.pages.dev/components/table",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/table-4.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "table-5",
+      "slug": "table-05",
       "title": "Table 5",
       "description": "Orders table with an icon next to every column heading, inside a rounded bordered card.",
       "category": "table",
       "path": "src/data/contents/components/table/variant-5.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/table",
-      "registryUrl": "https://registry.watermelon.sh/r/table-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/table-5.json",
+      "previewUrl": "https://melonui.pages.dev/components/table",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/table-5.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "table-6",
+      "slug": "table-06",
       "title": "Table 6",
       "description": "Rounded card table with a soft inset shadow on the shaded header and footer rows.",
       "category": "table",
       "path": "src/data/contents/components/table/variant-6.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/table",
-      "registryUrl": "https://registry.watermelon.sh/r/table-6.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/table-6.json",
+      "previewUrl": "https://melonui.pages.dev/components/table",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/table-6.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "table-7",
+      "slug": "table-07",
       "title": "Table 7",
       "description": "Transactions table where clicking a row highlights it and clicking again clears the selection.",
       "category": "table",
       "path": "src/data/contents/components/table/variant-7.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/table",
-      "registryUrl": "https://registry.watermelon.sh/r/table-7.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/table-7.json",
+      "previewUrl": "https://melonui.pages.dev/components/table",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/table-7.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "table-8",
+      "slug": "table-08",
       "title": "Table 8",
       "description": "Product table with striped columns instead of rows, shading every other column.",
       "category": "table",
       "path": "src/data/contents/components/table/variant-8.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/table",
-      "registryUrl": "https://registry.watermelon.sh/r/table-8.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/table-8.json",
+      "previewUrl": "https://melonui.pages.dev/components/table",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/table-8.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "table-9",
+      "slug": "table-09",
       "title": "Table 9",
       "description": "Scrollable transactions table with a fixed-height body and a sticky gradient header row.",
       "category": "table",
       "path": "src/data/contents/components/table/variant-9.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/table",
-      "registryUrl": "https://registry.watermelon.sh/r/table-9.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/table-9.json",
+      "previewUrl": "https://melonui.pages.dev/components/table",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/table-9.json",
       "dependencies": []
     },
     {
@@ -6010,9 +5564,8 @@ export const catalog: CatalogData = {
       "description": "Scrollable orders table where both the header row and the total footer stay pinned.",
       "category": "table",
       "path": "src/data/contents/components/table/variant-10.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/table",
-      "registryUrl": "https://registry.watermelon.sh/r/table-10.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/table-10.json",
+      "previewUrl": "https://melonui.pages.dev/components/table",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/table-10.json",
       "dependencies": []
     },
     {
@@ -6022,9 +5575,8 @@ export const catalog: CatalogData = {
       "description": "Two-column key and value table showing product details, with an icon beside each label.",
       "category": "table",
       "path": "src/data/contents/components/table/variant-11.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/table",
-      "registryUrl": "https://registry.watermelon.sh/r/table-11.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/table-11.json",
+      "previewUrl": "https://melonui.pages.dev/components/table",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/table-11.json",
       "dependencies": [
         "react-icons"
       ]
@@ -6036,9 +5588,8 @@ export const catalog: CatalogData = {
       "description": "Wide employee table that scrolls sideways while the ID and name columns stay fixed on the left.",
       "category": "table",
       "path": "src/data/contents/components/table/variant-12.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/table",
-      "registryUrl": "https://registry.watermelon.sh/r/table-12.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/table-12.json",
+      "previewUrl": "https://melonui.pages.dev/components/table",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/table-12.json",
       "dependencies": []
     },
     {
@@ -6048,9 +5599,8 @@ export const catalog: CatalogData = {
       "description": "Accounts table with row checkboxes, select-all, rounded status pills and highlighted selected rows.",
       "category": "table",
       "path": "src/data/contents/components/table/variant-13.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/table",
-      "registryUrl": "https://registry.watermelon.sh/r/table-13.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/table-13.json",
+      "previewUrl": "https://melonui.pages.dev/components/table",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/table-13.json",
       "dependencies": []
     },
     {
@@ -6060,9 +5610,8 @@ export const catalog: CatalogData = {
       "description": "Project management table with row selection, status dot labels and edit and delete icon buttons.",
       "category": "table",
       "path": "src/data/contents/components/table/variant-14.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/table",
-      "registryUrl": "https://registry.watermelon.sh/r/table-14.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/table-14.json",
+      "previewUrl": "https://melonui.pages.dev/components/table",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/table-14.json",
       "dependencies": [
         "react-icons"
       ]
@@ -6074,9 +5623,8 @@ export const catalog: CatalogData = {
       "description": "Developer leaderboard table with ranked rows, avatars with online status dots and commit counts.",
       "category": "table",
       "path": "src/data/contents/components/table/variant-15.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/table",
-      "registryUrl": "https://registry.watermelon.sh/r/table-15.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/table-15.json",
+      "previewUrl": "https://melonui.pages.dev/components/table",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/table-15.json",
       "dependencies": []
     },
     {
@@ -6086,123 +5634,113 @@ export const catalog: CatalogData = {
       "description": "Hiring pipeline table with colour-coded stage badges, star ratings and pagination below.",
       "category": "table",
       "path": "src/data/contents/components/table/variant-16.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/table",
-      "registryUrl": "https://registry.watermelon.sh/r/table-16.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/table-16.json",
+      "previewUrl": "https://melonui.pages.dev/components/table",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/table-16.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "tabs-1",
+      "slug": "tabs-01",
       "title": "Tabs 1",
       "description": "Segmented tabs on a muted rounded track where the active tab lifts onto a white pill.",
       "category": "tabs",
       "path": "src/data/contents/components/tabs/variant-1.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/tabs",
-      "registryUrl": "https://registry.watermelon.sh/r/tabs-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tabs-1.json",
+      "previewUrl": "https://melonui.pages.dev/components/tabs",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tabs-1.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "tabs-2",
+      "slug": "tabs-02",
       "title": "Tabs 2",
       "description": "Outlined tab track where the active tab fills solid with the primary color.",
       "category": "tabs",
       "path": "src/data/contents/components/tabs/variant-2.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/tabs",
-      "registryUrl": "https://registry.watermelon.sh/r/tabs-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tabs-2.json",
+      "previewUrl": "https://melonui.pages.dev/components/tabs",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tabs-2.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "tabs-3",
+      "slug": "tabs-03",
       "title": "Tabs 3",
       "description": "Pill-shaped tab bar with icons whose labels hide on mobile, leaving icon-only tabs.",
       "category": "tabs",
       "path": "src/data/contents/components/tabs/variant-3.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/tabs",
-      "registryUrl": "https://registry.watermelon.sh/r/tabs-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tabs-3.json",
+      "previewUrl": "https://melonui.pages.dev/components/tabs",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tabs-3.json",
       "dependencies": [
         "@tabler/icons-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "tabs-4",
+      "slug": "tabs-04",
       "title": "Tabs 4",
       "description": "Horizontally scrollable pill tabs with a small numeric count badge beside each label.",
       "category": "tabs",
       "path": "src/data/contents/components/tabs/variant-4.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/tabs",
-      "registryUrl": "https://registry.watermelon.sh/r/tabs-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tabs-4.json",
+      "previewUrl": "https://melonui.pages.dev/components/tabs",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tabs-4.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "tabs-5",
+      "slug": "tabs-05",
       "title": "Tabs 5",
       "description": "Settings tabs with stacked icons and uppercase labels above a titled content panel.",
       "category": "tabs",
       "path": "src/data/contents/components/tabs/variant-5.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/tabs",
-      "registryUrl": "https://registry.watermelon.sh/r/tabs-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tabs-5.json",
+      "previewUrl": "https://melonui.pages.dev/components/tabs",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tabs-5.json",
       "dependencies": [
         "@tabler/icons-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "tabs-6",
+      "slug": "tabs-06",
       "title": "Tabs 6",
       "description": "Analytics tabs with a count badge stacked above each label and a metric heading below.",
       "category": "tabs",
       "path": "src/data/contents/components/tabs/variant-6.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/tabs",
-      "registryUrl": "https://registry.watermelon.sh/r/tabs-6.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tabs-6.json",
+      "previewUrl": "https://melonui.pages.dev/components/tabs",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tabs-6.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "tabs-7",
+      "slug": "tabs-07",
       "title": "Tabs 7",
       "description": "Round icon-only tabs that show the section name in a tooltip on hover.",
       "category": "tabs",
       "path": "src/data/contents/components/tabs/variant-7.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/tabs",
-      "registryUrl": "https://registry.watermelon.sh/r/tabs-7.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tabs-7.json",
+      "previewUrl": "https://melonui.pages.dev/components/tabs",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tabs-7.json",
       "dependencies": [
         "@tabler/icons-react"
       ]
     },
     {
       "kind": "components",
-      "slug": "tabs-8",
+      "slug": "tabs-08",
       "title": "Tabs 8",
       "description": "Uppercase pill tabs that turn solid indigo when active, with an italic indigo heading.",
       "category": "tabs",
       "path": "src/data/contents/components/tabs/variant-8.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/tabs",
-      "registryUrl": "https://registry.watermelon.sh/r/tabs-8.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tabs-8.json",
+      "previewUrl": "https://melonui.pages.dev/components/tabs",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tabs-8.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "tabs-9",
+      "slug": "tabs-09",
       "title": "Tabs 9",
       "description": "Pricing tier tabs with a solid primary active pill and a dashed bordered content card.",
       "category": "tabs",
       "path": "src/data/contents/components/tabs/variant-9.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/tabs",
-      "registryUrl": "https://registry.watermelon.sh/r/tabs-9.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tabs-9.json",
+      "previewUrl": "https://melonui.pages.dev/components/tabs",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tabs-9.json",
       "dependencies": []
     },
     {
@@ -6212,9 +5750,8 @@ export const catalog: CatalogData = {
       "description": "Uppercase tabs that gain a thin outline border when active, with a breadcrumb-style heading.",
       "category": "tabs",
       "path": "src/data/contents/components/tabs/variant-10.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/tabs",
-      "registryUrl": "https://registry.watermelon.sh/r/tabs-10.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tabs-10.json",
+      "previewUrl": "https://melonui.pages.dev/components/tabs",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tabs-10.json",
       "dependencies": []
     },
     {
@@ -6224,9 +5761,8 @@ export const catalog: CatalogData = {
       "description": "Underline tabs with large icons above labels and a dashed card showing operational metrics.",
       "category": "tabs",
       "path": "src/data/contents/components/tabs/variant-11.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/tabs",
-      "registryUrl": "https://registry.watermelon.sh/r/tabs-11.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tabs-11.json",
+      "previewUrl": "https://melonui.pages.dev/components/tabs",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tabs-11.json",
       "dependencies": [
         "@tabler/icons-react"
       ]
@@ -6238,9 +5774,8 @@ export const catalog: CatalogData = {
       "description": "Underline tabs with an icon and uppercase label, active tab tinted in the primary color.",
       "category": "tabs",
       "path": "src/data/contents/components/tabs/variant-12.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/tabs",
-      "registryUrl": "https://registry.watermelon.sh/r/tabs-12.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tabs-12.json",
+      "previewUrl": "https://melonui.pages.dev/components/tabs",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tabs-12.json",
       "dependencies": [
         "@tabler/icons-react"
       ]
@@ -6252,9 +5787,8 @@ export const catalog: CatalogData = {
       "description": "Folder-style tabs with flat bottoms and icon labels over a bordered content card.",
       "category": "tabs",
       "path": "src/data/contents/components/tabs/variant-13.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/tabs",
-      "registryUrl": "https://registry.watermelon.sh/r/tabs-13.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tabs-13.json",
+      "previewUrl": "https://melonui.pages.dev/components/tabs",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tabs-13.json",
       "dependencies": [
         "@tabler/icons-react"
       ]
@@ -6266,9 +5800,8 @@ export const catalog: CatalogData = {
       "description": "Scrollable category chip tabs with icons, sliding content in from the right on change.",
       "category": "tabs",
       "path": "src/data/contents/components/tabs/variant-14.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/tabs",
-      "registryUrl": "https://registry.watermelon.sh/r/tabs-14.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tabs-14.json",
+      "previewUrl": "https://melonui.pages.dev/components/tabs",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tabs-14.json",
       "dependencies": [
         "@tabler/icons-react"
       ]
@@ -6280,9 +5813,8 @@ export const catalog: CatalogData = {
       "description": "Vertical tabs with a left rail line that animates in beside the active item.",
       "category": "tabs",
       "path": "src/data/contents/components/tabs/variant-15.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/tabs",
-      "registryUrl": "https://registry.watermelon.sh/r/tabs-15.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tabs-15.json",
+      "previewUrl": "https://melonui.pages.dev/components/tabs",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tabs-15.json",
       "dependencies": [
         "@tabler/icons-react"
       ]
@@ -6294,9 +5826,8 @@ export const catalog: CatalogData = {
       "description": "Vertical tabs on a muted panel beside an indigo card with a Deploy Service button.",
       "category": "tabs",
       "path": "src/data/contents/components/tabs/variant-16.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/tabs",
-      "registryUrl": "https://registry.watermelon.sh/r/tabs-16.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tabs-16.json",
+      "previewUrl": "https://melonui.pages.dev/components/tabs",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tabs-16.json",
       "dependencies": []
     },
     {
@@ -6306,9 +5837,8 @@ export const catalog: CatalogData = {
       "description": "Vertical tabs with emerald highlights beside a doctor card with Book Session and View Profile actions.",
       "category": "tabs",
       "path": "src/data/contents/components/tabs/variant-17.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/tabs",
-      "registryUrl": "https://registry.watermelon.sh/r/tabs-17.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tabs-17.json",
+      "previewUrl": "https://melonui.pages.dev/components/tabs",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tabs-17.json",
       "dependencies": []
     },
     {
@@ -6318,9 +5848,8 @@ export const catalog: CatalogData = {
       "description": "Vertical task board tabs with colored count chips and a queue card with item totals.",
       "category": "tabs",
       "path": "src/data/contents/components/tabs/variant-18.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/tabs",
-      "registryUrl": "https://registry.watermelon.sh/r/tabs-18.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tabs-18.json",
+      "previewUrl": "https://melonui.pages.dev/components/tabs",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tabs-18.json",
       "dependencies": []
     },
     {
@@ -6330,9 +5859,8 @@ export const catalog: CatalogData = {
       "description": "Vertical travel tabs with an amber left border and a glowing card with an Explore button.",
       "category": "tabs",
       "path": "src/data/contents/components/tabs/variant-19.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/tabs",
-      "registryUrl": "https://registry.watermelon.sh/r/tabs-19.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tabs-19.json",
+      "previewUrl": "https://melonui.pages.dev/components/tabs",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tabs-19.json",
       "dependencies": []
     },
     {
@@ -6342,9 +5870,8 @@ export const catalog: CatalogData = {
       "description": "Vertical tabs with a rose left border beside a now playing card with a progress bar.",
       "category": "tabs",
       "path": "src/data/contents/components/tabs/variant-20.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/tabs",
-      "registryUrl": "https://registry.watermelon.sh/r/tabs-20.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tabs-20.json",
+      "previewUrl": "https://melonui.pages.dev/components/tabs",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tabs-20.json",
       "dependencies": []
     },
     {
@@ -6354,9 +5881,8 @@ export const catalog: CatalogData = {
       "description": "Vertical icon-only tabs with side tooltips beside documentation text with an accent rule.",
       "category": "tabs",
       "path": "src/data/contents/components/tabs/variant-21.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/tabs",
-      "registryUrl": "https://registry.watermelon.sh/r/tabs-21.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tabs-21.json",
+      "previewUrl": "https://melonui.pages.dev/components/tabs",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tabs-21.json",
       "dependencies": [
         "@tabler/icons-react"
       ]
@@ -6368,9 +5894,8 @@ export const catalog: CatalogData = {
       "description": "Vertical changelog tabs with git icons that switch between release notes bullet lists.",
       "category": "tabs",
       "path": "src/data/contents/components/tabs/variant-22.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/tabs",
-      "registryUrl": "https://registry.watermelon.sh/r/tabs-22.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tabs-22.json",
+      "previewUrl": "https://melonui.pages.dev/components/tabs",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tabs-22.json",
       "dependencies": [
         "@tabler/icons-react"
       ]
@@ -6382,9 +5907,8 @@ export const catalog: CatalogData = {
       "description": "Vertical inbox tabs with unread count badges and a message timeline with avatar initials.",
       "category": "tabs",
       "path": "src/data/contents/components/tabs/variant-23.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/tabs",
-      "registryUrl": "https://registry.watermelon.sh/r/tabs-23.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tabs-23.json",
+      "previewUrl": "https://melonui.pages.dev/components/tabs",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tabs-23.json",
       "dependencies": []
     },
     {
@@ -6394,9 +5918,8 @@ export const catalog: CatalogData = {
       "description": "Vertical analytics tabs showing a stat grid with green, red or neutral trend arrows.",
       "category": "tabs",
       "path": "src/data/contents/components/tabs/variant-24.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/tabs",
-      "registryUrl": "https://registry.watermelon.sh/r/tabs-24.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tabs-24.json",
+      "previewUrl": "https://melonui.pages.dev/components/tabs",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tabs-24.json",
       "dependencies": [
         "@tabler/icons-react"
       ]
@@ -6408,9 +5931,8 @@ export const catalog: CatalogData = {
       "description": "Team tabs listing members with online, busy or offline dots and hover action buttons.",
       "category": "tabs",
       "path": "src/data/contents/components/tabs/variant-25.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/tabs",
-      "registryUrl": "https://registry.watermelon.sh/r/tabs-25.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tabs-25.json",
+      "previewUrl": "https://melonui.pages.dev/components/tabs",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tabs-25.json",
       "dependencies": [
         "@tabler/icons-react"
       ]
@@ -6422,121 +5944,111 @@ export const catalog: CatalogData = {
       "description": "Underline product detail tabs that show specification rows as label and value pairs.",
       "category": "tabs",
       "path": "src/data/contents/components/tabs/variant-26.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/tabs",
-      "registryUrl": "https://registry.watermelon.sh/r/tabs-26.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tabs-26.json",
+      "previewUrl": "https://melonui.pages.dev/components/tabs",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tabs-26.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "textarea-1",
+      "slug": "textarea-01",
       "title": "Textarea 1",
       "description": "Plain textarea with no label, a soft primary focus ring and slightly rounded corners.",
       "category": "textarea",
       "path": "src/data/contents/components/textarea/variant-1.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/textarea",
-      "registryUrl": "https://registry.watermelon.sh/r/textarea-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/textarea-1.json",
+      "previewUrl": "https://melonui.pages.dev/components/textarea",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/textarea-1.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "textarea-2",
+      "slug": "textarea-02",
       "title": "Textarea 2",
       "description": "Basic textarea with a visible label above it and a soft primary focus ring.",
       "category": "textarea",
       "path": "src/data/contents/components/textarea/variant-2.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/textarea",
-      "registryUrl": "https://registry.watermelon.sh/r/textarea-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/textarea-2.json",
+      "previewUrl": "https://melonui.pages.dev/components/textarea",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/textarea-2.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "textarea-3",
+      "slug": "textarea-03",
       "title": "Textarea 3",
       "description": "Labelled textarea with a small right-aligned helper note shown underneath the field.",
       "category": "textarea",
       "path": "src/data/contents/components/textarea/variant-3.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/textarea",
-      "registryUrl": "https://registry.watermelon.sh/r/textarea-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/textarea-3.json",
+      "previewUrl": "https://melonui.pages.dev/components/textarea",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/textarea-3.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "textarea-4",
+      "slug": "textarea-04",
       "title": "Textarea 4",
       "description": "Required textarea with a red asterisk on the label for mandatory issue descriptions.",
       "category": "textarea",
       "path": "src/data/contents/components/textarea/variant-4.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/textarea",
-      "registryUrl": "https://registry.watermelon.sh/r/textarea-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/textarea-4.json",
+      "previewUrl": "https://melonui.pages.dev/components/textarea",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/textarea-4.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "textarea-5",
+      "slug": "textarea-05",
       "title": "Textarea 5",
       "description": "Labelled textarea that shows an emerald green border and ring when focused.",
       "category": "textarea",
       "path": "src/data/contents/components/textarea/variant-5.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/textarea",
-      "registryUrl": "https://registry.watermelon.sh/r/textarea-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/textarea-5.json",
+      "previewUrl": "https://melonui.pages.dev/components/textarea",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/textarea-5.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "textarea-6",
+      "slug": "textarea-06",
       "title": "Textarea 6",
       "description": "Note textarea with a pen icon placed inside the field at the top left.",
       "category": "textarea",
       "path": "src/data/contents/components/textarea/variant-6.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/textarea",
-      "registryUrl": "https://registry.watermelon.sh/r/textarea-6.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/textarea-6.json",
+      "previewUrl": "https://melonui.pages.dev/components/textarea",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/textarea-6.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "textarea-7",
+      "slug": "textarea-07",
       "title": "Textarea 7",
       "description": "Idea textarea with a lightbulb icon placed inside the field at the top right.",
       "category": "textarea",
       "path": "src/data/contents/components/textarea/variant-7.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/textarea",
-      "registryUrl": "https://registry.watermelon.sh/r/textarea-7.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/textarea-7.json",
+      "previewUrl": "https://melonui.pages.dev/components/textarea",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/textarea-7.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "textarea-8",
+      "slug": "textarea-08",
       "title": "Textarea 8",
       "description": "Textarea in an error state with a red border and an inline validation message below.",
       "category": "textarea",
       "path": "src/data/contents/components/textarea/variant-8.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/textarea",
-      "registryUrl": "https://registry.watermelon.sh/r/textarea-8.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/textarea-8.json",
+      "previewUrl": "https://melonui.pages.dev/components/textarea",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/textarea-8.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "textarea-9",
+      "slug": "textarea-09",
       "title": "Textarea 9",
       "description": "Labelled textarea with an Optional tag aligned to the right of the label.",
       "category": "textarea",
       "path": "src/data/contents/components/textarea/variant-9.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/textarea",
-      "registryUrl": "https://registry.watermelon.sh/r/textarea-9.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/textarea-9.json",
+      "previewUrl": "https://melonui.pages.dev/components/textarea",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/textarea-9.json",
       "dependencies": []
     },
     {
@@ -6546,9 +6058,8 @@ export const catalog: CatalogData = {
       "description": "Textarea with its label sitting on the top border line, like an outlined field.",
       "category": "textarea",
       "path": "src/data/contents/components/textarea/variant-10.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/textarea",
-      "registryUrl": "https://registry.watermelon.sh/r/textarea-10.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/textarea-10.json",
+      "previewUrl": "https://melonui.pages.dev/components/textarea",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/textarea-10.json",
       "dependencies": []
     },
     {
@@ -6558,9 +6069,8 @@ export const catalog: CatalogData = {
       "description": "Textarea with a floating label that moves up onto the border on focus or input.",
       "category": "textarea",
       "path": "src/data/contents/components/textarea/variant-11.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/textarea",
-      "registryUrl": "https://registry.watermelon.sh/r/textarea-11.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/textarea-11.json",
+      "previewUrl": "https://melonui.pages.dev/components/textarea",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/textarea-11.json",
       "dependencies": []
     },
     {
@@ -6570,9 +6080,8 @@ export const catalog: CatalogData = {
       "description": "Disabled textarea with dimmed styling and a not-allowed cursor for auto-generated content.",
       "category": "textarea",
       "path": "src/data/contents/components/textarea/variant-12.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/textarea",
-      "registryUrl": "https://registry.watermelon.sh/r/textarea-12.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/textarea-12.json",
+      "previewUrl": "https://melonui.pages.dev/components/textarea",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/textarea-12.json",
       "dependencies": []
     },
     {
@@ -6582,9 +6091,8 @@ export const catalog: CatalogData = {
       "description": "Read-only textarea with a muted background showing pre-filled output that cannot be edited.",
       "category": "textarea",
       "path": "src/data/contents/components/textarea/variant-13.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/textarea",
-      "registryUrl": "https://registry.watermelon.sh/r/textarea-13.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/textarea-13.json",
+      "previewUrl": "https://melonui.pages.dev/components/textarea",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/textarea-13.json",
       "dependencies": []
     },
     {
@@ -6594,9 +6102,8 @@ export const catalog: CatalogData = {
       "description": "Auto-growing textarea that expands with its content up to a set maximum height.",
       "category": "textarea",
       "path": "src/data/contents/components/textarea/variant-14.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/textarea",
-      "registryUrl": "https://registry.watermelon.sh/r/textarea-14.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/textarea-14.json",
+      "previewUrl": "https://melonui.pages.dev/components/textarea",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/textarea-14.json",
       "dependencies": []
     },
     {
@@ -6606,9 +6113,8 @@ export const catalog: CatalogData = {
       "description": "Fixed-size textarea with the resize handle turned off so users cannot drag it.",
       "category": "textarea",
       "path": "src/data/contents/components/textarea/variant-15.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/textarea",
-      "registryUrl": "https://registry.watermelon.sh/r/textarea-15.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/textarea-15.json",
+      "previewUrl": "https://melonui.pages.dev/components/textarea",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/textarea-15.json",
       "dependencies": []
     },
     {
@@ -6618,9 +6124,8 @@ export const catalog: CatalogData = {
       "description": "Textarea with the label placed inside the same bordered box, above the text area.",
       "category": "textarea",
       "path": "src/data/contents/components/textarea/variant-16.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/textarea",
-      "registryUrl": "https://registry.watermelon.sh/r/textarea-16.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/textarea-16.json",
+      "previewUrl": "https://melonui.pages.dev/components/textarea",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/textarea-16.json",
       "dependencies": []
     },
     {
@@ -6630,9 +6135,8 @@ export const catalog: CatalogData = {
       "description": "Reply textarea with a small Post Reply button underneath, suited to comment threads.",
       "category": "textarea",
       "path": "src/data/contents/components/textarea/variant-17.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/textarea",
-      "registryUrl": "https://registry.watermelon.sh/r/textarea-17.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/textarea-17.json",
+      "previewUrl": "https://melonui.pages.dev/components/textarea",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/textarea-17.json",
       "dependencies": []
     },
     {
@@ -6642,9 +6146,8 @@ export const catalog: CatalogData = {
       "description": "Textarea with a 200 character limit and a live counter of characters remaining.",
       "category": "textarea",
       "path": "src/data/contents/components/textarea/variant-18.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/textarea",
-      "registryUrl": "https://registry.watermelon.sh/r/textarea-18.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/textarea-18.json",
+      "previewUrl": "https://melonui.pages.dev/components/textarea",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/textarea-18.json",
       "dependencies": []
     },
     {
@@ -6654,9 +6157,8 @@ export const catalog: CatalogData = {
       "description": "Three stacked textareas showing compact, standard and expanded height sizes.",
       "category": "textarea",
       "path": "src/data/contents/components/textarea/variant-19.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/textarea",
-      "registryUrl": "https://registry.watermelon.sh/r/textarea-19.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/textarea-19.json",
+      "previewUrl": "https://melonui.pages.dev/components/textarea",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/textarea-19.json",
       "dependencies": []
     },
     {
@@ -6666,9 +6168,8 @@ export const catalog: CatalogData = {
       "description": "Project details textarea with left-aligned hint text below suggesting what to include.",
       "category": "textarea",
       "path": "src/data/contents/components/textarea/variant-20.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/textarea",
-      "registryUrl": "https://registry.watermelon.sh/r/textarea-20.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/textarea-20.json",
+      "previewUrl": "https://melonui.pages.dev/components/textarea",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/textarea-20.json",
       "dependencies": []
     },
     {
@@ -6678,123 +6179,113 @@ export const catalog: CatalogData = {
       "description": "Filled textarea with a muted background and no visible border until focused.",
       "category": "textarea",
       "path": "src/data/contents/components/textarea/variant-21.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/textarea",
-      "registryUrl": "https://registry.watermelon.sh/r/textarea-21.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/textarea-21.json",
+      "previewUrl": "https://melonui.pages.dev/components/textarea",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/textarea-21.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "tooltip-1",
+      "slug": "tooltip-01",
       "title": "Tooltip 1",
       "description": "Default dark tooltip with a pointer arrow and a short message on button hover.",
       "category": "tooltip",
       "path": "src/data/contents/components/tooltip/variant-1.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/tooltip",
-      "registryUrl": "https://registry.watermelon.sh/r/tooltip-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tooltip-1.json",
+      "previewUrl": "https://melonui.pages.dev/components/tooltip",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tooltip-1.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "tooltip-2",
+      "slug": "tooltip-02",
       "title": "Tooltip 2",
       "description": "Light neutral grey tooltip with dark text that keeps the same look across themes.",
       "category": "tooltip",
       "path": "src/data/contents/components/tooltip/variant-2.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/tooltip",
-      "registryUrl": "https://registry.watermelon.sh/r/tooltip-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tooltip-2.json",
+      "previewUrl": "https://melonui.pages.dev/components/tooltip",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tooltip-2.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "tooltip-3",
+      "slug": "tooltip-03",
       "title": "Tooltip 3",
       "description": "Tooltip with the pointer arrow hidden, showing only the plain message box.",
       "category": "tooltip",
       "path": "src/data/contents/components/tooltip/variant-3.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/tooltip",
-      "registryUrl": "https://registry.watermelon.sh/r/tooltip-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tooltip-3.json",
+      "previewUrl": "https://melonui.pages.dev/components/tooltip",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tooltip-3.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "tooltip-4",
+      "slug": "tooltip-04",
       "title": "Tooltip 4",
       "description": "Pricing tooltip showing a monthly per-user price next to a rounded Popular badge.",
       "category": "tooltip",
       "path": "src/data/contents/components/tooltip/variant-4.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/tooltip",
-      "registryUrl": "https://registry.watermelon.sh/r/tooltip-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tooltip-4.json",
+      "previewUrl": "https://melonui.pages.dev/components/tooltip",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tooltip-4.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "tooltip-5",
+      "slug": "tooltip-05",
       "title": "Tooltip 5",
       "description": "Tooltip showing a small user avatar beside the person's name.",
       "category": "tooltip",
       "path": "src/data/contents/components/tooltip/variant-5.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/tooltip",
-      "registryUrl": "https://registry.watermelon.sh/r/tooltip-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tooltip-5.json",
+      "previewUrl": "https://melonui.pages.dev/components/tooltip",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tooltip-5.json",
       "dependencies": []
     },
     {
       "kind": "components",
-      "slug": "tooltip-6",
+      "slug": "tooltip-06",
       "title": "Tooltip 6",
       "description": "Wider info tooltip with an icon, bold heading and a short paragraph of help text.",
       "category": "tooltip",
       "path": "src/data/contents/components/tooltip/variant-6.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/tooltip",
-      "registryUrl": "https://registry.watermelon.sh/r/tooltip-6.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tooltip-6.json",
+      "previewUrl": "https://melonui.pages.dev/components/tooltip",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tooltip-6.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "tooltip-7",
+      "slug": "tooltip-07",
       "title": "Tooltip 7",
       "description": "Red warning tooltip with a white alert icon and a caution message.",
       "category": "tooltip",
       "path": "src/data/contents/components/tooltip/variant-7.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/tooltip",
-      "registryUrl": "https://registry.watermelon.sh/r/tooltip-7.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tooltip-7.json",
+      "previewUrl": "https://melonui.pages.dev/components/tooltip",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tooltip-7.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "tooltip-8",
+      "slug": "tooltip-08",
       "title": "Tooltip 8",
       "description": "Tip tooltip with a yellow lightbulb icon before a keyboard shortcut hint.",
       "category": "tooltip",
       "path": "src/data/contents/components/tooltip/variant-8.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/tooltip",
-      "registryUrl": "https://registry.watermelon.sh/r/tooltip-8.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tooltip-8.json",
+      "previewUrl": "https://melonui.pages.dev/components/tooltip",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tooltip-8.json",
       "dependencies": [
         "react-icons"
       ]
     },
     {
       "kind": "components",
-      "slug": "tooltip-9",
+      "slug": "tooltip-09",
       "title": "Tooltip 9",
       "description": "Pill-shaped tooltip with fully rounded ends instead of square corners.",
       "category": "tooltip",
       "path": "src/data/contents/components/tooltip/variant-9.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/tooltip",
-      "registryUrl": "https://registry.watermelon.sh/r/tooltip-9.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tooltip-9.json",
+      "previewUrl": "https://melonui.pages.dev/components/tooltip",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tooltip-9.json",
       "dependencies": []
     },
     {
@@ -6804,9 +6295,8 @@ export const catalog: CatalogData = {
       "description": "Four arrow buttons that show tooltips on the left, top, bottom and right sides.",
       "category": "tooltip",
       "path": "src/data/contents/components/tooltip/variant-10.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/tooltip",
-      "registryUrl": "https://registry.watermelon.sh/r/tooltip-10.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tooltip-10.json",
+      "previewUrl": "https://melonui.pages.dev/components/tooltip",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tooltip-10.json",
       "dependencies": [
         "react-icons"
       ]
@@ -6818,9 +6308,8 @@ export const catalog: CatalogData = {
       "description": "Hover card with a feature preview image, short description and a Learn more link.",
       "category": "tooltip",
       "path": "src/data/contents/components/tooltip/variant-11.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/tooltip",
-      "registryUrl": "https://registry.watermelon.sh/r/tooltip-11.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tooltip-11.json",
+      "previewUrl": "https://melonui.pages.dev/components/tooltip",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tooltip-11.json",
       "dependencies": [
         "react-icons"
       ]
@@ -6832,9 +6321,8 @@ export const catalog: CatalogData = {
       "description": "Hover card profile preview with an avatar, job title and active status line.",
       "category": "tooltip",
       "path": "src/data/contents/components/tooltip/variant-12.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/tooltip",
-      "registryUrl": "https://registry.watermelon.sh/r/tooltip-12.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tooltip-12.json",
+      "previewUrl": "https://melonui.pages.dev/components/tooltip",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tooltip-12.json",
       "dependencies": []
     },
     {
@@ -6844,9 +6332,8 @@ export const catalog: CatalogData = {
       "description": "Hover card listing four team members with avatars, roles and workload percentages.",
       "category": "tooltip",
       "path": "src/data/contents/components/tooltip/variant-13.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/tooltip",
-      "registryUrl": "https://registry.watermelon.sh/r/tooltip-13.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tooltip-13.json",
+      "previewUrl": "https://melonui.pages.dev/components/tooltip",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tooltip-13.json",
       "dependencies": []
     },
     {
@@ -6856,9 +6343,8 @@ export const catalog: CatalogData = {
       "description": "Project status hover card with a progress bar, start date, ETA and contributor avatars.",
       "category": "tooltip",
       "path": "src/data/contents/components/tooltip/variant-14.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/tooltip",
-      "registryUrl": "https://registry.watermelon.sh/r/tooltip-14.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tooltip-14.json",
+      "previewUrl": "https://melonui.pages.dev/components/tooltip",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tooltip-14.json",
       "dependencies": [
         "react-icons"
       ]
@@ -6870,9 +6356,8 @@ export const catalog: CatalogData = {
       "description": "Centred security notice hover card with a shield icon in a circle and a reassurance message.",
       "category": "tooltip",
       "path": "src/data/contents/components/tooltip/variant-15.tsx",
-      "previewUrl": "https://ui.watermelon.sh/components/tooltip",
-      "registryUrl": "https://registry.watermelon.sh/r/tooltip-15.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tooltip-15.json",
+      "previewUrl": "https://melonui.pages.dev/components/tooltip",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tooltip-15.json",
       "dependencies": [
         "react-icons"
       ]
@@ -6885,11 +6370,11 @@ export const catalog: CatalogData = {
       "title": "Aave Swap Component",
       "description": "Interactive cryptocurrency exchange interface with animated number inputs and value calculations.",
       "category": "micro-interaction",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/aave-swap-component.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/aave-swap-component.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/aave-swap-component",
-      "registryUrl": "https://registry.watermelon.sh/r/aave-swap-component.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/aave-swap-component.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/aave-swap-component",
+      "registryUrl": "https://melonui.pages.dev/r/aave-swap-component.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/aave-swap-component.json",
       "dependencies": [
         "motion/react",
         "lucide-react",
@@ -6902,11 +6387,11 @@ export const catalog: CatalogData = {
       "title": "Activities Card",
       "description": "An expandable activities card with smooth spring animations and a premium 3D header aesthetic.",
       "category": "disclosure",
-      "image": "https://assets.watermelon.sh/components/activities-card.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/activities-card.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/activities-card",
-      "registryUrl": "https://registry.watermelon.sh/r/activities-card.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/activities-card.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/activities-card",
+      "registryUrl": "https://melonui.pages.dev/r/activities-card.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/activities-card.json",
       "dependencies": [
         "motion/react",
         "lucide-react",
@@ -6919,11 +6404,11 @@ export const catalog: CatalogData = {
       "title": "Adaptive Slider",
       "description": "A smooth, color-shifting slider with caloric value tracking.",
       "category": "sliders",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/adaptive-slider.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/adaptive-slider.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/adaptive-slider",
-      "registryUrl": "https://registry.watermelon.sh/r/adaptive-slider.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/adaptive-slider.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/adaptive-slider",
+      "registryUrl": "https://melonui.pages.dev/r/adaptive-slider.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/adaptive-slider.json",
       "dependencies": [
         "motion/react",
         "number-flow/react"
@@ -6935,11 +6420,11 @@ export const catalog: CatalogData = {
       "title": "Add Cash Disclosure",
       "description": "Disclosure panel explaining add-cash details, limits, fees, and confirmation.",
       "category": "disclosure",
-      "image": "https://assets.watermelon.sh/components/add-cash-disclosure.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/add-cash-disclosure.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/add-cash-disclosure",
-      "registryUrl": "https://registry.watermelon.sh/r/add-cash-disclosure.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/add-cash-disclosure.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/add-cash-disclosure",
+      "registryUrl": "https://melonui.pages.dev/r/add-cash-disclosure.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/add-cash-disclosure.json",
       "dependencies": [
         "motion/react"
       ]
@@ -6950,11 +6435,11 @@ export const catalog: CatalogData = {
       "title": "Budget Card",
       "description": "Budget overview card tracking spending, limits, and remaining balance.",
       "category": "cards",
-      "image": "https://assets.watermelon.sh/components/budget-card.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/budget-card.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/budget-card",
-      "registryUrl": "https://registry.watermelon.sh/r/budget-card.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/budget-card.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/budget-card",
+      "registryUrl": "https://melonui.pages.dev/r/budget-card.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/budget-card.json",
       "dependencies": [
         "motion/react",
         "tailwindcss"
@@ -6966,11 +6451,11 @@ export const catalog: CatalogData = {
       "title": "Calendar Widget",
       "description": "An animated calendar widget featuring progressive blur effects that enhance depth and focus during interaction.",
       "category": "widgets",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/calendar-widget.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/calendar-widget.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/calendar-widget",
-      "registryUrl": "https://registry.watermelon.sh/r/calendar-widget.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/calendar-widget.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/calendar-widget",
+      "registryUrl": "https://melonui.pages.dev/r/calendar-widget.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/calendar-widget.json",
       "dependencies": [
         "motion/react",
         "lucide-react"
@@ -6982,11 +6467,11 @@ export const catalog: CatalogData = {
       "title": "Card Cue",
       "description": "Interactive micro-interaction component.",
       "category": "micro-interaction",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/card-cue.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/card-cue.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/card-cue",
-      "registryUrl": "https://registry.watermelon.sh/r/card-cue.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/card-cue.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/card-cue",
+      "registryUrl": "https://melonui.pages.dev/r/card-cue.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/card-cue.json",
       "dependencies": [
         "motion/react",
         "lucide-react"
@@ -6998,11 +6483,11 @@ export const catalog: CatalogData = {
       "title": "Card Split Accordian",
       "description": "An animated card split accordion that smoothly expands to reveal detailed information.",
       "category": "accordian",
-      "image": "https://assets.watermelon.sh/components/card-split-accordian.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/card-split-accordian.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/card-split-accordian",
-      "registryUrl": "https://registry.watermelon.sh/r/card-split-accordian.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/card-split-accordian.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/card-split-accordian",
+      "registryUrl": "https://melonui.pages.dev/r/card-split-accordian.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/card-split-accordian.json",
       "dependencies": [
         "motion/react"
       ]
@@ -7013,11 +6498,11 @@ export const catalog: CatalogData = {
       "title": "Card Swipe",
       "description": "A tactile, gesture-driven card stack that supports velocity-based swiping and smooth pagination.",
       "category": "interaction",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/card-swipe.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/card-swipe.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/card-swipe",
-      "registryUrl": "https://registry.watermelon.sh/r/card-swipe.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/card-swipe.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/card-swipe",
+      "registryUrl": "https://melonui.pages.dev/r/card-swipe.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/card-swipe.json",
       "dependencies": [
         "motion",
         "@hugeicons/react",
@@ -7030,11 +6515,11 @@ export const catalog: CatalogData = {
       "title": "Carousel Navigator",
       "description": "A dynamic carousel navigator with theme-adaptive background transitions and progress-syncing indicators.",
       "category": "micro-interaction",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/carousel-navigator.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/carousel-navigator.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/carousel-navigator",
-      "registryUrl": "https://registry.watermelon.sh/r/carousel-navigator.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/carousel-navigator.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/carousel-navigator",
+      "registryUrl": "https://melonui.pages.dev/r/carousel-navigator.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/carousel-navigator.json",
       "dependencies": [
         "motion/react",
         "lucide-react"
@@ -7046,11 +6531,11 @@ export const catalog: CatalogData = {
       "title": "Carousel Slider",
       "description": "A playful, gesture-driven card carousel with spring-based rotation and smooth scaling.",
       "category": "interaction",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/carousel-slider.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/carousel-slider.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/carousel-slider",
-      "registryUrl": "https://registry.watermelon.sh/r/carousel-slider.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/carousel-slider.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/carousel-slider",
+      "registryUrl": "https://melonui.pages.dev/r/carousel-slider.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/carousel-slider.json",
       "dependencies": [
         "motion",
         "@hugeicons/react",
@@ -7063,11 +6548,11 @@ export const catalog: CatalogData = {
       "title": "Changeable Pricing Section",
       "description": "A premium interactive pricing selector with animated billing toggle, expandable plan details, and smooth spring-driven transitions for modern SaaS checkout flows.",
       "category": "marketing",
-      "image": "https://assets.watermelon.sh/components/changeable-pricing-section.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/changeable-pricing-section.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/changeable-pricing-section",
-      "registryUrl": "https://registry.watermelon.sh/r/changeable-pricing-section.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/changeable-pricing-section.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/changeable-pricing-section",
+      "registryUrl": "https://melonui.pages.dev/r/changeable-pricing-section.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/changeable-pricing-section.json",
       "dependencies": [
         "motion/react",
         "lucide-react"
@@ -7079,11 +6564,11 @@ export const catalog: CatalogData = {
       "title": "Collection Grid Disclosure",
       "description": "An animated collection grid that smoothly expands to reveal additional content on interaction.",
       "category": "micro-interaction",
-      "image": "https://assets.watermelon.sh/components/collection-grid-disclosure.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/collection-grid-disclosure.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/collection-grid-disclosure",
-      "registryUrl": "https://registry.watermelon.sh/r/collection-grid-disclosure.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/collection-grid-disclosure.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/collection-grid-disclosure",
+      "registryUrl": "https://melonui.pages.dev/r/collection-grid-disclosure.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/collection-grid-disclosure.json",
       "dependencies": [
         "motion/react",
         "react-icons",
@@ -7096,11 +6581,11 @@ export const catalog: CatalogData = {
       "title": "Command Search",
       "description": "A premium command palette with sectioned results, keyboard navigation, and smooth animations.",
       "category": "navigation",
-      "image": "https://assets.watermelon.sh/components/command_search.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/command-search.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/command-search",
-      "registryUrl": "https://registry.watermelon.sh/r/command-search.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/command-search.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/command-search",
+      "registryUrl": "https://melonui.pages.dev/r/command-search.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/command-search.json",
       "dependencies": [
         "motion/react",
         "lucide-react",
@@ -7113,11 +6598,11 @@ export const catalog: CatalogData = {
       "title": "Compose Email Card",
       "description": "Compact card interface for composing emails with recipient, subject, actions.",
       "category": "cards",
-      "image": "https://assets.watermelon.sh/components/compose-email-card.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/compose-email-card.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/compose-email-card",
-      "registryUrl": "https://registry.watermelon.sh/r/compose-email-card.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/compose-email-card.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/compose-email-card",
+      "registryUrl": "https://melonui.pages.dev/r/compose-email-card.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/compose-email-card.json",
       "dependencies": [
         "motion/react",
         "tailwindcss"
@@ -7129,11 +6614,11 @@ export const catalog: CatalogData = {
       "title": "Contextual AI Bar",
       "description": "A sleek, adaptive action bar that toggles between tool icons and an AI-powered input field with smooth morphing transitions.",
       "category": "micro-interaction",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/contextual-ai-bar.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/contextual-ai-bar.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/contextual-ai-bar",
-      "registryUrl": "https://registry.watermelon.sh/r/contextual-ai-bar.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/contextual-ai-bar.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/contextual-ai-bar",
+      "registryUrl": "https://melonui.pages.dev/r/contextual-ai-bar.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/contextual-ai-bar.json",
       "dependencies": [
         "motion",
         "lucide-react",
@@ -7146,11 +6631,11 @@ export const catalog: CatalogData = {
       "title": "Continuous Pagination",
       "description": "A premium, fully responsive pagination component featuring spring animations and a 3D-styled active state with a dynamic shimmer effect.",
       "category": "pagination",
-      "image": "https://assets.watermelon.sh/components/continuous_pagination.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/continuous-pagination.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/continuous-pagination",
-      "registryUrl": "https://registry.watermelon.sh/r/continuous-pagination.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/continuous-pagination.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/continuous-pagination",
+      "registryUrl": "https://melonui.pages.dev/r/continuous-pagination.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/continuous-pagination.json",
       "dependencies": [
         "motion/react",
         "lucide-react"
@@ -7162,11 +6647,11 @@ export const catalog: CatalogData = {
       "title": "Continuous Tabs",
       "description": "Button-like tabs with a smooth sliding background pill.",
       "category": "tabs",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/continuous-tabs.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/continuous-tabs.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/continuous-tabs",
-      "registryUrl": "https://registry.watermelon.sh/r/continuous-tabs.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/continuous-tabs.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/continuous-tabs",
+      "registryUrl": "https://melonui.pages.dev/r/continuous-tabs.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/continuous-tabs.json",
       "dependencies": [
         "motion/react"
       ]
@@ -7177,11 +6662,11 @@ export const catalog: CatalogData = {
       "title": "Copy Confirm",
       "description": "Interactive micro-interaction component for copy confirm.",
       "category": "micro-interaction",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/copy-confirm.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/copy-confirm.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/copy-confirm",
-      "registryUrl": "https://registry.watermelon.sh/r/copy-confirm.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/copy-confirm.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/copy-confirm",
+      "registryUrl": "https://melonui.pages.dev/r/copy-confirm.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/copy-confirm.json",
       "dependencies": [
         "motion/react",
         "lucide-react"
@@ -7193,11 +6678,11 @@ export const catalog: CatalogData = {
       "title": "Create Community",
       "description": "Dialog for creating communities with name, description, and settings.",
       "category": "dialog",
-      "image": "https://assets.watermelon.sh/components/create-community.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/create-community.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/create-community",
-      "registryUrl": "https://registry.watermelon.sh/r/create-community.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/create-community.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/create-community",
+      "registryUrl": "https://melonui.pages.dev/r/create-community.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/create-community.json",
       "dependencies": [
         "motion/react",
         "tailwindcss"
@@ -7209,11 +6694,11 @@ export const catalog: CatalogData = {
       "title": "Create New Disclosure",
       "description": "A stylish \"Create New\" disclosure component that expands from a pill-shaped button into a rich grid of actions.",
       "category": "disclosure",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/create-new-disclosure.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/create-new-disclosure.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/create-new-disclosure",
-      "registryUrl": "https://registry.watermelon.sh/r/create-new-disclosure.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/create-new-disclosure.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/create-new-disclosure",
+      "registryUrl": "https://melonui.pages.dev/r/create-new-disclosure.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/create-new-disclosure.json",
       "dependencies": [
         "motion/react",
         "@hugeicons/react",
@@ -7226,11 +6711,11 @@ export const catalog: CatalogData = {
       "title": "Credit Usage Card",
       "description": "Displays credit consumption progress with clear limits and usage breakdown.",
       "category": "cards",
-      "image": "https://assets.watermelon.sh/components/credit-usage-card.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/credit-usage-card.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/credit-usage-card",
-      "registryUrl": "https://registry.watermelon.sh/r/credit-usage-card.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/credit-usage-card.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/credit-usage-card",
+      "registryUrl": "https://melonui.pages.dev/r/credit-usage-card.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/credit-usage-card.json",
       "dependencies": [
         "motion/react",
         "tailwindcss"
@@ -7242,11 +6727,11 @@ export const catalog: CatalogData = {
       "title": "Deployment Card",
       "description": "Deployment card showing environment, progress, logs, duration, and commit details.",
       "category": "cards",
-      "image": "https://assets.watermelon.sh/components/deployment-card.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/deployment-card.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/deployment-card",
-      "registryUrl": "https://registry.watermelon.sh/r/deployment-card.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/deployment-card.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/deployment-card",
+      "registryUrl": "https://melonui.pages.dev/r/deployment-card.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/deployment-card.json",
       "dependencies": [
         "motion/react",
         "tailwindcss"
@@ -7258,11 +6743,11 @@ export const catalog: CatalogData = {
       "title": "Dialog Stack",
       "description": "A layered modal component that stacks multiple dialogs with smooth spring-weighted transitions.",
       "category": "dialog",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/dialog-stack.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/dialog-stack.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/dialog-stack",
-      "registryUrl": "https://registry.watermelon.sh/r/dialog-stack.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/dialog-stack.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/dialog-stack",
+      "registryUrl": "https://melonui.pages.dev/r/dialog-stack.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/dialog-stack.json",
       "dependencies": [
         "motion",
         "lucide-react",
@@ -7275,11 +6760,11 @@ export const catalog: CatalogData = {
       "title": "Discrete Tabs",
       "description": "Animated tabs component with smooth morphing transitions between active states.",
       "category": "tabs",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/discrete-tabs.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/discrete-tabs.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/discrete-tabs",
-      "registryUrl": "https://registry.watermelon.sh/r/discrete-tabs.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/discrete-tabs.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/discrete-tabs",
+      "registryUrl": "https://melonui.pages.dev/r/discrete-tabs.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/discrete-tabs.json",
       "dependencies": [
         "motion/react"
       ]
@@ -7290,11 +6775,11 @@ export const catalog: CatalogData = {
       "title": "Dock Component",
       "description": "An animated dock component inspired by the macOS dock with smooth scaling and hover interactions. Icons respond dynamically to cursor movement, creating a lively and responsive feel.",
       "category": "micro-interaction",
-      "image": "https://assets.watermelon.sh/components/dock.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/dock.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/dock",
-      "registryUrl": "https://registry.watermelon.sh/r/dock.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/dock.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/dock",
+      "registryUrl": "https://melonui.pages.dev/r/dock.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/dock.json",
       "dependencies": [
         "motion/react"
       ]
@@ -7305,11 +6790,11 @@ export const catalog: CatalogData = {
       "title": "Draw Signature",
       "description": "A premium interactive signature component that captures fluid strokes with a custom pen cursor and step-based workflow.",
       "category": "inputs",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/draw-signature.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/draw-signature.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/draw-signature",
-      "registryUrl": "https://registry.watermelon.sh/r/draw-signature.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/draw-signature.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/draw-signature",
+      "registryUrl": "https://melonui.pages.dev/r/draw-signature.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/draw-signature.json",
       "dependencies": [
         "motion",
         "lucide-react",
@@ -7323,11 +6808,11 @@ export const catalog: CatalogData = {
       "title": "Dropdown Disclosure",
       "description": "A sophisticated dropdown menu with shared layout transitions and spring-driven animations for item selection.",
       "category": "micro-interaction",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/dropdown-disclosure.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/dropdown-disclosure.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/dropdown-disclosure",
-      "registryUrl": "https://registry.watermelon.sh/r/dropdown-disclosure.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/dropdown-disclosure.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/dropdown-disclosure",
+      "registryUrl": "https://melonui.pages.dev/r/dropdown-disclosure.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/dropdown-disclosure.json",
       "dependencies": [
         "motion",
         "lucide-react",
@@ -7342,11 +6827,11 @@ export const catalog: CatalogData = {
       "title": "Edit Badge",
       "description": "A premium interactive badge component with an inline editor for real-time text, icon, and color customization.",
       "category": "interaction",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/edit-badge.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/edit-badge.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/edit-badge",
-      "registryUrl": "https://registry.watermelon.sh/r/edit-badge.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/edit-badge.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/edit-badge",
+      "registryUrl": "https://melonui.pages.dev/r/edit-badge.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/edit-badge.json",
       "dependencies": [
         "motion/react",
         "lucide-react",
@@ -7359,11 +6844,11 @@ export const catalog: CatalogData = {
       "title": "Edit Profile",
       "description": "Profile editing dialog with fields, validation, and save actions.",
       "category": "dialog",
-      "image": "https://assets.watermelon.sh/components/edit-profile.webp",
+      "image": "/media/avatar-alex.svg",
       "path": "src/data/contents/registry/edit-profile.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/edit-profile",
-      "registryUrl": "https://registry.watermelon.sh/r/edit-profile.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/edit-profile.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/edit-profile",
+      "registryUrl": "https://melonui.pages.dev/r/edit-profile.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/edit-profile.json",
       "dependencies": [
         "motion/react",
         "tailwindcss"
@@ -7375,11 +6860,11 @@ export const catalog: CatalogData = {
       "title": "Editable Chip",
       "description": "An interactive editable chip component with smooth animations for editing.",
       "category": "micro-interaction",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/editable-chip.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/editable-chip.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/editable-chip",
-      "registryUrl": "https://registry.watermelon.sh/r/editable-chip.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/editable-chip.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/editable-chip",
+      "registryUrl": "https://melonui.pages.dev/r/editable-chip.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/editable-chip.json",
       "dependencies": [
         "motion/react",
         "lucide-react",
@@ -7392,11 +6877,11 @@ export const catalog: CatalogData = {
       "title": "Emoji Spree Choice Chips",
       "description": "A playful multi-select component with exploding emoji particles and smooth spring animations.",
       "category": "choice-chips",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/emoji-spree-choice-chips.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/emoji-spree-choice-chips.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/emoji-spree-choice-chips",
-      "registryUrl": "https://registry.watermelon.sh/r/emoji-spree-choice-chips.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/emoji-spree-choice-chips.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/emoji-spree-choice-chips",
+      "registryUrl": "https://melonui.pages.dev/r/emoji-spree-choice-chips.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/emoji-spree-choice-chips.json",
       "dependencies": [
         "motion",
         "lucide-react"
@@ -7408,11 +6893,11 @@ export const catalog: CatalogData = {
       "title": "Event Reminders",
       "description": "Set and manage event reminders with lightweight interactive scheduling controls.",
       "category": "micro-interaction",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/event-reminders.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/event-reminders.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/event-reminders",
-      "registryUrl": "https://registry.watermelon.sh/r/event-reminders.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/event-reminders.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/event-reminders",
+      "registryUrl": "https://melonui.pages.dev/r/event-reminders.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/event-reminders.json",
       "dependencies": [
         "motion/react",
         "lucide-react",
@@ -7425,11 +6910,11 @@ export const catalog: CatalogData = {
       "title": "Expand Details",
       "description": "Interactive micro-interaction component for expanding details.",
       "category": "micro-interaction",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/expand-details.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/expand-details.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/expand-details",
-      "registryUrl": "https://registry.watermelon.sh/r/expand-details.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/expand-details.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/expand-details",
+      "registryUrl": "https://melonui.pages.dev/r/expand-details.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/expand-details.json",
       "dependencies": [
         "motion/react",
         "lucide-react"
@@ -7441,11 +6926,11 @@ export const catalog: CatalogData = {
       "title": "Expandable Event Card",
       "description": "A stylish animated card that expands to a full-screen modal, perfect for showcasing events, concerts, or featured destinations.",
       "category": "cards",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/card-swipe.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/expandable-event-card.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/expandable-event-card",
-      "registryUrl": "https://registry.watermelon.sh/r/expandable-event-card.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/expandable-event-card.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/expandable-event-card",
+      "registryUrl": "https://melonui.pages.dev/r/expandable-event-card.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/expandable-event-card.json",
       "dependencies": [
         "motion"
       ]
@@ -7456,11 +6941,11 @@ export const catalog: CatalogData = {
       "title": "Expandable Profile Card",
       "description": "An elegant animated card that expands to a detailed side-by-side view, perfect for profile cards.",
       "category": "cards",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/card-swipe.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/expandable-profile-card.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/expandable-profile-card",
-      "registryUrl": "https://registry.watermelon.sh/r/expandable-profile-card.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/expandable-profile-card.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/expandable-profile-card",
+      "registryUrl": "https://melonui.pages.dev/r/expandable-profile-card.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/expandable-profile-card.json",
       "dependencies": [
         "motion"
       ]
@@ -7471,11 +6956,11 @@ export const catalog: CatalogData = {
       "title": "Extended Toolbar",
       "description": "A responsive extended toolbar component that enhances usability with smooth micro-interactions, contextual actions, and instant visual feedback for quick and confident user interactions.",
       "category": "micro-interaction",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/extended-toolbar.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/extended-toolbar.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/extended-toolbar",
-      "registryUrl": "https://registry.watermelon.sh/r/extended-toolbar.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/extended-toolbar.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/extended-toolbar",
+      "registryUrl": "https://melonui.pages.dev/r/extended-toolbar.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/extended-toolbar.json",
       "dependencies": [
         "motion/react",
         "lucide-react",
@@ -7488,11 +6973,11 @@ export const catalog: CatalogData = {
       "title": "Family Receive Button",
       "description": "Features a toggle button that transforms into a full confirmation modal with backdrop blur and elegant motion design.",
       "category": "buttons",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/family-receive-button.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/family-receive-button.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/family-receive-button",
-      "registryUrl": "https://registry.watermelon.sh/r/family-receive-button.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/family-receive-button.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/family-receive-button",
+      "registryUrl": "https://melonui.pages.dev/r/family-receive-button.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/family-receive-button.json",
       "dependencies": [
         "motion/react",
         "lucide-react",
@@ -7505,11 +6990,11 @@ export const catalog: CatalogData = {
       "title": "Family Wallet",
       "description": "An animated wallet interface inspired by family account interactions with smooth card transitions.",
       "category": "micro-interaction",
-      "image": "https://assets.watermelon.sh/components/family-wallet.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/family-wallet.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/family-wallet",
-      "registryUrl": "https://registry.watermelon.sh/r/family-wallet.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/family-wallet.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/family-wallet",
+      "registryUrl": "https://melonui.pages.dev/r/family-wallet.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/family-wallet.json",
       "dependencies": [
         "motion/react",
         "react-icons",
@@ -7523,11 +7008,11 @@ export const catalog: CatalogData = {
       "title": "Feature Tour",
       "description": "A premium guided tour component with blur animations, shining titles, and intuitive navigation.",
       "category": "micro-interaction",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/feature-tour.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/feature-tour.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/feature-tour",
-      "registryUrl": "https://registry.watermelon.sh/r/feature-tour.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/feature-tour.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/feature-tour",
+      "registryUrl": "https://melonui.pages.dev/r/feature-tour.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/feature-tour.json",
       "dependencies": [
         "motion/react",
         "lucide-react",
@@ -7540,11 +7025,11 @@ export const catalog: CatalogData = {
       "title": "Feedback Action",
       "description": "Trigger quick user feedback actions through subtle animated interaction buttons.",
       "category": "micro-interaction",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/feedback-action.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/feedback-action.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/feedback-action",
-      "registryUrl": "https://registry.watermelon.sh/r/feedback-action.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/feedback-action.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/feedback-action",
+      "registryUrl": "https://melonui.pages.dev/r/feedback-action.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/feedback-action.json",
       "dependencies": [
         "motion/react",
         "lucide-react",
@@ -7557,11 +7042,11 @@ export const catalog: CatalogData = {
       "title": "Feedback",
       "description": "A premium feedback component with morphing icons, smooth transitions, and a refined dark mode experience.",
       "category": "micro-interaction",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/feedback.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/feedback.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/feedback",
-      "registryUrl": "https://registry.watermelon.sh/r/feedback.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/feedback.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/feedback",
+      "registryUrl": "https://melonui.pages.dev/r/feedback.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/feedback.json",
       "dependencies": [
         "motion",
         "lucide-react",
@@ -7575,11 +7060,11 @@ export const catalog: CatalogData = {
       "title": "Filter Disclosure",
       "description": "A smooth expanding filter component with active state indicators.",
       "category": "filters",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/filter-disclosure.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/filter-disclosure.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/filter-disclosure",
-      "registryUrl": "https://registry.watermelon.sh/r/filter-disclosure.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/filter-disclosure.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/filter-disclosure",
+      "registryUrl": "https://melonui.pages.dev/r/filter-disclosure.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/filter-disclosure.json",
       "dependencies": [
         "motion/react",
         "react-icons"
@@ -7591,11 +7076,11 @@ export const catalog: CatalogData = {
       "title": "Floating Disclosure",
       "description": "A compact expandable action menu with animated resizing,  floating close button, and spring-based item reveal.",
       "category": "popover",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/floating-disclosure.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/floating-disclosure.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/floating-disclosure",
-      "registryUrl": "https://registry.watermelon.sh/r/floating-disclosure.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/floating-disclosure.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/floating-disclosure",
+      "registryUrl": "https://melonui.pages.dev/r/floating-disclosure.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/floating-disclosure.json",
       "dependencies": [
         "motion/react",
         "tailwindcss"
@@ -7607,11 +7092,11 @@ export const catalog: CatalogData = {
       "title": "Floating Input",
       "description": "An input field with floating label animation.",
       "category": "inputs",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/floating-input.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/floating-input.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/floating-input",
-      "registryUrl": "https://registry.watermelon.sh/r/floating-input.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/floating-input.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/floating-input",
+      "registryUrl": "https://melonui.pages.dev/r/floating-input.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/floating-input.json",
       "dependencies": [
         "motion/react"
       ]
@@ -7622,11 +7107,11 @@ export const catalog: CatalogData = {
       "title": "Fluid Tabs",
       "description": "A fluid, spring-animated tab component with floating active indicator and icon scaling.",
       "category": "tabs",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/fluid-tabs.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/fluid-tabs.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/fluid-tabs",
-      "registryUrl": "https://registry.watermelon.sh/r/fluid-tabs.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/fluid-tabs.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/fluid-tabs",
+      "registryUrl": "https://melonui.pages.dev/r/fluid-tabs.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/fluid-tabs.json",
       "dependencies": [
         "motion/react",
         "react-icons"
@@ -7638,11 +7123,11 @@ export const catalog: CatalogData = {
       "title": "Fractional Picker",
       "description": "A smooth draggable ruler-style picker for selecting numeric values with spring snapping.",
       "category": "micro-interaction",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/fractional-picker.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/fractional-picker.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/fractional-picker",
-      "registryUrl": "https://registry.watermelon.sh/r/fractional-picker.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/fractional-picker.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/fractional-picker",
+      "registryUrl": "https://melonui.pages.dev/r/fractional-picker.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/fractional-picker.json",
       "dependencies": [
         "motion/react",
         "tailwindcss"
@@ -7654,11 +7139,11 @@ export const catalog: CatalogData = {
       "title": "Frequency Selector",
       "description": "Select recurring time intervals using animated tabs and contextual sub options.",
       "category": "tabs",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/frequency-selector.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/frequency-selector.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/frequency-selector",
-      "registryUrl": "https://registry.watermelon.sh/r/frequency-selector.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/frequency-selector.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/frequency-selector",
+      "registryUrl": "https://melonui.pages.dev/r/frequency-selector.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/frequency-selector.json",
       "dependencies": [
         "motion/react",
         "lucide-react",
@@ -7671,11 +7156,11 @@ export const catalog: CatalogData = {
       "title": "Fund Widget",
       "description": "An animated fund widget featuring smooth 3D transforms and progressive blur effects.",
       "category": "widgets",
-      "image": "https://assets.watermelon.sh/components/fund-widget.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/fund-widget.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/fund-widget",
-      "registryUrl": "https://registry.watermelon.sh/r/fund-widget.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/fund-widget.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/fund-widget",
+      "registryUrl": "https://melonui.pages.dev/r/fund-widget.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/fund-widget.json",
       "dependencies": [
         "motion/react",
         "lucide-react"
@@ -7687,11 +7172,11 @@ export const catalog: CatalogData = {
       "title": "Gooey Menu",
       "description": "An interactive Next.js logo with expandable tooltip that shows framework information.",
       "category": "tooltip",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/gooey-menu.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/gooey-menu.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/gooey-menu",
-      "registryUrl": "https://registry.watermelon.sh/r/gooey-menu.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/gooey-menu.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/gooey-menu",
+      "registryUrl": "https://melonui.pages.dev/r/gooey-menu.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/gooey-menu.json",
       "dependencies": [
         "motion/react",
         "lucide-react",
@@ -7704,11 +7189,11 @@ export const catalog: CatalogData = {
       "title": "Inline Action",
       "description": "Inline actions enabling quick edits without leaving current context view.",
       "category": "action",
-      "image": "https://assets.watermelon.sh/components/inline-action.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/inline-action.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/inline-action",
-      "registryUrl": "https://registry.watermelon.sh/r/inline-action.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/inline-action.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/inline-action",
+      "registryUrl": "https://melonui.pages.dev/r/inline-action.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/inline-action.json",
       "dependencies": [
         "motion/react",
         "tailwindcss"
@@ -7720,11 +7205,11 @@ export const catalog: CatalogData = {
       "title": "Inline Disclosure Menu",
       "description": "An animated inline action menu with contextul Options and a two-step delete confirmation flow.",
       "category": "dropdown",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/inline-disclosure-menu.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/Inline-disclosure-menu.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/inline-disclosure-menu",
-      "registryUrl": "https://registry.watermelon.sh/r/inline-disclosure-menu.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/inline-disclosure-menu.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/inline-disclosure-menu",
+      "registryUrl": "https://melonui.pages.dev/r/inline-disclosure-menu.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/inline-disclosure-menu.json",
       "dependencies": [
         "motion/react",
         "tailwindcss"
@@ -7736,11 +7221,11 @@ export const catalog: CatalogData = {
       "title": "Inline Edit",
       "description": "A sleek, interactive editor that transitions seamlessly between display and edit modes using smooth layout animations.",
       "category": "micro-interaction",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/inline-edit.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/inline-edit.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/inline-edit",
-      "registryUrl": "https://registry.watermelon.sh/r/inline-edit.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/inline-edit.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/inline-edit",
+      "registryUrl": "https://melonui.pages.dev/r/inline-edit.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/inline-edit.json",
       "dependencies": [
         "motion",
         "@hugeicons/react",
@@ -7753,11 +7238,11 @@ export const catalog: CatalogData = {
       "title": "Inline Overflow",
       "description": "An interactive inline overflow menu that reveals additional actions with spring animations.",
       "category": "disclosure",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/inline-overflow.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/inline-overflow.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/inline-overflow",
-      "registryUrl": "https://registry.watermelon.sh/r/inline-overflow.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/inline-overflow.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/inline-overflow",
+      "registryUrl": "https://melonui.pages.dev/r/inline-overflow.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/inline-overflow.json",
       "dependencies": [
         "motion/react",
         "react-icons"
@@ -7769,11 +7254,11 @@ export const catalog: CatalogData = {
       "title": "Inline Table Control",
       "description": "Inline controls for editing table rows without breaking user focus.",
       "category": "micro-interaction",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/inline-table-control.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/inline-table-control.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/inline-table-control",
-      "registryUrl": "https://registry.watermelon.sh/r/inline-table-control.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/inline-table-control.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/inline-table-control",
+      "registryUrl": "https://melonui.pages.dev/r/inline-table-control.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/inline-table-control.json",
       "dependencies": [
         "motion/react",
         "lucide-react",
@@ -7786,11 +7271,11 @@ export const catalog: CatalogData = {
       "title": "Inline Toast",
       "description": "An animated inline toast that provides instant feedback with a built-in copy action.",
       "category": "micro-interaction",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/inline-toast.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/inline-toast.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/inline-toast",
-      "registryUrl": "https://registry.watermelon.sh/r/inline-toast.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/inline-toast.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/inline-toast",
+      "registryUrl": "https://melonui.pages.dev/r/inline-toast.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/inline-toast.json",
       "dependencies": [
         "motion/react",
         "lucide-react"
@@ -7802,11 +7287,11 @@ export const catalog: CatalogData = {
       "title": "Integration Card",
       "description": "Show connected services with status, actions, and simple integration management.",
       "category": "cards",
-      "image": "https://assets.watermelon.sh/components/integration-card.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/integration-card.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/integration-card",
-      "registryUrl": "https://registry.watermelon.sh/r/integration-card.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/integration-card.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/integration-card",
+      "registryUrl": "https://melonui.pages.dev/r/integration-card.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/integration-card.json",
       "dependencies": [
         "motion/react",
         "tailwindcss"
@@ -7818,11 +7303,11 @@ export const catalog: CatalogData = {
       "title": "Invite Disclosure",
       "description": "A sleek, morphing disclosure component for managing invitations with interactive badge counts and spring animations.",
       "category": "disclosure",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/invite-disclosure.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/invite-disclosure.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/invite-disclosure",
-      "registryUrl": "https://registry.watermelon.sh/r/invite-disclosure.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/invite-disclosure.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/invite-disclosure",
+      "registryUrl": "https://melonui.pages.dev/r/invite-disclosure.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/invite-disclosure.json",
       "dependencies": [
         "motion",
         "react-icons"
@@ -7834,11 +7319,11 @@ export const catalog: CatalogData = {
       "title": "Journal Navigation",
       "description": "Organized journal navigation enabling quick section switching with smooth animated transitions.",
       "category": "navigation",
-      "image": "https://assets.watermelon.sh/components/journal-navigation.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/journal-navigation.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/journal-navigation",
-      "registryUrl": "https://registry.watermelon.sh/r/journal-navigation.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/journal-navigation.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/journal-navigation",
+      "registryUrl": "https://melonui.pages.dev/r/journal-navigation.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/journal-navigation.json",
       "dependencies": [
         "motion/react",
         "lucide-react",
@@ -7851,11 +7336,11 @@ export const catalog: CatalogData = {
       "title": "Knob Slider",
       "description": "A premium radial dial component with tactile feedback, blur animations, and full theme integration.",
       "category": "sliders",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/knob-slider.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/knob-slider.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/knob-slider",
-      "registryUrl": "https://registry.watermelon.sh/r/knob-slider.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/knob-slider.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/knob-slider",
+      "registryUrl": "https://melonui.pages.dev/r/knob-slider.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/knob-slider.json",
       "dependencies": [
         "motion",
         "lucide-react",
@@ -7868,11 +7353,11 @@ export const catalog: CatalogData = {
       "title": "Labeled Progress Indicator",
       "description": "An animated progress indicator with dynamic labels that update smoothly.",
       "category": "micro-interaction",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/labeled-progress-indicator.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/labeled-progress-indicator.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/labeled-progress-indicator",
-      "registryUrl": "https://registry.watermelon.sh/r/labeled-progress-indicator.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/labeled-progress-indicator.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/labeled-progress-indicator",
+      "registryUrl": "https://melonui.pages.dev/r/labeled-progress-indicator.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/labeled-progress-indicator.json",
       "dependencies": [
         "motion/react",
         "lucide-react"
@@ -7884,11 +7369,11 @@ export const catalog: CatalogData = {
       "title": "Layered Progressive Disclosure",
       "description": "A premium layered progressive disclosure panel with animated feature toggles, asymmetric controls, and tabbed micro-interactions for advanced configuration workflows.",
       "category": "interaction",
-      "image": "https://assets.watermelon.sh/components/layered-progressive-disclosure.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/layered-progressive-disclosure.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/layered-progressive-disclosure",
-      "registryUrl": "https://registry.watermelon.sh/r/layered-progressive-disclosure.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/layered-progressive-disclosure.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/layered-progressive-disclosure",
+      "registryUrl": "https://melonui.pages.dev/r/layered-progressive-disclosure.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/layered-progressive-disclosure.json",
       "dependencies": [
         "motion/react",
         "@hugeicons/react",
@@ -7901,11 +7386,11 @@ export const catalog: CatalogData = {
       "title": "Licence Key",
       "description": "Interactive micro-interaction component for licence keys.",
       "category": "micro-interaction",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/license-key.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/licence-key.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/licence-key",
-      "registryUrl": "https://registry.watermelon.sh/r/licence-key.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/licence-key.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/licence-key",
+      "registryUrl": "https://melonui.pages.dev/r/licence-key.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/licence-key.json",
       "dependencies": [
         "motion/react",
         "lucide-react"
@@ -7917,11 +7402,11 @@ export const catalog: CatalogData = {
       "title": "List Stack",
       "description": "An animated stacked list that smoothly expands and collapses to reveal or hide items.",
       "category": "micro-interaction",
-      "image": "https://assets.watermelon.sh/components/list-stack.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/list-stack.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/list-stack",
-      "registryUrl": "https://registry.watermelon.sh/r/list-stack.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/list-stack.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/list-stack",
+      "registryUrl": "https://melonui.pages.dev/r/list-stack.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/list-stack.json",
       "dependencies": [
         "motion/react",
         "react-icons"
@@ -7933,11 +7418,11 @@ export const catalog: CatalogData = {
       "title": "macOS Sidebar",
       "description": "A premium macOS-style collapsible sidebar with smooth spring-driven width transitions, hover morphing, and tactile selection feedback.",
       "category": "navigation",
-      "image": "https://assets.watermelon.sh/components/macos-sidebar.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/macos-sidebar.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/macos-sidebar",
-      "registryUrl": "https://registry.watermelon.sh/r/macos-sidebar.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/macos-sidebar.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/macos-sidebar",
+      "registryUrl": "https://melonui.pages.dev/r/macos-sidebar.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/macos-sidebar.json",
       "dependencies": [
         "motion/react",
         "@hugeicons/react",
@@ -7950,11 +7435,11 @@ export const catalog: CatalogData = {
       "title": "Meeting Card",
       "description": "Summarize meeting details with time, participants, and quick action controls.",
       "category": "cards",
-      "image": "https://assets.watermelon.sh/components/meeting-card.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/meeting-card.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/meeting-card",
-      "registryUrl": "https://registry.watermelon.sh/r/meeting-card.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/meeting-card.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/meeting-card",
+      "registryUrl": "https://melonui.pages.dev/r/meeting-card.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/meeting-card.json",
       "dependencies": [
         "motion/react",
         "tailwindcss"
@@ -7966,11 +7451,11 @@ export const catalog: CatalogData = {
       "title": "Minimal Carousel",
       "description": "Interactive wallet interface with expandable cards featuring smooth layout animations and micro-interactions.",
       "category": "carousel",
-      "image": "https://assets.watermelon.sh/components/minimal-carousel.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/minimal-carousel.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/minimal-carousel",
-      "registryUrl": "https://registry.watermelon.sh/r/minimal-carousel.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/minimal-carousel.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/minimal-carousel",
+      "registryUrl": "https://melonui.pages.dev/r/minimal-carousel.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/minimal-carousel.json",
       "dependencies": [
         "motion/react",
         "lucide-react",
@@ -7983,11 +7468,11 @@ export const catalog: CatalogData = {
       "title": "Morphing Button",
       "description": "An animated button that smoothly morphs into an expanded interactive state.",
       "category": "buttons",
-      "image": "https://assets.watermelon.sh/components/morphing-button.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/morphing-button.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/morphing-button",
-      "registryUrl": "https://registry.watermelon.sh/r/morphing-button.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/morphing-button.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/morphing-button",
+      "registryUrl": "https://melonui.pages.dev/r/morphing-button.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/morphing-button.json",
       "dependencies": [
         "motion/react",
         "react-icons"
@@ -7999,11 +7484,11 @@ export const catalog: CatalogData = {
       "title": "Morphing Discovery Bar",
       "description": "A category tab bar that morphs into a search field, with a sliding active indicator and smooth layout animations.",
       "category": "tabs",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/morphing-discovery-bar.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/morphing-discovery-bar.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/morphing-discovery-bar",
-      "registryUrl": "https://registry.watermelon.sh/r/morphing-discovery-bar.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/morphing-discovery-bar.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/morphing-discovery-bar",
+      "registryUrl": "https://melonui.pages.dev/r/morphing-discovery-bar.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/morphing-discovery-bar.json",
       "dependencies": [
         "motion/react",
         "lucide-react",
@@ -8016,11 +7501,11 @@ export const catalog: CatalogData = {
       "title": "Morphing Sidebar Controls",
       "description": "A premium morphing sidebar control panel with progressive configuration, motion presets, and animated layout transitions for advanced animation workflows.",
       "category": "interaction",
-      "image": "https://assets.watermelon.sh/components/morphing-sidebar-controls.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/morphing-sidebar-controls.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/morphing-sidebar-controls",
-      "registryUrl": "https://registry.watermelon.sh/r/morphing-sidebar-controls.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/morphing-sidebar-controls.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/morphing-sidebar-controls",
+      "registryUrl": "https://melonui.pages.dev/r/morphing-sidebar-controls.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/morphing-sidebar-controls.json",
       "dependencies": [
         "motion/react",
         "@hugeicons/react",
@@ -8033,11 +7518,11 @@ export const catalog: CatalogData = {
       "title": "Onboarding Checklist",
       "description": "Step-by-step onboarding checklist with progress tracking and completion feedback.",
       "category": "cards",
-      "image": "https://assets.watermelon.sh/components/onboarding-checklist.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/onboarding-checklist.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/onboarding-checklist",
-      "registryUrl": "https://registry.watermelon.sh/r/onboarding-checklist.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/onboarding-checklist.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/onboarding-checklist",
+      "registryUrl": "https://melonui.pages.dev/r/onboarding-checklist.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/onboarding-checklist.json",
       "dependencies": [
         "motion/react",
         "tailwindcss"
@@ -8049,11 +7534,11 @@ export const catalog: CatalogData = {
       "title": "Onboarding Screen",
       "description": "Clean onboarding screen guiding users through setup with visual steps.",
       "category": "cards",
-      "image": "https://assets.watermelon.sh/components/onboarding-screen.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/onboarding-screen.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/onboarding-screen",
-      "registryUrl": "https://registry.watermelon.sh/r/onboarding-screen.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/onboarding-screen.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/onboarding-screen",
+      "registryUrl": "https://melonui.pages.dev/r/onboarding-screen.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/onboarding-screen.json",
       "dependencies": [
         "motion/react",
         "tailwindcss"
@@ -8065,11 +7550,11 @@ export const catalog: CatalogData = {
       "title": "Onboarding Setup",
       "description": "Onboarding setup card guiding users through initial configuration steps.",
       "category": "cards",
-      "image": "https://assets.watermelon.sh/components/onboarding-setup.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/onboarding-setup.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/onboarding-setup",
-      "registryUrl": "https://registry.watermelon.sh/r/onboarding-setup.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/onboarding-setup.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/onboarding-setup",
+      "registryUrl": "https://melonui.pages.dev/r/onboarding-setup.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/onboarding-setup.json",
       "dependencies": [
         "motion/react",
         "tailwindcss"
@@ -8081,11 +7566,11 @@ export const catalog: CatalogData = {
       "title": "Pagination",
       "description": "An animated pagination control with previous and next arrows, where the page number rolls digit by digit as you move between pages.",
       "category": "pagination",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/pagination.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/pagination.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/pagination",
-      "registryUrl": "https://registry.watermelon.sh/r/pagination.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/pagination.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/pagination",
+      "registryUrl": "https://melonui.pages.dev/r/pagination.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/pagination.json",
       "dependencies": [
         "motion/react",
         "tailwindcss"
@@ -8097,11 +7582,11 @@ export const catalog: CatalogData = {
       "title": "Pin Item",
       "description": "A sleek list component with shared-layout transitions for pinning items and managing priority views.",
       "category": "lists",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/pin-item.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/pin-item.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/pin-item",
-      "registryUrl": "https://registry.watermelon.sh/r/pin-item.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/pin-item.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/pin-item",
+      "registryUrl": "https://melonui.pages.dev/r/pin-item.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/pin-item.json",
       "dependencies": [
         "motion/react",
         "lucide-react",
@@ -8114,11 +7599,11 @@ export const catalog: CatalogData = {
       "title": "Pop Stepper",
       "description": "Interactive micro-interaction component for pop stepper.",
       "category": "micro-interaction",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/pop-stepper.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/pop-stepper.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/pop-stepper",
-      "registryUrl": "https://registry.watermelon.sh/r/pop-stepper.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/pop-stepper.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/pop-stepper",
+      "registryUrl": "https://melonui.pages.dev/r/pop-stepper.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/pop-stepper.json",
       "dependencies": [
         "motion/react",
         "lucide-react"
@@ -8130,11 +7615,11 @@ export const catalog: CatalogData = {
       "title": "Predictive Text",
       "description": "Suggests next words in real time while users type naturally.",
       "category": "micro-interaction",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/predictive-text.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/predictive-text.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/predictive-text",
-      "registryUrl": "https://registry.watermelon.sh/r/predictive-text.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/predictive-text.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/predictive-text",
+      "registryUrl": "https://melonui.pages.dev/r/predictive-text.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/predictive-text.json",
       "dependencies": [
         "motion/react",
         "lucide-react",
@@ -8147,11 +7632,11 @@ export const catalog: CatalogData = {
       "title": "Pricing Widget",
       "description": "An animated pricing widget with smooth transitions and dynamic value updates.",
       "category": "widgets",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/pricing-widget.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/pricing-widget.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/pricing-widget",
-      "registryUrl": "https://registry.watermelon.sh/r/pricing-widget.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/pricing-widget.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/pricing-widget",
+      "registryUrl": "https://melonui.pages.dev/r/pricing-widget.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/pricing-widget.json",
       "dependencies": [
         "motion/react",
         "lucide-react",
@@ -8164,11 +7649,11 @@ export const catalog: CatalogData = {
       "title": "Profile Card",
       "description": "Compact profile card displaying user details with quick actions.",
       "category": "cards",
-      "image": "https://assets.watermelon.sh/components/profile-card.webp",
+      "image": "/media/avatar-alex.svg",
       "path": "src/data/contents/registry/profile-card.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/profile-card",
-      "registryUrl": "https://registry.watermelon.sh/r/profile-card.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/profile-card.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/profile-card",
+      "registryUrl": "https://melonui.pages.dev/r/profile-card.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/profile-card.json",
       "dependencies": [
         "motion/react",
         "tailwindcss"
@@ -8180,11 +7665,11 @@ export const catalog: CatalogData = {
       "title": "Progressive Input Stack",
       "description": "An animated input stack that progressively layers form fields as users complete each step.",
       "category": "widgets",
-      "image": "https://assets.watermelon.sh/components/progressive-input-stack.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/progressive-input-stack.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/progressive-input-stack",
-      "registryUrl": "https://registry.watermelon.sh/r/progressive-input-stack.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/progressive-input-stack.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/progressive-input-stack",
+      "registryUrl": "https://melonui.pages.dev/r/progressive-input-stack.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/progressive-input-stack.json",
       "dependencies": [
         "motion/react",
         "lucide-react",
@@ -8197,11 +7682,11 @@ export const catalog: CatalogData = {
       "title": "Quick Feedback",
       "description": "A responsive feedback component built for instant user responses, using subtle micro-interactions and snappy visual cues to confirm actions in real time.",
       "category": "micro-interaction",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/quick-feedback.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/quick-feedback.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/quick-feedback",
-      "registryUrl": "https://registry.watermelon.sh/r/quick-feedback.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/quick-feedback.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/quick-feedback",
+      "registryUrl": "https://melonui.pages.dev/r/quick-feedback.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/quick-feedback.json",
       "dependencies": [
         "motion/react",
         "lucide-react",
@@ -8214,11 +7699,11 @@ export const catalog: CatalogData = {
       "title": "Quick Option Picker",
       "description": "A sleek, interactive option picker with smooth roll animations and a premium feel.",
       "category": "micro-interaction",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/quick-option-picker.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/quick-option-picker.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/quick-option-picker",
-      "registryUrl": "https://registry.watermelon.sh/r/quick-option-picker.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/quick-option-picker.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/quick-option-picker",
+      "registryUrl": "https://melonui.pages.dev/r/quick-option-picker.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/quick-option-picker.json",
       "dependencies": [
         "motion/react",
         "lucide-react",
@@ -8231,11 +7716,11 @@ export const catalog: CatalogData = {
       "title": "Quick Paste",
       "description": "Instantly paste copied content using shortcut-triggered micro interaction panel.",
       "category": "micro-interaction",
-      "image": "https://assets.watermelon.sh/components/quick-paste.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/quick-paste.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/quick-paste",
-      "registryUrl": "https://registry.watermelon.sh/r/quick-paste.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/quick-paste.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/quick-paste",
+      "registryUrl": "https://melonui.pages.dev/r/quick-paste.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/quick-paste.json",
       "dependencies": [
         "motion/react",
         "lucide-react",
@@ -8248,11 +7733,11 @@ export const catalog: CatalogData = {
       "title": "Quick Switcher",
       "description": "A premium, dual-mode action bar that enables fast switching between two distinct modes with fluid animations and spring physics.",
       "category": "micro-interaction",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/quick-switcher.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/quick-switcher.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/quick-switcher",
-      "registryUrl": "https://registry.watermelon.sh/r/quick-switcher.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/quick-switcher.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/quick-switcher",
+      "registryUrl": "https://melonui.pages.dev/r/quick-switcher.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/quick-switcher.json",
       "dependencies": [
         "motion",
         "lucide-react",
@@ -8265,11 +7750,11 @@ export const catalog: CatalogData = {
       "title": "Radial Carousel",
       "description": "A stunning radial carousel component with spring animations, drag-to-rotate interaction, and adaptive layout.",
       "category": "carousel",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/radial-carousel.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/radial-carousel.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/radial-carousel",
-      "registryUrl": "https://registry.watermelon.sh/r/radial-carousel.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/radial-carousel.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/radial-carousel",
+      "registryUrl": "https://melonui.pages.dev/r/radial-carousel.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/radial-carousel.json",
       "dependencies": [
         "motion",
         "lucide-react"
@@ -8281,11 +7766,11 @@ export const catalog: CatalogData = {
       "title": "Range Selection Slider",
       "description": "A responsive range selection slider widget that allows users to precisely choose values, enhanced with smooth interactions and immediate visual feedback for accurate control.",
       "category": "widgets",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/range-selection-slider.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/range-selection-slider.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/range-selection-slider",
-      "registryUrl": "https://registry.watermelon.sh/r/range-selection-slider.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/range-selection-slider.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/range-selection-slider",
+      "registryUrl": "https://melonui.pages.dev/r/range-selection-slider.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/range-selection-slider.json",
       "dependencies": [
         "motion/react",
         "lucide-react",
@@ -8299,11 +7784,11 @@ export const catalog: CatalogData = {
       "title": "Returns Calculator Snippet",
       "description": "A responsive returns calculator card snippet that lets users quickly estimate investment outcomes, featuring clear inputs, smooth interactions, and instant visual feedback for confident decision-making.",
       "category": "cards",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/returns-calculator-snippet.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/returns-calculator-snippet.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/returns-calculator-snippet",
-      "registryUrl": "https://registry.watermelon.sh/r/returns-calculator-snippet.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/returns-calculator-snippet.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/returns-calculator-snippet",
+      "registryUrl": "https://melonui.pages.dev/r/returns-calculator-snippet.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/returns-calculator-snippet.json",
       "dependencies": [
         "motion/react",
         "lucide-react",
@@ -8317,11 +7802,11 @@ export const catalog: CatalogData = {
       "title": "Reveal Copy",
       "description": "An animated reveal copy component that smoothly uncovers content with interactive motion.",
       "category": "micro-interaction",
-      "image": "https://assets.watermelon.sh/components/reveal-copy.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/reveal-copy.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/reveal-copy",
-      "registryUrl": "https://registry.watermelon.sh/r/reveal-copy.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/reveal-copy.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/reveal-copy",
+      "registryUrl": "https://melonui.pages.dev/r/reveal-copy.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/reveal-copy.json",
       "dependencies": [
         "motion/react",
         "lucide-react"
@@ -8333,11 +7818,11 @@ export const catalog: CatalogData = {
       "title": "Revealing Cards",
       "description": "Interactive micro-interaction component for revealing cards.",
       "category": "micro-interaction",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/revealing-cards.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/revealing-cards.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/revealing-cards",
-      "registryUrl": "https://registry.watermelon.sh/r/revealing-cards.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/revealing-cards.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/revealing-cards",
+      "registryUrl": "https://melonui.pages.dev/r/revealing-cards.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/revealing-cards.json",
       "dependencies": [
         "motion/react",
         "lucide-react"
@@ -8349,11 +7834,11 @@ export const catalog: CatalogData = {
       "title": "Run Action Button",
       "description": "An animated action button that executes a sequence of steps with smooth visual transitions.",
       "category": "buttons",
-      "image": "https://assets.watermelon.sh/components/run-action-button.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/run-action-button.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/run-action-button",
-      "registryUrl": "https://registry.watermelon.sh/r/run-action-button.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/run-action-button.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/run-action-button",
+      "registryUrl": "https://melonui.pages.dev/r/run-action-button.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/run-action-button.json",
       "dependencies": [
         "motion/react",
         "react-icons",
@@ -8366,11 +7851,11 @@ export const catalog: CatalogData = {
       "title": "Run Widget",
       "description": "An animated run widget that dynamically displays distance with smooth number transitions",
       "category": "widgets",
-      "image": "https://assets.watermelon.sh/components/run-widget.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/run-widget.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/run-widget",
-      "registryUrl": "https://registry.watermelon.sh/r/run-widget.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/run-widget.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/run-widget",
+      "registryUrl": "https://melonui.pages.dev/r/run-widget.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/run-widget.json",
       "dependencies": [
         "motion/react",
         "lucide-react",
@@ -8383,11 +7868,11 @@ export const catalog: CatalogData = {
       "title": "Save Toggle",
       "description": "An animated save toggle button that smoothly transitions between multiple states.",
       "category": "buttons",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/save-toggle.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/save-toggle.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/save-toggle",
-      "registryUrl": "https://registry.watermelon.sh/r/save-toggle.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/save-toggle.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/save-toggle",
+      "registryUrl": "https://melonui.pages.dev/r/save-toggle.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/save-toggle.json",
       "dependencies": [
         "motion/react",
         "react-icons",
@@ -8400,11 +7885,11 @@ export const catalog: CatalogData = {
       "title": "Schedule Button",
       "description": "A tactile, interactive button for scheduling posts with date and time selection.",
       "category": "interaction",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/schedule-button.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/schedule-button.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/schedule-button",
-      "registryUrl": "https://registry.watermelon.sh/r/schedule-button.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/schedule-button.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/schedule-button",
+      "registryUrl": "https://melonui.pages.dev/r/schedule-button.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/schedule-button.json",
       "dependencies": [
         "motion",
         "@hugeicons/react",
@@ -8418,11 +7903,11 @@ export const catalog: CatalogData = {
       "title": "Schedule Date",
       "description": "Date scheduling dialog with calendar selection, time picking, and confirmations.",
       "category": "scheduler",
-      "image": "https://assets.watermelon.sh/components/schedule-date.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/schedule-date.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/schedule-date",
-      "registryUrl": "https://registry.watermelon.sh/r/schedule-date.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/schedule-date.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/schedule-date",
+      "registryUrl": "https://melonui.pages.dev/r/schedule-date.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/schedule-date.json",
       "dependencies": [
         "motion/react",
         "tailwindcss"
@@ -8434,11 +7919,11 @@ export const catalog: CatalogData = {
       "title": "Scroll Island",
       "description": "Floating scroll island providing progress, actions, and contextual indicators.",
       "category": "micro-interaction",
-      "image": "https://assets.watermelon.sh/components/scroll-island.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/scroll-island.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/scroll-island",
-      "registryUrl": "https://registry.watermelon.sh/r/scroll-island.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/scroll-island.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/scroll-island",
+      "registryUrl": "https://melonui.pages.dev/r/scroll-island.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/scroll-island.json",
       "dependencies": [
         "motion/react",
         "tailwindcss"
@@ -8450,11 +7935,11 @@ export const catalog: CatalogData = {
       "title": "Scrub Slider",
       "description": "An animated scrub slider that responds smoothly to drag and scrub interactions.",
       "category": "micro-interaction",
-      "image": "https://assets.watermelon.sh/components/scrub-slider.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/scrub-slider.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/scrub-slider",
-      "registryUrl": "https://registry.watermelon.sh/r/scrub-slider.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/scrub-slider.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/scrub-slider",
+      "registryUrl": "https://melonui.pages.dev/r/scrub-slider.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/scrub-slider.json",
       "dependencies": [
         "motion/react",
         "lucide-react"
@@ -8466,11 +7951,11 @@ export const catalog: CatalogData = {
       "title": "Select AI Agent",
       "description": "Choose an AI agent quickly with options and smooth feedback.",
       "category": "micro-interaction",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/select-ai-agent.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/select-ai-agent.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/select-ai-agent",
-      "registryUrl": "https://registry.watermelon.sh/r/select-ai-agent.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/select-ai-agent.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/select-ai-agent",
+      "registryUrl": "https://melonui.pages.dev/r/select-ai-agent.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/select-ai-agent.json",
       "dependencies": [
         "motion/react",
         "lucide-react",
@@ -8483,11 +7968,11 @@ export const catalog: CatalogData = {
       "title": "Send Money",
       "description": "Quick send money interaction with confirmation, status, and feedback states.",
       "category": "micro-interaction",
-      "image": "https://assets.watermelon.sh/components/send-money.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/send-money.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/send-money",
-      "registryUrl": "https://registry.watermelon.sh/r/send-money.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/send-money.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/send-money",
+      "registryUrl": "https://melonui.pages.dev/r/send-money.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/send-money.json",
       "dependencies": [
         "motion/react"
       ]
@@ -8498,11 +7983,11 @@ export const catalog: CatalogData = {
       "title": "share sheet",
       "description": "An animated share sheet widget that smoothly expands to reveal a list of users for quick link sharing.",
       "category": "widgets",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/share-sheet.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/share-sheet.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/share-sheet",
-      "registryUrl": "https://registry.watermelon.sh/r/share-sheet.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/share-sheet.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/share-sheet",
+      "registryUrl": "https://melonui.pages.dev/r/share-sheet.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/share-sheet.json",
       "dependencies": [
         "motion/react",
         "react-icons"
@@ -8516,9 +8001,9 @@ export const catalog: CatalogData = {
       "category": "buttons",
       "image": "/content/shimmer-button/shimmer-800.png",
       "path": "src/data/contents/registry/shimmer-button.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/shimmer-button",
-      "registryUrl": "https://registry.watermelon.sh/r/shimmer-button.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/shimmer-button.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/shimmer-button",
+      "registryUrl": "https://melonui.pages.dev/r/shimmer-button.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/shimmer-button.json",
       "dependencies": [
         "motion/react"
       ]
@@ -8529,11 +8014,11 @@ export const catalog: CatalogData = {
       "title": "Show QR",
       "description": "A widget to show QR code.",
       "category": "widgets",
-      "image": "https://assets.watermelon.sh/components/show-qr.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/show-qr.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/show-qr",
-      "registryUrl": "https://registry.watermelon.sh/r/show-qr.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/show-qr.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/show-qr",
+      "registryUrl": "https://melonui.pages.dev/r/show-qr.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/show-qr.json",
       "dependencies": [
         "motion/react",
         "lucide-react",
@@ -8546,11 +8031,11 @@ export const catalog: CatalogData = {
       "title": "Shuffle Pinned List",
       "description": "A dynamic list that promotes pinned items to a shuffleable hero header with spring animations and interactive pin toggles.",
       "category": "lists",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/shuffle-pinned-item.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/shuffle-pinned-item.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/shuffle-pinned-item",
-      "registryUrl": "https://registry.watermelon.sh/r/shuffle-pinned-item.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/shuffle-pinned-item.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/shuffle-pinned-item",
+      "registryUrl": "https://melonui.pages.dev/r/shuffle-pinned-item.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/shuffle-pinned-item.json",
       "dependencies": [
         "motion/react",
         "lucide-react",
@@ -8563,11 +8048,11 @@ export const catalog: CatalogData = {
       "title": "Slot Picker",
       "description": "A premium scheduling component for managing time slots with fluid spring animations and tactile toggles.",
       "category": "interaction",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/slot-picker.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/slot-picker.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/slot-picker",
-      "registryUrl": "https://registry.watermelon.sh/r/slot-picker.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/slot-picker.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/slot-picker",
+      "registryUrl": "https://melonui.pages.dev/r/slot-picker.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/slot-picker.json",
       "dependencies": [
         "motion/react",
         "lucide-react"
@@ -8579,11 +8064,11 @@ export const catalog: CatalogData = {
       "title": "Split Actions",
       "description": "Interactive micro-interaction component for split actions.",
       "category": "micro-interaction",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/split-actions.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/split-actions.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/split-actions",
-      "registryUrl": "https://registry.watermelon.sh/r/split-actions.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/split-actions.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/split-actions",
+      "registryUrl": "https://melonui.pages.dev/r/split-actions.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/split-actions.json",
       "dependencies": [
         "motion/react",
         "lucide-react"
@@ -8595,11 +8080,11 @@ export const catalog: CatalogData = {
       "title": "Split Button",
       "description": "A premium split button component with spring-driven layout transitions and tactile expansion behavior for quick multi-action workflows.",
       "category": "buttons",
-      "image": "https://assets.watermelon.sh/components/split-button.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/split-button.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/split-button",
-      "registryUrl": "https://registry.watermelon.sh/r/split-button.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/split-button.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/split-button",
+      "registryUrl": "https://melonui.pages.dev/r/split-button.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/split-button.json",
       "dependencies": [
         "motion/react",
         "@hugeicons/react",
@@ -8612,11 +8097,11 @@ export const catalog: CatalogData = {
       "title": "Split To edit",
       "description": "An animated input field that smoothly splits into editable segments during interaction",
       "category": "micro-interaction",
-      "image": "https://assets.watermelon.sh/components/split-to-edit.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/split-to-edit.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/split-to-edit",
-      "registryUrl": "https://registry.watermelon.sh/r/split-to-edit.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/split-to-edit.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/split-to-edit",
+      "registryUrl": "https://melonui.pages.dev/r/split-to-edit.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/split-to-edit.json",
       "dependencies": [
         "motion/react",
         "lucide-react"
@@ -8628,11 +8113,11 @@ export const catalog: CatalogData = {
       "title": "Status Picker",
       "description": "An animated status picker that smoothly transitions between selectable states.",
       "category": "micro-interaction",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/status-picker.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/status-picker.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/status-picker",
-      "registryUrl": "https://registry.watermelon.sh/r/status-picker.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/status-picker.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/status-picker",
+      "registryUrl": "https://melonui.pages.dev/r/status-picker.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/status-picker.json",
       "dependencies": [
         "motion/react",
         "lucide-react",
@@ -8645,11 +8130,11 @@ export const catalog: CatalogData = {
       "title": "Step Indicator",
       "description": "An animated step indicator with a tooltip that highlights the current progress stage.",
       "category": "micro-interaction",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/step-indicator.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/step-indicator.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/step-indicator",
-      "registryUrl": "https://registry.watermelon.sh/r/step-indicator.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/step-indicator.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/step-indicator",
+      "registryUrl": "https://melonui.pages.dev/r/step-indicator.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/step-indicator.json",
       "dependencies": [
         "motion/react",
         "lucide-react",
@@ -8662,11 +8147,11 @@ export const catalog: CatalogData = {
       "title": "Step Pager",
       "description": "An animated step pager that visually highlights the current step with smooth icon transitions.",
       "category": "micro-interaction",
-      "image": "https://assets.watermelon.sh/components/step-pager.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/step-pager.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/step-pager",
-      "registryUrl": "https://registry.watermelon.sh/r/step-pager.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/step-pager.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/step-pager",
+      "registryUrl": "https://melonui.pages.dev/r/step-pager.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/step-pager.json",
       "dependencies": [
         "motion/react",
         "lucide-react",
@@ -8679,11 +8164,11 @@ export const catalog: CatalogData = {
       "title": "stepper",
       "description": "An animated numeric stepper with plu and minus controls and spring-based roling digit transitions.",
       "category": "buttons",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/stepper.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/stepper.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/stepper",
-      "registryUrl": "https://registry.watermelon.sh/r/stepper.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/stepper.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/stepper",
+      "registryUrl": "https://melonui.pages.dev/r/stepper.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/stepper.json",
       "dependencies": [
         "motion/react",
         "tailwindcss"
@@ -8695,11 +8180,11 @@ export const catalog: CatalogData = {
       "title": "Subscription Calendar",
       "description": "Calendar card showing subscription cycles, renewals, and upcoming billing dates.",
       "category": "cards",
-      "image": "https://assets.watermelon.sh/components/subscription-calendar.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/subscription-calendar.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/subscription-calendar",
-      "registryUrl": "https://registry.watermelon.sh/r/subscription-calendar.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/subscription-calendar.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/subscription-calendar",
+      "registryUrl": "https://melonui.pages.dev/r/subscription-calendar.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/subscription-calendar.json",
       "dependencies": [
         "motion/react",
         "tailwindcss"
@@ -8711,11 +8196,11 @@ export const catalog: CatalogData = {
       "title": "Swap Currency Card",
       "description": "A responsive interface component designed for instant user sentiment, featuring snappy visual cues that provide immediate confirmation upon interaction.",
       "category": "widgets",
-      "image": "https://assets.watermelon.sh/components/swap-currency-card.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/swap-currency-card.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/swap-currency-card",
-      "registryUrl": "https://registry.watermelon.sh/r/swap-currency-card.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/swap-currency-card.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/swap-currency-card",
+      "registryUrl": "https://melonui.pages.dev/r/swap-currency-card.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/swap-currency-card.json",
       "dependencies": [
         "motion/react",
         "lucide-react",
@@ -8728,11 +8213,11 @@ export const catalog: CatalogData = {
       "title": "Swap Form",
       "description": "A dynamic authentication form that transitions between Sign In and Sign Up modes with elegant blur and scale effects.",
       "category": "interaction",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/swap-form.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/swap-form.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/swap-form",
-      "registryUrl": "https://registry.watermelon.sh/r/swap-form.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/swap-form.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/swap-form",
+      "registryUrl": "https://melonui.pages.dev/r/swap-form.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/swap-form.json",
       "dependencies": [
         "motion",
         "react-icons"
@@ -8744,11 +8229,11 @@ export const catalog: CatalogData = {
       "title": "Switch Disclosure",
       "description": "A premium interactive disclosure component that pairs a primary switch with nested behavioral sub-options.",
       "category": "disclosure",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/switch-disclosure.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/switch-disclosure.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/switch-disclosure",
-      "registryUrl": "https://registry.watermelon.sh/r/switch-disclosure.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/switch-disclosure.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/switch-disclosure",
+      "registryUrl": "https://melonui.pages.dev/r/switch-disclosure.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/switch-disclosure.json",
       "dependencies": [
         "motion/react",
         "lucide-react",
@@ -8761,11 +8246,11 @@ export const catalog: CatalogData = {
       "title": "Switch Mode",
       "description": "A premium, animated theme toggle switch with smooth spring physics and sliding icon states.",
       "category": "toggle",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/switch-mode.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/switch-mode.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/switch-mode",
-      "registryUrl": "https://registry.watermelon.sh/r/switch-mode.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/switch-mode.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/switch-mode",
+      "registryUrl": "https://melonui.pages.dev/r/switch-mode.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/switch-mode.json",
       "dependencies": [
         "motion/react",
         "react-icons"
@@ -8777,11 +8262,11 @@ export const catalog: CatalogData = {
       "title": "Tags",
       "description": "A dynamic tag management component with smooth shared-layout transitions and auto-scrolling.",
       "category": "interaction",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/tags.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/tags.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/tags",
-      "registryUrl": "https://registry.watermelon.sh/r/tags.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tags.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/tags",
+      "registryUrl": "https://melonui.pages.dev/r/tags.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tags.json",
       "dependencies": [
         "motion",
         "lucide-react"
@@ -8793,11 +8278,11 @@ export const catalog: CatalogData = {
       "title": "Task Widget Disclosure",
       "description": "An interactive task widget with smooth disclosure animations and detailed progress tracking.",
       "category": "disclosure",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/task-widget-disclosure.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/task-widget-disclosure.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/task-widget-disclosure",
-      "registryUrl": "https://registry.watermelon.sh/r/task-widget-disclosure.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/task-widget-disclosure.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/task-widget-disclosure",
+      "registryUrl": "https://melonui.pages.dev/r/task-widget-disclosure.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/task-widget-disclosure.json",
       "dependencies": [
         "motion",
         "lucide-react",
@@ -8811,11 +8296,11 @@ export const catalog: CatalogData = {
       "title": "Timed Undo Action",
       "description": "An animated timed undo button that provides a visual countdown before an action is finalized.",
       "category": "buttons",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/time-undo-action.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/time-undo-action.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/time-undo-action",
-      "registryUrl": "https://registry.watermelon.sh/r/time-undo-action.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/time-undo-action.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/time-undo-action",
+      "registryUrl": "https://melonui.pages.dev/r/time-undo-action.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/time-undo-action.json",
       "dependencies": [
         "motion/react",
         "react-icons",
@@ -8828,11 +8313,11 @@ export const catalog: CatalogData = {
       "title": "Tooltip Navbar",
       "description": "Tooltip design recreated with smooth animations and interactive feedback.",
       "category": "tooltip",
-      "image": "https://assets.watermelon.sh/components/tooltip-navbar.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/tooltip-navbar.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/tooltip-navbar",
-      "registryUrl": "https://registry.watermelon.sh/r/tooltip-navbar.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tooltip-navbar.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/tooltip-navbar",
+      "registryUrl": "https://melonui.pages.dev/r/tooltip-navbar.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tooltip-navbar.json",
       "dependencies": [
         "motion/react",
         "lucide-react",
@@ -8845,11 +8330,11 @@ export const catalog: CatalogData = {
       "title": "Trade Summary",
       "description": "Concise trade summary card showing positions, performance, and key metrics.",
       "category": "cards",
-      "image": "https://assets.watermelon.sh/components/trade-summary.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/trade-summary.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/trade-summary",
-      "registryUrl": "https://registry.watermelon.sh/r/trade-summary.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/trade-summary.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/trade-summary",
+      "registryUrl": "https://melonui.pages.dev/r/trade-summary.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/trade-summary.json",
       "dependencies": [
         "motion/react",
         "tailwindcss"
@@ -8861,11 +8346,11 @@ export const catalog: CatalogData = {
       "title": "Transaction List",
       "description": "An animated transaction list with smooth expand and collapse transitions for detailed views.",
       "category": "micro-interaction",
-      "image": "https://assets.watermelon.sh/components/transaction-list.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/transaction-list.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/transaction-list",
-      "registryUrl": "https://registry.watermelon.sh/r/transaction-list.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/transaction-list.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/transaction-list",
+      "registryUrl": "https://melonui.pages.dev/r/transaction-list.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/transaction-list.json",
       "dependencies": [
         "motion/react",
         "lucide-react",
@@ -8878,11 +8363,11 @@ export const catalog: CatalogData = {
       "title": "Tree-menu",
       "description": "A nested tree navigation menu with animated level transitions and breadcrumb navigation.",
       "category": "navigation",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/tree-menu.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/tree-menu.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/tree-menu",
-      "registryUrl": "https://registry.watermelon.sh/r/tree-menu.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tree-menu.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/tree-menu",
+      "registryUrl": "https://melonui.pages.dev/r/tree-menu.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tree-menu.json",
       "dependencies": [
         "motion/react",
         "tailwindcss"
@@ -8894,11 +8379,11 @@ export const catalog: CatalogData = {
       "title": "Uniswap Dialog",
       "description": "A Uniswap-style region selector dialog with a searchable country list, flag icons, and smooth open and close animations.",
       "category": "dialog",
-      "image": "https://assets.watermelon.sh/components/uniswap-dialog.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/uniswap-dialog.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/uniswap-dialog",
-      "registryUrl": "https://registry.watermelon.sh/r/uniswap-dialog.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/uniswap-dialog.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/uniswap-dialog",
+      "registryUrl": "https://melonui.pages.dev/r/uniswap-dialog.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/uniswap-dialog.json",
       "dependencies": [
         "motion/react",
         "lucide-react",
@@ -8911,11 +8396,11 @@ export const catalog: CatalogData = {
       "title": "Vertical Tooltip Navbar",
       "description": "A vertical tooltip menu with smooth clip-path animations that reveal tooltips on hover",
       "category": "tooltip",
-      "image": "https://assets.watermelon.sh/components/vertical-tooltip-navbar.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/vertical-tooltip-navbar.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/vertical-tooltip-navbar",
-      "registryUrl": "https://registry.watermelon.sh/r/vertical-tooltip-navbar.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/vertical-tooltip-navbar.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/vertical-tooltip-navbar",
+      "registryUrl": "https://melonui.pages.dev/r/vertical-tooltip-navbar.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/vertical-tooltip-navbar.json",
       "dependencies": [
         "motion/react",
         "lucide-react",
@@ -8928,11 +8413,11 @@ export const catalog: CatalogData = {
       "title": "View On Map",
       "description": "Map view component displaying locations with zoom, pins, and directions.",
       "category": "map",
-      "image": "https://assets.watermelon.sh/components/view-on-map.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/view-on-map.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/view-on-map",
-      "registryUrl": "https://registry.watermelon.sh/r/view-on-map.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/view-on-map.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/view-on-map",
+      "registryUrl": "https://melonui.pages.dev/r/view-on-map.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/view-on-map.json",
       "dependencies": [
         "motion/react"
       ]
@@ -8943,11 +8428,11 @@ export const catalog: CatalogData = {
       "title": "Voice Chat Disclosure",
       "description": "An interactive, expandable voice chat pill with avatar stacking and animated voice indicators.",
       "category": "interaction",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/voice-chat-disclosure.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/voice-chat-disclosure.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/voice-chat-disclosure",
-      "registryUrl": "https://registry.watermelon.sh/r/voice-chat-disclosure.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/voice-chat-disclosure.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/voice-chat-disclosure",
+      "registryUrl": "https://melonui.pages.dev/r/voice-chat-disclosure.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/voice-chat-disclosure.json",
       "dependencies": [
         "motion/react",
         "react-icons",
@@ -8961,11 +8446,11 @@ export const catalog: CatalogData = {
       "title": "Voice Note",
       "description": "Voice note interaction for recording, previewing, and managing audio snippets.",
       "category": "micro-interaction",
-      "image": "https://assets.watermelon.sh/components/voice-note.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/voice-note.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/voice-note",
-      "registryUrl": "https://registry.watermelon.sh/r/voice-note.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/voice-note.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/voice-note",
+      "registryUrl": "https://melonui.pages.dev/r/voice-note.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/voice-note.json",
       "dependencies": [
         "motion/react",
         "tailwindcss"
@@ -8977,11 +8462,11 @@ export const catalog: CatalogData = {
       "title": "Voice Transcribe",
       "description": "Convert speech into text instantly with smooth, responsive Voice Transcribe.",
       "category": "micro-interaction",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/voice-transcribe.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/voice-transcribe.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/voice-transcribe",
-      "registryUrl": "https://registry.watermelon.sh/r/voice-transcribe.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/voice-transcribe.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/voice-transcribe",
+      "registryUrl": "https://melonui.pages.dev/r/voice-transcribe.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/voice-transcribe.json",
       "dependencies": [
         "motion/react",
         "lucide-react",
@@ -8994,11 +8479,11 @@ export const catalog: CatalogData = {
       "title": "Waveform Scrub",
       "description": "Interactive waveform scrubber enabling precise audio navigation and playback control.",
       "category": "media",
-      "image": "https://assets.watermelon.sh/components/waveform-scrub.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/waveform-scrub.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/waveform-scrub",
-      "registryUrl": "https://registry.watermelon.sh/r/waveform-scrub.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/waveform-scrub.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/waveform-scrub",
+      "registryUrl": "https://melonui.pages.dev/r/waveform-scrub.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/waveform-scrub.json",
       "dependencies": [
         "motion/react"
       ]
@@ -9009,11 +8494,11 @@ export const catalog: CatalogData = {
       "title": "Weight Widget",
       "description": "A tactile, sliding scale component designed for precise weight input with a premium haptic feel.",
       "category": "widgets",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/weight-widget.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/weight-widget.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/weight-widget",
-      "registryUrl": "https://registry.watermelon.sh/r/weight-widget.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/weight-widget.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/weight-widget",
+      "registryUrl": "https://melonui.pages.dev/r/weight-widget.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/weight-widget.json",
       "dependencies": [
         "motion",
         "next-themes"
@@ -9025,11 +8510,11 @@ export const catalog: CatalogData = {
       "title": "Wiggling Cards",
       "description": "An animated card carousel with a playful wiggling effect during navigation.",
       "category": "carousel",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/wiggling-cards.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/registry/wiggling-cards.mdx",
-      "previewUrl": "https://ui.watermelon.sh/animated-components/wiggling-cards",
-      "registryUrl": "https://registry.watermelon.sh/r/wiggling-cards.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/wiggling-cards.json",
+      "previewUrl": "https://melonui.pages.dev/animated-components/wiggling-cards",
+      "registryUrl": "https://melonui.pages.dev/r/wiggling-cards.json",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/wiggling-cards.json",
       "dependencies": [
         "motion/react",
         "react-icons"
@@ -9043,11 +8528,10 @@ export const catalog: CatalogData = {
       "title": "Announcement 1",
       "description": "Announcement are temporary UI components used to communicate important information to users without interrupting their flow.",
       "category": "Announcement",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/announcement-1.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/announcement/announcement-1/announcement-1.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/announcement-1",
-      "registryUrl": "https://registry.watermelon.sh/r/announcement-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/announcement-1.json",
+      "previewUrl": "https://melonui.pages.dev/block/announcement-1",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/announcement-1.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9060,11 +8544,10 @@ export const catalog: CatalogData = {
       "title": "Announcement 2",
       "description": "Announcement are temporary UI components used to communicate important information to users without interrupting their flow.",
       "category": "Announcement",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/announcement-2.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/announcement/announcement-2/announcement-2.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/announcement-2",
-      "registryUrl": "https://registry.watermelon.sh/r/announcement-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/announcement-2.json",
+      "previewUrl": "https://melonui.pages.dev/block/announcement-2",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/announcement-2.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9077,11 +8560,10 @@ export const catalog: CatalogData = {
       "title": "Announcement 3",
       "description": "Announcement are temporary UI components used to communicate important information to users without interrupting their flow.",
       "category": "Announcement",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/announcement-3.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/announcement/announcement-3/announcement-3.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/announcement-3",
-      "registryUrl": "https://registry.watermelon.sh/r/announcement-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/announcement-3.json",
+      "previewUrl": "https://melonui.pages.dev/block/announcement-3",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/announcement-3.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9094,11 +8576,10 @@ export const catalog: CatalogData = {
       "title": "Announcement 4",
       "description": "Announcement are temporary UI components used to communicate important information to users without interrupting their flow.",
       "category": "Announcement",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/announcement-4.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/announcement/announcement-4/announcement-4.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/announcement-4",
-      "registryUrl": "https://registry.watermelon.sh/r/announcement-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/announcement-4.json",
+      "previewUrl": "https://melonui.pages.dev/block/announcement-4",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/announcement-4.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9111,11 +8592,10 @@ export const catalog: CatalogData = {
       "title": "Announcement 5",
       "description": "Announcement are temporary UI components used to communicate important information to users without interrupting their flow.",
       "category": "Announcement",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/announcement-5.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/announcement/announcement-5/announcement-5.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/announcement-5",
-      "registryUrl": "https://registry.watermelon.sh/r/announcement-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/announcement-5.json",
+      "previewUrl": "https://melonui.pages.dev/block/announcement-5",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/announcement-5.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9128,11 +8608,10 @@ export const catalog: CatalogData = {
       "title": "Announcement 6",
       "description": "Announcement are temporary UI components used to communicate important information to users without interrupting their flow.",
       "category": "Announcement",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/announcement-6.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/announcement/announcement-6/announcement-6.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/announcement-6",
-      "registryUrl": "https://registry.watermelon.sh/r/announcement-6.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/announcement-6.json",
+      "previewUrl": "https://melonui.pages.dev/block/announcement-6",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/announcement-6.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9145,11 +8624,10 @@ export const catalog: CatalogData = {
       "title": "Announcement 7",
       "description": "Announcement are temporary UI components used to communicate important information to users without interrupting their flow.",
       "category": "Announcement",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/announcement-7.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/announcement/announcement-7/announcement-7.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/announcement-7",
-      "registryUrl": "https://registry.watermelon.sh/r/announcement-7.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/announcement-7.json",
+      "previewUrl": "https://melonui.pages.dev/block/announcement-7",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/announcement-7.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9162,11 +8640,10 @@ export const catalog: CatalogData = {
       "title": "Announcement 8",
       "description": "Announcement are temporary UI components used to communicate important information to users without interrupting their flow.",
       "category": "Announcement",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/announcement-8.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/announcement/announcement-8/announcement-8.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/announcement-8",
-      "registryUrl": "https://registry.watermelon.sh/r/announcement-8.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/announcement-8.json",
+      "previewUrl": "https://melonui.pages.dev/block/announcement-8",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/announcement-8.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9179,11 +8656,10 @@ export const catalog: CatalogData = {
       "title": "Announcement 9",
       "description": "Announcement are temporary UI components used to communicate important information to users without interrupting their flow.",
       "category": "Announcement",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/announcement-9.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/announcement/announcement-9/announcement-9.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/announcement-9",
-      "registryUrl": "https://registry.watermelon.sh/r/announcement-9.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/announcement-9.json",
+      "previewUrl": "https://melonui.pages.dev/block/announcement-9",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/announcement-9.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9196,11 +8672,10 @@ export const catalog: CatalogData = {
       "title": "auth 01",
       "description": "Authentication flows are secure UI components designed to verify user identity and manage access to protected areas of an application without disrupting the user experience.",
       "category": "auth",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/auth-01.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/auth/auth-01/auth-01.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/auth-01",
-      "registryUrl": "https://registry.watermelon.sh/r/auth-01.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/auth-01.json",
+      "previewUrl": "https://melonui.pages.dev/block/auth-01",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/auth-01.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9213,11 +8688,10 @@ export const catalog: CatalogData = {
       "title": "auth 02",
       "description": "Authentication flows are secure UI components designed to verify user identity and manage access to protected areas of an application without disrupting the user experience.",
       "category": "auth",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/auth-02.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/auth/auth-02/auth-02.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/auth-02",
-      "registryUrl": "https://registry.watermelon.sh/r/auth-02.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/auth-02.json",
+      "previewUrl": "https://melonui.pages.dev/block/auth-02",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/auth-02.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9230,11 +8704,10 @@ export const catalog: CatalogData = {
       "title": "auth 03",
       "description": "Authentication flows are secure UI components designed to verify user identity and manage access to protected areas of an application without disrupting the user experience.",
       "category": "auth",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/auth-03.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/auth/auth-03/auth-03.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/auth-03",
-      "registryUrl": "https://registry.watermelon.sh/r/auth-03.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/auth-03.json",
+      "previewUrl": "https://melonui.pages.dev/block/auth-03",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/auth-03.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9247,11 +8720,10 @@ export const catalog: CatalogData = {
       "title": "auth 04",
       "description": "Authentication flows are secure UI components designed to verify user identity and manage access to protected areas of an application without disrupting the user experience.",
       "category": "auth",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/auth-04.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/auth/auth-04/auth-04.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/auth-04",
-      "registryUrl": "https://registry.watermelon.sh/r/auth-04.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/auth-04.json",
+      "previewUrl": "https://melonui.pages.dev/block/auth-04",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/auth-04.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9264,11 +8736,10 @@ export const catalog: CatalogData = {
       "title": "auth 05",
       "description": "Authentication flows are secure UI components designed to verify user identity and manage access to protected areas of an application without disrupting the user experience.",
       "category": "auth",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/auth-05.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/auth/auth-05/auth-05.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/auth-05",
-      "registryUrl": "https://registry.watermelon.sh/r/auth-05.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/auth-05.json",
+      "previewUrl": "https://melonui.pages.dev/block/auth-05",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/auth-05.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9281,11 +8752,10 @@ export const catalog: CatalogData = {
       "title": "auth 06",
       "description": "Authentication flows are secure UI components designed to verify user identity and manage access to protected areas of an application without disrupting the user experience.",
       "category": "auth",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/auth-06.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/auth/auth-06/auth-06.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/auth-06",
-      "registryUrl": "https://registry.watermelon.sh/r/auth-06.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/auth-06.json",
+      "previewUrl": "https://melonui.pages.dev/block/auth-06",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/auth-06.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9298,11 +8768,10 @@ export const catalog: CatalogData = {
       "title": "auth 07",
       "description": "Authentication flows are secure UI components designed to verify user identity and manage access to protected areas of an application without disrupting the user experience.",
       "category": "auth",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/auth-07.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/auth/auth-07/auth-07.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/auth-07",
-      "registryUrl": "https://registry.watermelon.sh/r/auth-07.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/auth-07.json",
+      "previewUrl": "https://melonui.pages.dev/block/auth-07",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/auth-07.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9315,11 +8784,10 @@ export const catalog: CatalogData = {
       "title": "auth 08",
       "description": "Authentication flows are secure UI components designed to verify user identity and manage access to protected areas of an application without disrupting the user experience.",
       "category": "auth",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/auth-08.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/auth/auth-08/auth-08.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/auth-08",
-      "registryUrl": "https://registry.watermelon.sh/r/auth-08.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/auth-08.json",
+      "previewUrl": "https://melonui.pages.dev/block/auth-08",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/auth-08.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9332,11 +8800,10 @@ export const catalog: CatalogData = {
       "title": "auth 09",
       "description": "Authentication flows are secure UI components designed to verify user identity and manage access to protected areas of an application without disrupting the user experience.",
       "category": "auth",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/auth-09.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/auth/auth-09/auth-09.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/auth-09",
-      "registryUrl": "https://registry.watermelon.sh/r/auth-09.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/auth-09.json",
+      "previewUrl": "https://melonui.pages.dev/block/auth-09",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/auth-09.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9349,11 +8816,10 @@ export const catalog: CatalogData = {
       "title": "auth 10",
       "description": "Authentication flows are secure UI components designed to verify user identity and manage access to protected areas of an application without disrupting the user experience.",
       "category": "auth",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/auth-10.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/auth/auth-10/auth-10.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/auth-10",
-      "registryUrl": "https://registry.watermelon.sh/r/auth-10.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/auth-10.json",
+      "previewUrl": "https://melonui.pages.dev/block/auth-10",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/auth-10.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9366,11 +8832,10 @@ export const catalog: CatalogData = {
       "title": "auth 11",
       "description": "Authentication flows are secure UI components designed to verify user identity and manage access to protected areas of an application without disrupting the user experience.",
       "category": "auth",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/auth-11.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/auth/auth-11/auth-11.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/auth-11",
-      "registryUrl": "https://registry.watermelon.sh/r/auth-11.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/auth-11.json",
+      "previewUrl": "https://melonui.pages.dev/block/auth-11",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/auth-11.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9383,11 +8848,10 @@ export const catalog: CatalogData = {
       "title": "auth 12",
       "description": "Authentication flows are secure UI components designed to verify user identity and manage access to protected areas of an application without disrupting the user experience.",
       "category": "auth",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/auth-12.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/auth/auth-12/auth-12.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/auth-12",
-      "registryUrl": "https://registry.watermelon.sh/r/auth-12.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/auth-12.json",
+      "previewUrl": "https://melonui.pages.dev/block/auth-12",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/auth-12.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9400,11 +8864,10 @@ export const catalog: CatalogData = {
       "title": "auth 13",
       "description": "Authentication flows are secure UI components designed to verify user identity and manage access to protected areas of an application without disrupting the user experience.",
       "category": "auth",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/auth-13.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/auth/auth-13/auth-13.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/auth-13",
-      "registryUrl": "https://registry.watermelon.sh/r/auth-13.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/auth-13.json",
+      "previewUrl": "https://melonui.pages.dev/block/auth-13",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/auth-13.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9417,11 +8880,10 @@ export const catalog: CatalogData = {
       "title": "Bento 1",
       "description": "A bento grid layout section to showcase multiple features or items in a structured, engaging format.",
       "category": "Bento",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/bento-01.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/bento/bento-01/bento-01.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/bento-01",
-      "registryUrl": "https://registry.watermelon.sh/r/bento-01.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/bento-01.json",
+      "previewUrl": "https://melonui.pages.dev/block/bento-01",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/bento-01.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9434,11 +8896,10 @@ export const catalog: CatalogData = {
       "title": "Bento 2",
       "description": "A bento grid layout section to showcase multiple features or items in a structured, engaging format.",
       "category": "Bento",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/bento-02.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/bento/bento-02/bento-02.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/bento-02",
-      "registryUrl": "https://registry.watermelon.sh/r/bento-02.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/bento-02.json",
+      "previewUrl": "https://melonui.pages.dev/block/bento-02",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/bento-02.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9451,11 +8912,10 @@ export const catalog: CatalogData = {
       "title": "Blog 1",
       "description": "Blogs are content-driven UI sections used to share insights, updates, tutorials, and stories in a structured and engaging format.",
       "category": "Blog",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/blog-1.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/blog/blog-1/blog-1.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/blog-1",
-      "registryUrl": "https://registry.watermelon.sh/r/blog-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/blog-1.json",
+      "previewUrl": "https://melonui.pages.dev/block/blog-1",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/blog-1.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9468,11 +8928,10 @@ export const catalog: CatalogData = {
       "title": "Blog 2",
       "description": "Blogs are content-driven UI sections used to share insights, updates, tutorials, and stories in a structured and engaging format.",
       "category": "Blog",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/blog-2.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/blog/blog-2/blog-2.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/blog-2",
-      "registryUrl": "https://registry.watermelon.sh/r/blog-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/blog-2.json",
+      "previewUrl": "https://melonui.pages.dev/block/blog-2",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/blog-2.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9485,11 +8944,10 @@ export const catalog: CatalogData = {
       "title": "Blog 3",
       "description": "Blogs are content-driven UI sections used to share insights, updates, tutorials, and stories in a structured and engaging format.",
       "category": "Blog",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/blog-3.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/blog/blog-3/blog-3.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/blog-3",
-      "registryUrl": "https://registry.watermelon.sh/r/blog-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/blog-3.json",
+      "previewUrl": "https://melonui.pages.dev/block/blog-3",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/blog-3.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9502,11 +8960,10 @@ export const catalog: CatalogData = {
       "title": "Blog 4",
       "description": "Blogs are content-driven UI sections used to share insights, updates, tutorials, and stories in a structured and engaging format.",
       "category": "Blog",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/blog-4.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/blog/blog-4/blog-4.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/blog-4",
-      "registryUrl": "https://registry.watermelon.sh/r/blog-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/blog-4.json",
+      "previewUrl": "https://melonui.pages.dev/block/blog-4",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/blog-4.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9519,11 +8976,10 @@ export const catalog: CatalogData = {
       "title": "career 1",
       "description": "Careers sections are recruitment-focused UI pages designed to showcase open roles, company culture, and growth opportunities in a clear and approachable way.",
       "category": "Career",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/career-1.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/career/career-1/career-1.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/career-1",
-      "registryUrl": "https://registry.watermelon.sh/r/career-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/career-1.json",
+      "previewUrl": "https://melonui.pages.dev/block/career-1",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/career-1.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9536,11 +8992,10 @@ export const catalog: CatalogData = {
       "title": "career 2",
       "description": "Careers sections are recruitment-focused UI pages designed to showcase open roles, company culture, and growth opportunities in a clear and approachable way.",
       "category": "Career",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/career-2.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/career/career-2/career-2.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/career-2",
-      "registryUrl": "https://registry.watermelon.sh/r/career-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/career-2.json",
+      "previewUrl": "https://melonui.pages.dev/block/career-2",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/career-2.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9553,11 +9008,10 @@ export const catalog: CatalogData = {
       "title": "career 3",
       "description": "Careers sections are recruitment-focused UI pages designed to showcase open roles, company culture, and growth opportunities in a clear and approachable way.",
       "category": "Career",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/career-3.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/career/career-3/career-3.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/career-3",
-      "registryUrl": "https://registry.watermelon.sh/r/career-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/career-3.json",
+      "previewUrl": "https://melonui.pages.dev/block/career-3",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/career-3.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9570,11 +9024,10 @@ export const catalog: CatalogData = {
       "title": "career 4",
       "description": "Careers sections are recruitment-focused UI pages designed to showcase open roles, company culture, and growth opportunities in a clear and approachable way.",
       "category": "Career",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/career-4.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/career/career-4/career-4.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/career-4",
-      "registryUrl": "https://registry.watermelon.sh/r/career-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/career-4.json",
+      "previewUrl": "https://melonui.pages.dev/block/career-4",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/career-4.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9587,11 +9040,10 @@ export const catalog: CatalogData = {
       "title": "contact 1",
       "description": "Contact sections are communication-focused UI components designed to help users quickly reach out with questions, feedback, or support requests.",
       "category": "contact",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/contact-1.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/contact/contact-1/contact-1.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/contact-1",
-      "registryUrl": "https://registry.watermelon.sh/r/contact-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/contact-1.json",
+      "previewUrl": "https://melonui.pages.dev/block/contact-1",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/contact-1.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9604,11 +9056,10 @@ export const catalog: CatalogData = {
       "title": "contact 2",
       "description": "Contact sections are communication-focused UI components designed to help users quickly reach out with questions, feedback, or support requests.",
       "category": "contact",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/contact-2.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/contact/contact-2/contact-2.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/contact-2",
-      "registryUrl": "https://registry.watermelon.sh/r/contact-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/contact-2.json",
+      "previewUrl": "https://melonui.pages.dev/block/contact-2",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/contact-2.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9621,11 +9072,10 @@ export const catalog: CatalogData = {
       "title": "contact 3",
       "description": "Contact sections are communication-focused UI components designed to help users quickly reach out with questions, feedback, or support requests.",
       "category": "contact",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/contact-3.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/contact/contact-3/contact-3.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/contact-3",
-      "registryUrl": "https://registry.watermelon.sh/r/contact-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/contact-3.json",
+      "previewUrl": "https://melonui.pages.dev/block/contact-3",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/contact-3.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9638,11 +9088,10 @@ export const catalog: CatalogData = {
       "title": "contact 4",
       "description": "Contact sections are communication-focused UI components designed to help users quickly reach out with questions, feedback, or support requests.",
       "category": "contact",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/contact-4.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/contact/contact-4/contact-4.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/contact-4",
-      "registryUrl": "https://registry.watermelon.sh/r/contact-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/contact-4.json",
+      "previewUrl": "https://melonui.pages.dev/block/contact-4",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/contact-4.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9655,11 +9104,10 @@ export const catalog: CatalogData = {
       "title": "contact 5",
       "description": "Contact sections are communication-focused UI components designed to help users quickly reach out with questions, feedback, or support requests.",
       "category": "contact",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/contact-5.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/contact/contact-5/contact-5.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/contact-5",
-      "registryUrl": "https://registry.watermelon.sh/r/contact-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/contact-5.json",
+      "previewUrl": "https://melonui.pages.dev/block/contact-5",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/contact-5.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9672,11 +9120,10 @@ export const catalog: CatalogData = {
       "title": "contact 6",
       "description": "Contact sections are communication-focused UI components designed to help users quickly reach out with questions, feedback, or support requests.",
       "category": "contact",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/contact-6.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/contact/contact-6/contact-6.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/contact-6",
-      "registryUrl": "https://registry.watermelon.sh/r/contact-6.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/contact-6.json",
+      "previewUrl": "https://melonui.pages.dev/block/contact-6",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/contact-6.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9689,11 +9136,10 @@ export const catalog: CatalogData = {
       "title": "contact 7",
       "description": "Contact sections are communication-focused UI components designed to help users quickly reach out with questions, feedback, or support requests.",
       "category": "contact",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/contact-7.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/contact/contact-7/contact-7.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/contact-7",
-      "registryUrl": "https://registry.watermelon.sh/r/contact-7.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/contact-7.json",
+      "previewUrl": "https://melonui.pages.dev/block/contact-7",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/contact-7.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9706,11 +9152,10 @@ export const catalog: CatalogData = {
       "title": "cta 1",
       "description": "Call-to-action sections are conversion-focused UI components designed to guide users toward a specific action, such as signing up, starting a trial, or making a purchase.",
       "category": "CTA",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/cta-1.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/cta/cta-1/cta-1.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/cta-1",
-      "registryUrl": "https://registry.watermelon.sh/r/cta-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/cta-1.json",
+      "previewUrl": "https://melonui.pages.dev/block/cta-1",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/cta-1.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9723,11 +9168,10 @@ export const catalog: CatalogData = {
       "title": "cta 2",
       "description": "Call-to-action sections are conversion-focused UI components designed to guide users toward a specific action, such as signing up, starting a trial, or making a purchase.",
       "category": "CTA",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/cta-2.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/cta/cta-2/cta-2.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/cta-2",
-      "registryUrl": "https://registry.watermelon.sh/r/cta-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/cta-2.json",
+      "previewUrl": "https://melonui.pages.dev/block/cta-2",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/cta-2.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9740,11 +9184,10 @@ export const catalog: CatalogData = {
       "title": "cta 3",
       "description": "Call-to-action sections are conversion-focused UI components designed to guide users toward a specific action, such as signing up, starting a trial, or making a purchase.",
       "category": "CTA",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/cta-3.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/cta/cta-3/cta-3.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/cta-3",
-      "registryUrl": "https://registry.watermelon.sh/r/cta-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/cta-3.json",
+      "previewUrl": "https://melonui.pages.dev/block/cta-3",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/cta-3.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9757,11 +9200,10 @@ export const catalog: CatalogData = {
       "title": "cta 4",
       "description": "Call-to-action sections are conversion-focused UI components designed to guide users toward a specific action, such as signing up, starting a trial, or making a purchase.",
       "category": "CTA",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/cta-4.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/cta/cta-4/cta-4.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/cta-4",
-      "registryUrl": "https://registry.watermelon.sh/r/cta-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/cta-4.json",
+      "previewUrl": "https://melonui.pages.dev/block/cta-4",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/cta-4.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9774,11 +9216,10 @@ export const catalog: CatalogData = {
       "title": "cta 5",
       "description": "Call-to-action sections are conversion-focused UI components designed to guide users toward a specific action, such as signing up, starting a trial, or making a purchase.",
       "category": "CTA",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/cta-5.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/cta/cta-5/cta-5.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/cta-5",
-      "registryUrl": "https://registry.watermelon.sh/r/cta-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/cta-5.json",
+      "previewUrl": "https://melonui.pages.dev/block/cta-5",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/cta-5.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9791,11 +9232,10 @@ export const catalog: CatalogData = {
       "title": "error 1",
       "description": "Error pages are feedback-oriented UI screens designed to inform users when something goes wrong while helping them recover smoothly.",
       "category": "Error",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/error-1.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/error/error-1/error-1.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/error-1",
-      "registryUrl": "https://registry.watermelon.sh/r/error-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/error-1.json",
+      "previewUrl": "https://melonui.pages.dev/block/error-1",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/error-1.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9808,11 +9248,10 @@ export const catalog: CatalogData = {
       "title": "error 2",
       "description": "Error pages are feedback-oriented UI screens designed to inform users when something goes wrong while helping them recover smoothly.",
       "category": "Error",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/error-2.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/error/error-2/error-2.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/error-2",
-      "registryUrl": "https://registry.watermelon.sh/r/error-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/error-2.json",
+      "previewUrl": "https://melonui.pages.dev/block/error-2",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/error-2.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9825,11 +9264,10 @@ export const catalog: CatalogData = {
       "title": "error 3",
       "description": "Error pages are feedback-oriented UI screens designed to inform users when something goes wrong while helping them recover smoothly.",
       "category": "Error",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/error-3.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/error/error-3/error-3.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/error-3",
-      "registryUrl": "https://registry.watermelon.sh/r/error-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/error-3.json",
+      "previewUrl": "https://melonui.pages.dev/block/error-3",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/error-3.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9842,11 +9280,10 @@ export const catalog: CatalogData = {
       "title": "error 4",
       "description": "Error pages are feedback-oriented UI screens designed to inform users when something goes wrong while helping them recover smoothly.",
       "category": "Error",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/error-4.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/error/error-4/error-4.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/error-4",
-      "registryUrl": "https://registry.watermelon.sh/r/error-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/error-4.json",
+      "previewUrl": "https://melonui.pages.dev/block/error-4",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/error-4.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9859,11 +9296,10 @@ export const catalog: CatalogData = {
       "title": "error 5",
       "description": "Error pages are feedback-oriented UI screens designed to inform users when something goes wrong while helping them recover smoothly.",
       "category": "Error",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/error-5.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/error/error-5/error-5.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/error-5",
-      "registryUrl": "https://registry.watermelon.sh/r/error-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/error-5.json",
+      "previewUrl": "https://melonui.pages.dev/block/error-5",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/error-5.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9876,11 +9312,10 @@ export const catalog: CatalogData = {
       "title": "error 6",
       "description": "Error pages are feedback-oriented UI screens designed to inform users when something goes wrong while helping them recover smoothly.",
       "category": "Error",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/error-6.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/error/error-6/error-6.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/error-6",
-      "registryUrl": "https://registry.watermelon.sh/r/error-6.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/error-6.json",
+      "previewUrl": "https://melonui.pages.dev/block/error-6",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/error-6.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9893,11 +9328,10 @@ export const catalog: CatalogData = {
       "title": "error 7",
       "description": "Error pages are feedback-oriented UI screens designed to inform users when something goes wrong while helping them recover smoothly.",
       "category": "Error",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/error-7.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/error/error-7/error-7.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/error-7",
-      "registryUrl": "https://registry.watermelon.sh/r/error-7.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/error-7.json",
+      "previewUrl": "https://melonui.pages.dev/block/error-7",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/error-7.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9910,11 +9344,10 @@ export const catalog: CatalogData = {
       "title": "faq 1",
       "description": "Frequently Asked Questions sections are content-focused UI components designed to answer common user questions in a clear and organized way.",
       "category": "FAQ",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/faq-1.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/faq/faq-1/faq-1.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/faq-1",
-      "registryUrl": "https://registry.watermelon.sh/r/faq-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/faq-1.json",
+      "previewUrl": "https://melonui.pages.dev/block/faq-1",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/faq-1.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9927,11 +9360,10 @@ export const catalog: CatalogData = {
       "title": "faq 2",
       "description": "Frequently Asked Questions sections are content-focused UI components designed to answer common user questions in a clear and organized way.",
       "category": "FAQ",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/faq-2.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/faq/faq-2/faq-2.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/faq-2",
-      "registryUrl": "https://registry.watermelon.sh/r/faq-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/faq-2.json",
+      "previewUrl": "https://melonui.pages.dev/block/faq-2",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/faq-2.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9944,11 +9376,10 @@ export const catalog: CatalogData = {
       "title": "faq 3",
       "description": "Frequently Asked Questions sections are content-focused UI components designed to answer common user questions in a clear and organized way.",
       "category": "FAQ",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/faq-3.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/faq/faq-3/faq-3.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/faq-3",
-      "registryUrl": "https://registry.watermelon.sh/r/faq-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/faq-3.json",
+      "previewUrl": "https://melonui.pages.dev/block/faq-3",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/faq-3.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9961,11 +9392,10 @@ export const catalog: CatalogData = {
       "title": "faq 4",
       "description": "Frequently Asked Questions sections are content-focused UI components designed to answer common user questions in a clear and organized way.",
       "category": "FAQ",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/faq-4.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/faq/faq-4/faq-4.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/faq-4",
-      "registryUrl": "https://registry.watermelon.sh/r/faq-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/faq-4.json",
+      "previewUrl": "https://melonui.pages.dev/block/faq-4",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/faq-4.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9978,11 +9408,10 @@ export const catalog: CatalogData = {
       "title": "faq 5",
       "description": "Frequently Asked Questions sections are content-focused UI components designed to answer common user questions in a clear and organized way.",
       "category": "FAQ",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/faq-5.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/faq/faq-5/faq-5.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/faq-5",
-      "registryUrl": "https://registry.watermelon.sh/r/faq-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/faq-5.json",
+      "previewUrl": "https://melonui.pages.dev/block/faq-5",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/faq-5.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -9995,11 +9424,10 @@ export const catalog: CatalogData = {
       "title": "FAQ 6",
       "description": "A modern, two-column FAQ section with a grid-like dashed border aesthetic and numbered accordion items.",
       "category": "FAQ",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/faq-6.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/faq/faq-6/faq-6.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/faq-6",
-      "registryUrl": "https://registry.watermelon.sh/r/faq-6.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/faq-6.json",
+      "previewUrl": "https://melonui.pages.dev/block/faq-6",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/faq-6.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -10012,11 +9440,10 @@ export const catalog: CatalogData = {
       "title": "Feature 1",
       "description": "Features sections are content-focused UI components designed to highlight key features and benefits of a product or service.",
       "category": "Feature",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/features-1.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/feature/feature-1/feature-1.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/feature-1",
-      "registryUrl": "https://registry.watermelon.sh/r/feature-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/feature-1.json",
+      "previewUrl": "https://melonui.pages.dev/block/feature-1",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/feature-1.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -10029,11 +9456,10 @@ export const catalog: CatalogData = {
       "title": "Feature 2",
       "description": "Features sections are content-focused UI components designed to highlight key features and benefits of a product or service.",
       "category": "Feature",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/features-2.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/feature/feature-2/feature-2.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/feature-2",
-      "registryUrl": "https://registry.watermelon.sh/r/feature-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/feature-2.json",
+      "previewUrl": "https://melonui.pages.dev/block/feature-2",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/feature-2.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -10046,11 +9472,10 @@ export const catalog: CatalogData = {
       "title": "Feature 3",
       "description": "Features sections are content-focused UI components designed to highlight key features and benefits of a product or service.",
       "category": "Feature",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/features-3.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/feature/feature-3/feature-3.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/feature-3",
-      "registryUrl": "https://registry.watermelon.sh/r/feature-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/feature-3.json",
+      "previewUrl": "https://melonui.pages.dev/block/feature-3",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/feature-3.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -10063,11 +9488,10 @@ export const catalog: CatalogData = {
       "title": "Feature 4",
       "description": "Features sections are content-focused UI components designed to highlight key features and benefits of a product or service.",
       "category": "Feature",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/features-4.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/feature/feature-4/feature-5.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/feature-4",
-      "registryUrl": "https://registry.watermelon.sh/r/feature-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/feature-4.json",
+      "previewUrl": "https://melonui.pages.dev/block/feature-4",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/feature-4.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -10080,11 +9504,10 @@ export const catalog: CatalogData = {
       "title": "Feature 5",
       "description": "Features sections are content-focused UI components designed to highlight key features and benefits of a product or service.",
       "category": "Feature",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/features-5.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/feature/feature-5/feature-5.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/feature-5",
-      "registryUrl": "https://registry.watermelon.sh/r/feature-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/feature-5.json",
+      "previewUrl": "https://melonui.pages.dev/block/feature-5",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/feature-5.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -10097,11 +9520,10 @@ export const catalog: CatalogData = {
       "title": "file-upload 1",
       "description": "File upload sections are form-oriented UI components designed to help users upload files securely and efficiently.",
       "category": "file-upload",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/file-upload-1.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/file-upload/file-upload-1/file-upload-1.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/file-upload-1",
-      "registryUrl": "https://registry.watermelon.sh/r/file-upload-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/file-upload-1.json",
+      "previewUrl": "https://melonui.pages.dev/block/file-upload-1",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/file-upload-1.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -10114,11 +9536,10 @@ export const catalog: CatalogData = {
       "title": "file-upload 2",
       "description": "File upload sections are form-oriented UI components designed to help users upload files securely and efficiently.",
       "category": "file-upload",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/file-upload-2.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/file-upload/file-upload-2/file-upload-2.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/file-upload-2",
-      "registryUrl": "https://registry.watermelon.sh/r/file-upload-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/file-upload-2.json",
+      "previewUrl": "https://melonui.pages.dev/block/file-upload-2",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/file-upload-2.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -10131,11 +9552,10 @@ export const catalog: CatalogData = {
       "title": "file-upload 3",
       "description": "File upload sections are form-oriented UI components designed to help users upload files securely and efficiently.",
       "category": "file-upload",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/file-upload-3.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/file-upload/file-upload-3/file-upload-3.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/file-upload-3",
-      "registryUrl": "https://registry.watermelon.sh/r/file-upload-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/file-upload-3.json",
+      "previewUrl": "https://melonui.pages.dev/block/file-upload-3",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/file-upload-3.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -10148,11 +9568,10 @@ export const catalog: CatalogData = {
       "title": "file-upload 4",
       "description": "File upload sections are form-oriented UI components designed to help users upload files securely and efficiently.",
       "category": "file-upload",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/file-upload-4.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/file-upload/file-upload-4/file-upload-4.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/file-upload-4",
-      "registryUrl": "https://registry.watermelon.sh/r/file-upload-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/file-upload-4.json",
+      "previewUrl": "https://melonui.pages.dev/block/file-upload-4",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/file-upload-4.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -10165,11 +9584,10 @@ export const catalog: CatalogData = {
       "title": "file-upload 5",
       "description": "File upload sections are form-oriented UI components designed to help users upload files securely and efficiently.",
       "category": "file-upload",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/file-upload-5.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/file-upload/file-upload-5/file-upload-5.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/file-upload-5",
-      "registryUrl": "https://registry.watermelon.sh/r/file-upload-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/file-upload-5.json",
+      "previewUrl": "https://melonui.pages.dev/block/file-upload-5",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/file-upload-5.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -10182,11 +9600,10 @@ export const catalog: CatalogData = {
       "title": "Footer 1",
       "description": "Footers are foundational UI components that anchor a website or application by providing consistent navigation, contact information, and legal links across every page.",
       "category": "footer",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/footer-1.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/footer/footer-1/footer-1.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/footer-1",
-      "registryUrl": "https://registry.watermelon.sh/r/footer-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/footer-1.json",
+      "previewUrl": "https://melonui.pages.dev/block/footer-1",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/footer-1.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -10199,11 +9616,10 @@ export const catalog: CatalogData = {
       "title": "Footer 10",
       "description": "Footers are foundational UI components that anchor a website or application by providing consistent navigation, contact information, and legal links across every page.",
       "category": "footer",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/footer-10.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/footer/footer-10/footer-10.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/footer-10",
-      "registryUrl": "https://registry.watermelon.sh/r/footer-10.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/footer-10.json",
+      "previewUrl": "https://melonui.pages.dev/block/footer-10",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/footer-10.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -10216,11 +9632,10 @@ export const catalog: CatalogData = {
       "title": "Footer 11",
       "description": "Footers are foundational UI components that anchor a website or application by providing consistent navigation, contact information, and legal links across every page.",
       "category": "footer",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/footer-11.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/footer/footer-11/footer-10.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/footer-11",
-      "registryUrl": "https://registry.watermelon.sh/r/footer-11.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/footer-11.json",
+      "previewUrl": "https://melonui.pages.dev/block/footer-11",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/footer-11.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -10233,11 +9648,10 @@ export const catalog: CatalogData = {
       "title": "Footer 12",
       "description": "A dark editorial footer with newsletter capture, compact link columns, oversized brand lockup, social links, theme control, and language selector.",
       "category": "footer",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/footer-12.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/footer/footer-12/footer-12.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/footer-12",
-      "registryUrl": "https://registry.watermelon.sh/r/footer-12.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/footer-12.json",
+      "previewUrl": "https://melonui.pages.dev/block/footer-12",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/footer-12.json",
       "dependencies": [
         "motion/react",
         "react-icons"
@@ -10249,11 +9663,10 @@ export const catalog: CatalogData = {
       "title": "Footer 13",
       "description": "A dark footer with a cinematic wide landscape image, clean column navigation, and newsletter capture form.",
       "category": "footer",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/footer-13.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/footer/footer-13/footer-13.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/footer-13",
-      "registryUrl": "https://registry.watermelon.sh/r/footer-13.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/footer-13.json",
+      "previewUrl": "https://melonui.pages.dev/block/footer-13",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/footer-13.json",
       "dependencies": [
         "motion/react",
         "react-icons"
@@ -10265,11 +9678,10 @@ export const catalog: CatalogData = {
       "title": "Footer 14",
       "description": "A light footer with clean column navigation, contact form, system status bar, and a bold blue brand hero section with oversized typography.",
       "category": "footer",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/footer-14.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/footer/footer-14/footer-14.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/footer-14",
-      "registryUrl": "https://registry.watermelon.sh/r/footer-14.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/footer-14.json",
+      "previewUrl": "https://melonui.pages.dev/block/footer-14",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/footer-14.json",
       "dependencies": [
         "motion/react",
         "react-icons"
@@ -10281,11 +9693,10 @@ export const catalog: CatalogData = {
       "title": "Footer 15",
       "description": "A dark warm-toned footer with star logo, brand description, pill CTA button, four navigation columns, and oversized outlined brand typography bleeding off the bottom edge.",
       "category": "footer",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/footer-15.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/footer/footer-15/footer-15.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/footer-15",
-      "registryUrl": "https://registry.watermelon.sh/r/footer-15.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/footer-15.json",
+      "previewUrl": "https://melonui.pages.dev/block/footer-15",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/footer-15.json",
       "dependencies": [
         "motion/react",
         "react-icons"
@@ -10297,11 +9708,10 @@ export const catalog: CatalogData = {
       "title": "Footer 16",
       "description": "A cinematic dark agency footer with oversized muted brand typography, fabric-like background imagery, compact navigation columns, social links, and staggered viewport animations.",
       "category": "footer",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/footer-16.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/footer/footer-16/footer-16.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/footer-16",
-      "registryUrl": "https://registry.watermelon.sh/r/footer-16.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/footer-16.json",
+      "previewUrl": "https://melonui.pages.dev/block/footer-16",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/footer-16.json",
       "dependencies": [
         "motion/react",
         "react-icons"
@@ -10313,11 +9723,10 @@ export const catalog: CatalogData = {
       "title": "Footer 17",
       "description": "A cinematic dark agency footer with oversized muted brand typography, fabric-like background imagery, compact navigation columns, social links, and staggered viewport animations.",
       "category": "footer",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/footer-17.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/footer/footer-17/footer-17.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/footer-17",
-      "registryUrl": "https://registry.watermelon.sh/r/footer-17.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/footer-17.json",
+      "previewUrl": "https://melonui.pages.dev/block/footer-17",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/footer-17.json",
       "dependencies": [
         "motion/react",
         "react-icons"
@@ -10329,11 +9738,10 @@ export const catalog: CatalogData = {
       "title": "Footer 18",
       "description": "A cinematic dark agency footer with oversized muted brand typography, fabric-like background imagery, compact navigation columns, social links, and staggered viewport animations.",
       "category": "footer",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/footer-18.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/footer/footer-18/footer-18.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/footer-18",
-      "registryUrl": "https://registry.watermelon.sh/r/footer-18.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/footer-18.json",
+      "previewUrl": "https://melonui.pages.dev/block/footer-18",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/footer-18.json",
       "dependencies": [
         "motion/react",
         "react-icons"
@@ -10345,11 +9753,10 @@ export const catalog: CatalogData = {
       "title": "Footer 19",
       "description": "A cinematic dark agency footer with oversized muted brand typography, fabric-like background imagery, compact navigation columns, social links, and staggered viewport animations.",
       "category": "footer",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/footer-19.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/footer/footer-19/footer-19.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/footer-19",
-      "registryUrl": "https://registry.watermelon.sh/r/footer-19.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/footer-19.json",
+      "previewUrl": "https://melonui.pages.dev/block/footer-19",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/footer-19.json",
       "dependencies": [
         "motion/react",
         "react-icons"
@@ -10361,11 +9768,10 @@ export const catalog: CatalogData = {
       "title": "Footer 2",
       "description": "Footers are foundational UI components that anchor a website or application by providing consistent navigation, contact information, and legal links across every page.",
       "category": "footer",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/footer-2.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/footer/footer-2/footer-2.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/footer-2",
-      "registryUrl": "https://registry.watermelon.sh/r/footer-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/footer-2.json",
+      "previewUrl": "https://melonui.pages.dev/block/footer-2",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/footer-2.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -10378,11 +9784,10 @@ export const catalog: CatalogData = {
       "title": "Footer 20",
       "description": "A cinematic dark agency footer with oversized muted brand typography, fabric-like background imagery, compact navigation columns, social links, and staggered viewport animations.",
       "category": "footer",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/footer-20.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/footer/footer-20/footer-20.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/footer-20",
-      "registryUrl": "https://registry.watermelon.sh/r/footer-20.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/footer-20.json",
+      "previewUrl": "https://melonui.pages.dev/block/footer-20",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/footer-20.json",
       "dependencies": [
         "motion/react",
         "react-icons"
@@ -10394,11 +9799,10 @@ export const catalog: CatalogData = {
       "title": "Footer 21",
       "description": "A cinematic dark agency footer with oversized muted brand typography, fabric-like background imagery, compact navigation columns, social links, and staggered viewport animations.",
       "category": "footer",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/footer-21.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/footer/footer-21/footer-21.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/footer-21",
-      "registryUrl": "https://registry.watermelon.sh/r/footer-21.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/footer-21.json",
+      "previewUrl": "https://melonui.pages.dev/block/footer-21",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/footer-21.json",
       "dependencies": [
         "motion/react",
         "react-icons"
@@ -10410,11 +9814,10 @@ export const catalog: CatalogData = {
       "title": "Footer 22",
       "description": "A cinematic dark agency footer with oversized muted brand typography, fabric-like background imagery, compact navigation columns, social links, and staggered viewport animations.",
       "category": "footer",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/footer-22.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/footer/footer-22/footer-22.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/footer-22",
-      "registryUrl": "https://registry.watermelon.sh/r/footer-22.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/footer-22.json",
+      "previewUrl": "https://melonui.pages.dev/block/footer-22",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/footer-22.json",
       "dependencies": [
         "motion/react",
         "react-icons"
@@ -10426,11 +9829,10 @@ export const catalog: CatalogData = {
       "title": "Footer 23",
       "description": "A massive, content-rich footer featuring a top CTA area, a full-bleed panoramic image, a clean navigation grid with an email capture form, and an enormous, screen-spanning wordmark at the bottom, complemented by utility icons and language selectors.",
       "category": "footer",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/footer-23.avif",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/footer/footer-23/footer-23.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/footer-23",
-      "registryUrl": "https://registry.watermelon.sh/r/footer-23.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/footer-23.json",
+      "previewUrl": "https://melonui.pages.dev/block/footer-23",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/footer-23.json",
       "dependencies": [
         "lucide-react",
         "motion"
@@ -10442,11 +9844,10 @@ export const catalog: CatalogData = {
       "title": "Footer 24",
       "description": "Footers are foundational UI components that anchor a website or application by providing consistent navigation, contact information, and legal links across every page.",
       "category": "footer",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/footer-24.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/footer/footer-24/footer-24.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/footer-24",
-      "registryUrl": "https://registry.watermelon.sh/r/footer-24.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/footer-24.json",
+      "previewUrl": "https://melonui.pages.dev/block/footer-24",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/footer-24.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -10459,11 +9860,10 @@ export const catalog: CatalogData = {
       "title": "Footer 25",
       "description": "Footers are foundational UI components that anchor a website or application by providing consistent navigation, contact information, and legal links across every page.",
       "category": "footer",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/footer-25.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/footer/footer-25/footer-25.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/footer-25",
-      "registryUrl": "https://registry.watermelon.sh/r/footer-25.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/footer-25.json",
+      "previewUrl": "https://melonui.pages.dev/block/footer-25",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/footer-25.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -10476,11 +9876,10 @@ export const catalog: CatalogData = {
       "title": "Footer 26",
       "description": "Footers are foundational UI components that anchor a website or application by providing consistent navigation, contact information, and legal links across every page.",
       "category": "footer",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/footer-26.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/footer/footer-26/footer-26.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/footer-26",
-      "registryUrl": "https://registry.watermelon.sh/r/footer-26.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/footer-26.json",
+      "previewUrl": "https://melonui.pages.dev/block/footer-26",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/footer-26.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -10493,11 +9892,10 @@ export const catalog: CatalogData = {
       "title": "Footer 27",
       "description": "Footers are foundational UI components that anchor a website or application by providing consistent navigation, contact information, and legal links across every page.",
       "category": "footer",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/footer-27.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/footer/footer-27/footer-27.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/footer-27",
-      "registryUrl": "https://registry.watermelon.sh/r/footer-27.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/footer-27.json",
+      "previewUrl": "https://melonui.pages.dev/block/footer-27",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/footer-27.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -10510,11 +9908,10 @@ export const catalog: CatalogData = {
       "title": "Footer 28",
       "description": "Footers are foundational UI components that anchor a website or application by providing consistent navigation, contact information, and legal links across every page.",
       "category": "footer",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/footer-28.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/footer/footer-28/footer-28.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/footer-28",
-      "registryUrl": "https://registry.watermelon.sh/r/footer-28.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/footer-28.json",
+      "previewUrl": "https://melonui.pages.dev/block/footer-28",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/footer-28.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -10529,7 +9926,7 @@ export const catalog: CatalogData = {
       "category": "footer",
       "image": "",
       "path": "src/data/contents/blocks/footer/footer-29/footer-29.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/footer-29",
+      "previewUrl": "https://melonui.pages.dev/block/footer-29",
       "dependencies": [
         "framer-motion",
         "lucide-react"
@@ -10541,11 +9938,10 @@ export const catalog: CatalogData = {
       "title": "Footer 3",
       "description": "Footers are foundational UI components that anchor a website or application by providing consistent navigation, contact information, and legal links across every page.",
       "category": "footer",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/footer-3.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/footer/footer-3/footer-3.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/footer-3",
-      "registryUrl": "https://registry.watermelon.sh/r/footer-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/footer-3.json",
+      "previewUrl": "https://melonui.pages.dev/block/footer-3",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/footer-3.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -10560,7 +9956,7 @@ export const catalog: CatalogData = {
       "category": "footer",
       "image": "",
       "path": "src/data/contents/blocks/footer/footer-30/footer-30.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/footer-30",
+      "previewUrl": "https://melonui.pages.dev/block/footer-30",
       "dependencies": [
         "framer-motion",
         "lucide-react"
@@ -10574,7 +9970,7 @@ export const catalog: CatalogData = {
       "category": "footer",
       "image": "",
       "path": "src/data/contents/blocks/footer/footer-31/footer-31.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/footer-31",
+      "previewUrl": "https://melonui.pages.dev/block/footer-31",
       "dependencies": [
         "framer-motion",
         "lucide-react"
@@ -10586,11 +9982,10 @@ export const catalog: CatalogData = {
       "title": "Footer 4",
       "description": "Footers are foundational UI components that anchor a website or application by providing consistent navigation, contact information, and legal links across every page.",
       "category": "footer",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/footer-4.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/footer/footer-4/footer-4.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/footer-4",
-      "registryUrl": "https://registry.watermelon.sh/r/footer-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/footer-4.json",
+      "previewUrl": "https://melonui.pages.dev/block/footer-4",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/footer-4.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -10603,11 +9998,10 @@ export const catalog: CatalogData = {
       "title": "Footer 5",
       "description": "Footers are foundational UI components that anchor a website or application by providing consistent navigation, contact information, and legal links across every page.",
       "category": "footer",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/footer-5.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/footer/footer-5/footer-5.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/footer-5",
-      "registryUrl": "https://registry.watermelon.sh/r/footer-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/footer-5.json",
+      "previewUrl": "https://melonui.pages.dev/block/footer-5",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/footer-5.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -10620,11 +10014,10 @@ export const catalog: CatalogData = {
       "title": "Footer 6",
       "description": "Footers are foundational UI components that anchor a website or application by providing consistent navigation, contact information, and legal links across every page.",
       "category": "footer",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/footer-6.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/footer/footer-6/footer-6.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/footer-6",
-      "registryUrl": "https://registry.watermelon.sh/r/footer-6.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/footer-6.json",
+      "previewUrl": "https://melonui.pages.dev/block/footer-6",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/footer-6.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -10637,11 +10030,10 @@ export const catalog: CatalogData = {
       "title": "Footer 7",
       "description": "Footers are foundational UI components that anchor a website or application by providing consistent navigation, contact information, and legal links across every page.",
       "category": "footer",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/footer-7.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/footer/footer-7/footer-7.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/footer-7",
-      "registryUrl": "https://registry.watermelon.sh/r/footer-7.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/footer-7.json",
+      "previewUrl": "https://melonui.pages.dev/block/footer-7",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/footer-7.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -10654,11 +10046,10 @@ export const catalog: CatalogData = {
       "title": "Footer 8",
       "description": "Footers are foundational UI components that anchor a website or application by providing consistent navigation, contact information, and legal links across every page.",
       "category": "footer",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/footer-8.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/footer/footer-8/footer-8.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/footer-8",
-      "registryUrl": "https://registry.watermelon.sh/r/footer-8.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/footer-8.json",
+      "previewUrl": "https://melonui.pages.dev/block/footer-8",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/footer-8.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -10671,11 +10062,10 @@ export const catalog: CatalogData = {
       "title": "Footer 9",
       "description": "Footers are foundational UI components that anchor a website or application by providing consistent navigation, contact information, and legal links across every page.",
       "category": "footer",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/footer-9.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/footer/footer-9/footer-9.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/footer-9",
-      "registryUrl": "https://registry.watermelon.sh/r/footer-9.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/footer-9.json",
+      "previewUrl": "https://melonui.pages.dev/block/footer-9",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/footer-9.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -10688,11 +10078,10 @@ export const catalog: CatalogData = {
       "title": "hero 1",
       "description": "Widgets are modular, reusable UI components that encapsulate specific functionalities, data visualizations, or interactive elements to enhance user experience.",
       "category": "hero",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/hero-1.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/hero/hero-1/hero-1.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/hero-1",
-      "registryUrl": "https://registry.watermelon.sh/r/hero-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/hero-1.json",
+      "previewUrl": "https://melonui.pages.dev/block/hero-1",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/hero-1.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -10705,11 +10094,10 @@ export const catalog: CatalogData = {
       "title": "hero 10",
       "description": "A serene mountain therapy hero with editorial serif typography, compact navigation, soft glass badges, and smooth staggered viewport motion.",
       "category": "hero",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/hero-10.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/hero/hero-10/hero-10.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/hero-10",
-      "registryUrl": "https://registry.watermelon.sh/r/hero-10.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/hero-10.json",
+      "previewUrl": "https://melonui.pages.dev/block/hero-10",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/hero-10.json",
       "dependencies": [
         "motion/react",
         "react-icons"
@@ -10721,11 +10109,10 @@ export const catalog: CatalogData = {
       "title": "hero 11",
       "description": "A warm heritage-commerce hero with serif typography, deep teal navigation and buttons, painterly garden imagery, and polished staggered viewport animation.",
       "category": "hero",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/hero-11.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/hero/hero-11/hero-11.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/hero-11",
-      "registryUrl": "https://registry.watermelon.sh/r/hero-11.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/hero-11.json",
+      "previewUrl": "https://melonui.pages.dev/block/hero-11",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/hero-11.json",
       "dependencies": [
         "motion/react",
         "react-icons"
@@ -10737,11 +10124,10 @@ export const catalog: CatalogData = {
       "title": "hero 12",
       "description": "Widgets are modular, reusable UI components that encapsulate specific functionalities, data visualizations, or interactive elements to enhance user experience.",
       "category": "hero",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/hero-12.avif",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/hero/hero-12/hero-12.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/hero-12",
-      "registryUrl": "https://registry.watermelon.sh/r/hero-12.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/hero-12.json",
+      "previewUrl": "https://melonui.pages.dev/block/hero-12",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/hero-12.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -10754,11 +10140,10 @@ export const catalog: CatalogData = {
       "title": "hero 13",
       "description": "Widgets are modular, reusable UI components that encapsulate specific functionalities, data visualizations, or interactive elements to enhance user experience.",
       "category": "hero",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/hero-13.avif",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/hero/hero-13/hero-13.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/hero-13",
-      "registryUrl": "https://registry.watermelon.sh/r/hero-13.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/hero-13.json",
+      "previewUrl": "https://melonui.pages.dev/block/hero-13",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/hero-13.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -10771,11 +10156,10 @@ export const catalog: CatalogData = {
       "title": "hero 14",
       "description": "A luminous AI creativity hero with grainy horizon gradients, compact navigation, editorial serif typography, partner logos, and smooth staggered viewport animation.",
       "category": "hero",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/hero-14.avif",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/hero/hero-14/hero-14.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/hero-14",
-      "registryUrl": "https://registry.watermelon.sh/r/hero-14.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/hero-14.json",
+      "previewUrl": "https://melonui.pages.dev/block/hero-14",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/hero-14.json",
       "dependencies": [
         "lucide-react",
         "motion"
@@ -10787,11 +10171,10 @@ export const catalog: CatalogData = {
       "title": "hero 15",
       "description": "A dark creative studio hero with smoky Unsplash imagery, red and blue color glow, editorial typography, paired CTAs, muted brand trust row, and polished staggered viewport motion.",
       "category": "hero",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/hero-15.avif",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/hero/hero-15/hero-15.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/hero-15",
-      "registryUrl": "https://registry.watermelon.sh/r/hero-15.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/hero-15.json",
+      "previewUrl": "https://melonui.pages.dev/block/hero-15",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/hero-15.json",
       "dependencies": [
         "lucide-react",
         "motion"
@@ -10803,11 +10186,10 @@ export const catalog: CatalogData = {
       "title": "hero 16",
       "description": "A horizon-lit AI product hero with dark blue atmosphere, compact navigation, glowing trust badge, large centered typography, paired pill CTAs, and smooth staggered viewport animation.",
       "category": "hero",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/hero-16.avif",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/hero/hero-16/hero-16.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/hero-16",
-      "registryUrl": "https://registry.watermelon.sh/r/hero-16.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/hero-16.json",
+      "previewUrl": "https://melonui.pages.dev/block/hero-16",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/hero-16.json",
       "dependencies": [
         "lucide-react",
         "motion"
@@ -10819,11 +10201,10 @@ export const catalog: CatalogData = {
       "title": "hero 17",
       "description": "A bright landscape design hero with watercolor sky texture, meadow imagery, teal product accents, compact navigation, paired CTAs, scroll cue, and polished staggered viewport animation.",
       "category": "hero",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/hero-17.avif",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/hero/hero-17/hero-17.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/hero-17",
-      "registryUrl": "https://registry.watermelon.sh/r/hero-17.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/hero-17.json",
+      "previewUrl": "https://melonui.pages.dev/block/hero-17",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/hero-17.json",
       "dependencies": [
         "lucide-react",
         "motion"
@@ -10835,11 +10216,10 @@ export const catalog: CatalogData = {
       "title": "hero 18",
       "description": "A dark wellness retreat hero with a skylight background image, refined serif logo, clay-toned italic highlight, compact search form, rounded CTA, and smooth staggered viewport animations.",
       "category": "hero",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/hero-18.avif",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/hero/hero-18/hero-18.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/hero-18",
-      "registryUrl": "https://registry.watermelon.sh/r/hero-18.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/hero-18.json",
+      "previewUrl": "https://melonui.pages.dev/block/hero-18",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/hero-18.json",
       "dependencies": [
         "lucide-react",
         "motion"
@@ -10851,11 +10231,10 @@ export const catalog: CatalogData = {
       "title": "hero 19",
       "description": "A bright AI product studio hero with a blue city-sky gradient, skyscraper image, compact navigation, pill CTAs, scroll cue, and polished staggered viewport animation.",
       "category": "hero",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/hero-19.avif",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/hero/hero-19/hero-19.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/hero-19",
-      "registryUrl": "https://registry.watermelon.sh/r/hero-19.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/hero-19.json",
+      "previewUrl": "https://melonui.pages.dev/block/hero-19",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/hero-19.json",
       "dependencies": [
         "lucide-react",
         "motion"
@@ -10867,11 +10246,10 @@ export const catalog: CatalogData = {
       "title": "hero 2",
       "description": "Widgets are modular, reusable UI components that encapsulate specific functionalities, data visualizations, or interactive elements to enhance user experience.",
       "category": "hero",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/hero-2.avif",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/hero/hero-2/hero-2.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/hero-2",
-      "registryUrl": "https://registry.watermelon.sh/r/hero-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/hero-2.json",
+      "previewUrl": "https://melonui.pages.dev/block/hero-2",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/hero-2.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -10884,11 +10262,10 @@ export const catalog: CatalogData = {
       "title": "hero 20",
       "description": "A cloud-filled lifestyle product hero with Novu-inspired navigation, bold white headline, pill CTAs, trusted-brand markers, and smooth staggered viewport animation.",
       "category": "hero",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/hero-20.avif",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/hero/hero-20/hero-20.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/hero-20",
-      "registryUrl": "https://registry.watermelon.sh/r/hero-20.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/hero-20.json",
+      "previewUrl": "https://melonui.pages.dev/block/hero-20",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/hero-20.json",
       "dependencies": [
         "lucide-react",
         "motion"
@@ -10900,11 +10277,10 @@ export const catalog: CatalogData = {
       "title": "hero 21",
       "description": "A warm nature retreat hero with paper-toned overlays, deep green typography, editorial navigation, a landscape preview card, trust copy, and smooth staggered viewport animation.",
       "category": "hero",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/hero-21.avif",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/hero/hero-21/hero-21.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/hero-21",
-      "registryUrl": "https://registry.watermelon.sh/r/hero-21.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/hero-21.json",
+      "previewUrl": "https://melonui.pages.dev/block/hero-21",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/hero-21.json",
       "dependencies": [
         "lucide-react",
         "motion"
@@ -10916,11 +10292,10 @@ export const catalog: CatalogData = {
       "title": "hero 22",
       "description": "A calm editorial product hero with warm paper texture, deep green typography, italic serif emphasis, architecture-inspired imagery, small CTAs, feature chips, and polished staggered viewport animation.",
       "category": "hero",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/hero-22.avif",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/hero/hero-22/hero-22.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/hero-22",
-      "registryUrl": "https://registry.watermelon.sh/r/hero-22.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/hero-22.json",
+      "previewUrl": "https://melonui.pages.dev/block/hero-22",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/hero-22.json",
       "dependencies": [
         "lucide-react",
         "motion"
@@ -10932,11 +10307,10 @@ export const catalog: CatalogData = {
       "title": "hero 23",
       "description": "A cinematic private tennis retreat hero with a dark forest background, yellow serif emphasis, restrained navigation, paired CTAs, quote text, scroll cue, and polished staggered viewport animation.",
       "category": "hero",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/hero-23.avif",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/hero/hero-23/hero-23.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/hero-23",
-      "registryUrl": "https://registry.watermelon.sh/r/hero-23.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/hero-23.json",
+      "previewUrl": "https://melonui.pages.dev/block/hero-23",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/hero-23.json",
       "dependencies": [
         "lucide-react",
         "motion"
@@ -10948,11 +10322,10 @@ export const catalog: CatalogData = {
       "title": "hero 24",
       "description": "A pastoral product hero with a soft countryside background, floating pill navigation, oversized serif headline, dark rounded CTA, play button, and polished staggered viewport animation.",
       "category": "hero",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/hero-24.avif",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/hero/hero-24/hero-24.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/hero-24",
-      "registryUrl": "https://registry.watermelon.sh/r/hero-24.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/hero-24.json",
+      "previewUrl": "https://melonui.pages.dev/block/hero-24",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/hero-24.json",
       "dependencies": [
         "lucide-react",
         "motion"
@@ -10964,11 +10337,10 @@ export const catalog: CatalogData = {
       "title": "hero 25",
       "description": "A full-bleed landscape hero with centered typography, a white pill CTA with an amber arrow badge, and cinematic viewport animations. Features a staggered enter sequence with blur-dissolve heading, social proof in the bottom-left, and a glassmorphic sign-up button.",
       "category": "hero",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/hero-25.avif",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/hero/hero-25/hero-25.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/hero-25",
-      "registryUrl": "https://registry.watermelon.sh/r/hero-25.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/hero-25.json",
+      "previewUrl": "https://melonui.pages.dev/block/hero-25",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/hero-25.json",
       "dependencies": [
         "lucide-react",
         "motion"
@@ -10980,11 +10352,10 @@ export const catalog: CatalogData = {
       "title": "hero 26",
       "description": "A full-bleed illustrated landscape hero with left-aligned bold display heading, five-star social proof badge, outlined nav button, white primary CTA alongside Apple and Android store icons, and a frosted glass bottom feature strip — all choreographed with a cinematic right-to-left background reveal and bold staggered enter animations.",
       "category": "hero",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/hero-26.avif",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/hero/hero-26/hero-26.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/hero-26",
-      "registryUrl": "https://registry.watermelon.sh/r/hero-26.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/hero-26.json",
+      "previewUrl": "https://melonui.pages.dev/block/hero-26",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/hero-26.json",
       "dependencies": [
         "lucide-react",
         "motion"
@@ -10996,11 +10367,10 @@ export const catalog: CatalogData = {
       "title": "hero 27",
       "description": "Widgets are modular, reusable UI components that encapsulate specific functionalities, data visualizations, or interactive elements to enhance user experience.",
       "category": "hero",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/hero-27.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/hero/hero-27/hero-27.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/hero-27",
-      "registryUrl": "https://registry.watermelon.sh/r/hero-27.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/hero-27.json",
+      "previewUrl": "https://melonui.pages.dev/block/hero-27",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/hero-27.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -11013,11 +10383,10 @@ export const catalog: CatalogData = {
       "title": "hero 28",
       "description": "Widgets are modular, reusable UI components that encapsulate specific functionalities, data visualizations, or interactive elements to enhance user experience.",
       "category": "hero",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/hero-28.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/hero/hero-28/hero-28.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/hero-28",
-      "registryUrl": "https://registry.watermelon.sh/r/hero-28.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/hero-28.json",
+      "previewUrl": "https://melonui.pages.dev/block/hero-28",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/hero-28.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -11030,11 +10399,10 @@ export const catalog: CatalogData = {
       "title": "hero 29",
       "description": "Widgets are modular, reusable UI components that encapsulate specific functionalities, data visualizations, or interactive elements to enhance user experience.",
       "category": "hero",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/hero-29.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/hero/hero-29/hero-29.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/hero-29",
-      "registryUrl": "https://registry.watermelon.sh/r/hero-29.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/hero-29.json",
+      "previewUrl": "https://melonui.pages.dev/block/hero-29",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/hero-29.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -11047,11 +10415,10 @@ export const catalog: CatalogData = {
       "title": "hero 3",
       "description": "Widgets are modular, reusable UI components that encapsulate specific functionalities, data visualizations, or interactive elements to enhance user experience.",
       "category": "hero",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/hero-3.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/hero/hero-3/hero-3.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/hero-3",
-      "registryUrl": "https://registry.watermelon.sh/r/hero-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/hero-3.json",
+      "previewUrl": "https://melonui.pages.dev/block/hero-3",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/hero-3.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -11064,11 +10431,10 @@ export const catalog: CatalogData = {
       "title": "hero 30",
       "description": "Widgets are modular, reusable UI components that encapsulate specific functionalities, data visualizations, or interactive elements to enhance user experience.",
       "category": "hero",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/hero-30.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/hero/hero-30/hero-30.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/hero-30",
-      "registryUrl": "https://registry.watermelon.sh/r/hero-30.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/hero-30.json",
+      "previewUrl": "https://melonui.pages.dev/block/hero-30",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/hero-30.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -11083,7 +10449,7 @@ export const catalog: CatalogData = {
       "category": "hero",
       "image": "",
       "path": "src/data/contents/blocks/hero/hero-31/hero-31.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/hero-31",
+      "previewUrl": "https://melonui.pages.dev/block/hero-31",
       "dependencies": [
         "motion/react",
         "lucide-react"
@@ -11097,7 +10463,7 @@ export const catalog: CatalogData = {
       "category": "hero",
       "image": "",
       "path": "src/data/contents/blocks/hero/hero-32/hero-32.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/hero-32",
+      "previewUrl": "https://melonui.pages.dev/block/hero-32",
       "dependencies": [
         "motion/react",
         "lucide-react"
@@ -11111,7 +10477,7 @@ export const catalog: CatalogData = {
       "category": "hero",
       "image": "",
       "path": "src/data/contents/blocks/hero/hero-33/hero-33.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/hero-33",
+      "previewUrl": "https://melonui.pages.dev/block/hero-33",
       "dependencies": [
         "motion/react",
         "lucide-react"
@@ -11125,7 +10491,7 @@ export const catalog: CatalogData = {
       "category": "hero",
       "image": "",
       "path": "src/data/contents/blocks/hero/hero-34/hero-34.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/hero-34",
+      "previewUrl": "https://melonui.pages.dev/block/hero-34",
       "dependencies": [
         "framer-motion",
         "lucide-react"
@@ -11139,7 +10505,7 @@ export const catalog: CatalogData = {
       "category": "hero",
       "image": "",
       "path": "src/data/contents/blocks/hero/hero-35/hero-35.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/hero-35",
+      "previewUrl": "https://melonui.pages.dev/block/hero-35",
       "dependencies": [
         "framer-motion",
         "lucide-react"
@@ -11153,7 +10519,7 @@ export const catalog: CatalogData = {
       "category": "hero",
       "image": "",
       "path": "src/data/contents/blocks/hero/hero-36/hero-36.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/hero-36",
+      "previewUrl": "https://melonui.pages.dev/block/hero-36",
       "dependencies": [
         "framer-motion"
       ]
@@ -11166,7 +10532,7 @@ export const catalog: CatalogData = {
       "category": "hero",
       "image": "",
       "path": "src/data/contents/blocks/hero/hero-37/hero-37.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/hero-37",
+      "previewUrl": "https://melonui.pages.dev/block/hero-37",
       "dependencies": [
         "framer-motion",
         "lucide-react"
@@ -11180,7 +10546,7 @@ export const catalog: CatalogData = {
       "category": "hero",
       "image": "",
       "path": "src/data/contents/blocks/hero/hero-38/hero-38.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/hero-38",
+      "previewUrl": "https://melonui.pages.dev/block/hero-38",
       "dependencies": [
         "framer-motion",
         "lucide-react"
@@ -11194,7 +10560,7 @@ export const catalog: CatalogData = {
       "category": "hero",
       "image": "",
       "path": "src/data/contents/blocks/hero/hero-39/hero-39.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/hero-39",
+      "previewUrl": "https://melonui.pages.dev/block/hero-39",
       "dependencies": [
         "framer-motion",
         "lucide-react"
@@ -11206,11 +10572,10 @@ export const catalog: CatalogData = {
       "title": "hero 4",
       "description": "Widgets are modular, reusable UI components that encapsulate specific functionalities, data visualizations, or interactive elements to enhance user experience.",
       "category": "hero",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/hero-4.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/hero/hero-4/hero-4.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/hero-4",
-      "registryUrl": "https://registry.watermelon.sh/r/hero-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/hero-4.json",
+      "previewUrl": "https://melonui.pages.dev/block/hero-4",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/hero-4.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -11225,7 +10590,7 @@ export const catalog: CatalogData = {
       "category": "hero",
       "image": "",
       "path": "src/data/contents/blocks/hero/hero-40/hero-40.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/hero-40",
+      "previewUrl": "https://melonui.pages.dev/block/hero-40",
       "dependencies": [
         "framer-motion",
         "lucide-react"
@@ -11239,7 +10604,7 @@ export const catalog: CatalogData = {
       "category": "hero",
       "image": "",
       "path": "src/data/contents/blocks/hero/hero-41/hero-41.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/hero-41",
+      "previewUrl": "https://melonui.pages.dev/block/hero-41",
       "dependencies": [
         "framer-motion",
         "lucide-react"
@@ -11253,7 +10618,7 @@ export const catalog: CatalogData = {
       "category": "hero",
       "image": "",
       "path": "src/data/contents/blocks/hero/hero-42/hero-42.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/hero-42",
+      "previewUrl": "https://melonui.pages.dev/block/hero-42",
       "dependencies": [
         "framer-motion",
         "lucide-react"
@@ -11267,7 +10632,7 @@ export const catalog: CatalogData = {
       "category": "hero",
       "image": "",
       "path": "src/data/contents/blocks/hero/hero-43/hero-43.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/hero-43",
+      "previewUrl": "https://melonui.pages.dev/block/hero-43",
       "dependencies": [
         "framer-motion",
         "lucide-react"
@@ -11279,11 +10644,10 @@ export const catalog: CatalogData = {
       "title": "hero 5",
       "description": "Widgets are modular, reusable UI components that encapsulate specific functionalities, data visualizations, or interactive elements to enhance user experience.",
       "category": "hero",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/hero-5.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/hero/hero-5/hero-5.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/hero-5",
-      "registryUrl": "https://registry.watermelon.sh/r/hero-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/hero-5.json",
+      "previewUrl": "https://melonui.pages.dev/block/hero-5",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/hero-5.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -11296,11 +10660,10 @@ export const catalog: CatalogData = {
       "title": "hero 6",
       "description": "A polished full-screen brand hero with cinematic image treatment, centered editorial typography, responsive navigation, and staggered viewport animations.",
       "category": "hero",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/hero-6.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/hero/hero-6/hero-6.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/hero-6",
-      "registryUrl": "https://registry.watermelon.sh/r/hero-6.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/hero-6.json",
+      "previewUrl": "https://melonui.pages.dev/block/hero-6",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/hero-6.json",
       "dependencies": [
         "motion/react",
         "react-icons"
@@ -11312,11 +10675,10 @@ export const catalog: CatalogData = {
       "title": "hero 7",
       "description": "A bright architecture-inspired hero with soft sky color, editorial typography, bottom-rising imagery, and directional staggered motion.",
       "category": "hero",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/hero-7.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/hero/hero-7/hero-7.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/hero-7",
-      "registryUrl": "https://registry.watermelon.sh/r/hero-7.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/hero-7.json",
+      "previewUrl": "https://melonui.pages.dev/block/hero-7",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/hero-7.json",
       "dependencies": [
         "motion/react",
         "react-icons"
@@ -11328,11 +10690,10 @@ export const catalog: CatalogData = {
       "title": "hero 8",
       "description": "A cinematic dark hero with luminous teal image treatment, refined centered typography, glass navigation, and staggered viewport motion.",
       "category": "hero",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/hero-8.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/hero/hero-8/hero-8.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/hero-8",
-      "registryUrl": "https://registry.watermelon.sh/r/hero-8.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/hero-8.json",
+      "previewUrl": "https://melonui.pages.dev/block/hero-8",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/hero-8.json",
       "dependencies": [
         "motion/react",
         "react-icons"
@@ -11344,11 +10705,10 @@ export const catalog: CatalogData = {
       "title": "hero 9",
       "description": "A peaceful landscape hero with compact navigation, social-proof avatar pill, centered wellness copy, rounded email form, and staggered viewport animations.",
       "category": "hero",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/hero-9.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/hero/hero-9/hero-9.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/hero-9",
-      "registryUrl": "https://registry.watermelon.sh/r/hero-9.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/hero-9.json",
+      "previewUrl": "https://melonui.pages.dev/block/hero-9",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/hero-9.json",
       "dependencies": [
         "motion/react",
         "react-icons"
@@ -11360,11 +10720,10 @@ export const catalog: CatalogData = {
       "title": "integrations 1",
       "description": "Integrations sections highlight third-party tools, platforms, and services that connect with your product, helping users understand compatibility and ecosystem value.",
       "category": "integrations",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/integration-1.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/integrations/integrations-1/inegrations-1.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/integrations-1",
-      "registryUrl": "https://registry.watermelon.sh/r/integrations-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/integrations-1.json",
+      "previewUrl": "https://melonui.pages.dev/block/integrations-1",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/integrations-1.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -11377,11 +10736,10 @@ export const catalog: CatalogData = {
       "title": "integrations 2",
       "description": "Integrations sections highlight third-party tools, platforms, and services that connect with your product, helping users understand compatibility and ecosystem value.",
       "category": "integrations",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/integration-2.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/integrations/integrations-2/integrations-2.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/integrations-2",
-      "registryUrl": "https://registry.watermelon.sh/r/integrations-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/integrations-2.json",
+      "previewUrl": "https://melonui.pages.dev/block/integrations-2",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/integrations-2.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -11394,11 +10752,10 @@ export const catalog: CatalogData = {
       "title": "integrations 3",
       "description": "Integrations sections highlight third-party tools, platforms, and services that connect with your product, helping users understand compatibility and ecosystem value.",
       "category": "integrations",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/integration-3.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/integrations/integrations-3/integrations-3.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/integrations-3",
-      "registryUrl": "https://registry.watermelon.sh/r/integrations-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/integrations-3.json",
+      "previewUrl": "https://melonui.pages.dev/block/integrations-3",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/integrations-3.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -11411,11 +10768,10 @@ export const catalog: CatalogData = {
       "title": "integrations 4",
       "description": "Integrations sections highlight third-party tools, platforms, and services that connect with your product, helping users understand compatibility and ecosystem value.",
       "category": "integrations",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/integration-4.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/integrations/integrations-4/integrations-4.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/integrations-4",
-      "registryUrl": "https://registry.watermelon.sh/r/integrations-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/integrations-4.json",
+      "previewUrl": "https://melonui.pages.dev/block/integrations-4",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/integrations-4.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -11428,11 +10784,10 @@ export const catalog: CatalogData = {
       "title": "integrations 5",
       "description": "Integrations sections highlight third-party tools, platforms, and services that connect with your product, helping users understand compatibility and ecosystem value.",
       "category": "integrations",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/integration-5.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/integrations/integrations-5/integrations-5.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/integrations-5",
-      "registryUrl": "https://registry.watermelon.sh/r/integrations-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/integrations-5.json",
+      "previewUrl": "https://melonui.pages.dev/block/integrations-5",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/integrations-5.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -11445,11 +10800,10 @@ export const catalog: CatalogData = {
       "title": "Navigation-1",
       "description": "A modern SaaS-style navbar with a hoverable mega menu. Built with clean, minimal UI aesthetics.",
       "category": "navigation",
-      "image": "https://assets.watermelon.sh/components/navigation-1.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/navigation/navigation-1/navigation-1.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/navigation-1",
-      "registryUrl": "https://registry.watermelon.sh/r/navigation-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/navigation-1.json",
+      "previewUrl": "https://melonui.pages.dev/block/navigation-1",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/navigation-1.json",
       "dependencies": [
         "lucide-react"
       ]
@@ -11460,11 +10814,10 @@ export const catalog: CatalogData = {
       "title": "Navigation-2",
       "description": "A modern SaaS-style navbar with a hoverable mega menu. Built with clean, minimal UI aesthetics.",
       "category": "navigation",
-      "image": "https://assets.watermelon.sh/components/navigation-2.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/navigation/navigation-2/navigation-2.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/navigation-2",
-      "registryUrl": "https://registry.watermelon.sh/r/navigation-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/navigation-2.json",
+      "previewUrl": "https://melonui.pages.dev/block/navigation-2",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/navigation-2.json",
       "dependencies": [
         "lucide-react"
       ]
@@ -11475,11 +10828,10 @@ export const catalog: CatalogData = {
       "title": "Navigation-3",
       "description": "A modern SaaS-style navbar with a hoverable mega menu. Built with clean, minimal UI aesthetics.",
       "category": "navigation",
-      "image": "https://assets.watermelon.sh/components/navigation-3.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/navigation/navigation-3/navigation-3.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/navigation-3",
-      "registryUrl": "https://registry.watermelon.sh/r/navigation-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/navigation-3.json",
+      "previewUrl": "https://melonui.pages.dev/block/navigation-3",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/navigation-3.json",
       "dependencies": [
         "lucide-react"
       ]
@@ -11490,11 +10842,10 @@ export const catalog: CatalogData = {
       "title": "Navigation-4",
       "description": "An advanced dashboard-ready navigation bar featuring a central search bar, action buttons, and integrated user profile management.",
       "category": "navigation",
-      "image": "https://assets.watermelon.sh/components/navigation-4.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/navigation/navigation-4/navigation-4.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/navigation-4",
-      "registryUrl": "https://registry.watermelon.sh/r/navigation-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/navigation-4.json",
+      "previewUrl": "https://melonui.pages.dev/block/navigation-4",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/navigation-4.json",
       "dependencies": [
         "lucide-react"
       ]
@@ -11505,11 +10856,10 @@ export const catalog: CatalogData = {
       "title": "Navigation-5",
       "description": "A floating island-style navbar with a custom three-column mega menu. Premium glassmorphism aesthetics.",
       "category": "navigation",
-      "image": "https://assets.watermelon.sh/components/navigation-5.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/navigation/navigation-5/navigation-5.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/navigation-5",
-      "registryUrl": "https://registry.watermelon.sh/r/navigation-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/navigation-5.json",
+      "previewUrl": "https://melonui.pages.dev/block/navigation-5",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/navigation-5.json",
       "dependencies": [
         "lucide-react"
       ]
@@ -11520,11 +10870,10 @@ export const catalog: CatalogData = {
       "title": "Navigation-6",
       "description": "A floating island-style navbar with a custom three-column mega menu. Premium glassmorphism aesthetics.",
       "category": "navigation",
-      "image": "https://assets.watermelon.sh/components/navigation-6.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/navigation/navigation-6/navigation-6.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/navigation-6",
-      "registryUrl": "https://registry.watermelon.sh/r/navigation-6.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/navigation-6.json",
+      "previewUrl": "https://melonui.pages.dev/block/navigation-6",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/navigation-6.json",
       "dependencies": [
         "lucide-react"
       ]
@@ -11535,11 +10884,10 @@ export const catalog: CatalogData = {
       "title": "Navigation-7",
       "description": "A floating island-style navbar with a custom three-column mega menu. Premium glassmorphism aesthetics.",
       "category": "navigation",
-      "image": "https://assets.watermelon.sh/components/navigation-7.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/navigation/navigation-7/navigation-7.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/navigation-7",
-      "registryUrl": "https://registry.watermelon.sh/r/navigation-7.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/navigation-7.json",
+      "previewUrl": "https://melonui.pages.dev/block/navigation-7",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/navigation-7.json",
       "dependencies": [
         "lucide-react"
       ]
@@ -11550,11 +10898,10 @@ export const catalog: CatalogData = {
       "title": "newsletter 1",
       "description": "Newsletter signup sections are form-based UI components designed to capture user email addresses for email marketing, content updates, or community engagement.",
       "category": "newsletter",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/newsletter-1.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/newsletter/newsletter-1/newsletter-1.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/newsletter-1",
-      "registryUrl": "https://registry.watermelon.sh/r/newsletter-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/newsletter-1.json",
+      "previewUrl": "https://melonui.pages.dev/block/newsletter-1",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/newsletter-1.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -11567,11 +10914,10 @@ export const catalog: CatalogData = {
       "title": "newsletter 2",
       "description": "Newsletter signup sections are form-based UI components designed to capture user email addresses for email marketing, content updates, or community engagement.",
       "category": "newsletter",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/newsletter-2.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/newsletter/newsletter-2/newsletter-2.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/newsletter-2",
-      "registryUrl": "https://registry.watermelon.sh/r/newsletter-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/newsletter-2.json",
+      "previewUrl": "https://melonui.pages.dev/block/newsletter-2",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/newsletter-2.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -11584,11 +10930,10 @@ export const catalog: CatalogData = {
       "title": "newsletter 3",
       "description": "Newsletter signup sections are form-based UI components designed to capture user email addresses for email marketing, content updates, or community engagement.",
       "category": "newsletter",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/newsletter-3.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/newsletter/newsletter-3/newsletter-3.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/newsletter-3",
-      "registryUrl": "https://registry.watermelon.sh/r/newsletter-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/newsletter-3.json",
+      "previewUrl": "https://melonui.pages.dev/block/newsletter-3",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/newsletter-3.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -11601,11 +10946,10 @@ export const catalog: CatalogData = {
       "title": "newsletter 4",
       "description": "Newsletter signup sections are form-based UI components designed to capture user email addresses for email marketing, content updates, or community engagement.",
       "category": "newsletter",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/newsletter-4.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/newsletter/newsletter-4/newsletter-4.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/newsletter-4",
-      "registryUrl": "https://registry.watermelon.sh/r/newsletter-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/newsletter-4.json",
+      "previewUrl": "https://melonui.pages.dev/block/newsletter-4",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/newsletter-4.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -11618,11 +10962,10 @@ export const catalog: CatalogData = {
       "title": "newsletter 5",
       "description": "Newsletter signup sections are form-based UI components designed to capture user email addresses for email marketing, content updates, or community engagement.",
       "category": "newsletter",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/newsletter-5.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/newsletter/newsletter-5/newsletter-5.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/newsletter-5",
-      "registryUrl": "https://registry.watermelon.sh/r/newsletter-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/newsletter-5.json",
+      "previewUrl": "https://melonui.pages.dev/block/newsletter-5",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/newsletter-5.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -11635,11 +10978,10 @@ export const catalog: CatalogData = {
       "title": "notification 1",
       "description": "Notification sections are UI components used to communicate important information to users without interrupting their flow.",
       "category": "notification",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/notification-1.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/notification/notification-1/notification-1.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/notification-1",
-      "registryUrl": "https://registry.watermelon.sh/r/notification-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/notification-1.json",
+      "previewUrl": "https://melonui.pages.dev/block/notification-1",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/notification-1.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -11652,11 +10994,10 @@ export const catalog: CatalogData = {
       "title": "notification 2",
       "description": "Notification sections are UI components used to communicate important information to users without interrupting their flow.",
       "category": "notification",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/notification-2.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/notification/notification-2/notification-2.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/notification-2",
-      "registryUrl": "https://registry.watermelon.sh/r/notification-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/notification-2.json",
+      "previewUrl": "https://melonui.pages.dev/block/notification-2",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/notification-2.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -11669,11 +11010,10 @@ export const catalog: CatalogData = {
       "title": "notification 3",
       "description": "Notification sections are UI components used to communicate important information to users without interrupting their flow.",
       "category": "notification",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/notification-3.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/notification/notification-3/notification-3.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/notification-3",
-      "registryUrl": "https://registry.watermelon.sh/r/notification-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/notification-3.json",
+      "previewUrl": "https://melonui.pages.dev/block/notification-3",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/notification-3.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -11686,11 +11026,10 @@ export const catalog: CatalogData = {
       "title": "notification 4",
       "description": "Notification sections are UI components used to communicate important information to users without interrupting their flow.",
       "category": "notification",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/notification-4.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/notification/notification-4/notification-4.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/notification-4",
-      "registryUrl": "https://registry.watermelon.sh/r/notification-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/notification-4.json",
+      "previewUrl": "https://melonui.pages.dev/block/notification-4",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/notification-4.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -11703,11 +11042,10 @@ export const catalog: CatalogData = {
       "title": "Pricing 1",
       "description": "Pricing sections are UI components designed to display different pricing plans and tiers for a product or service.",
       "category": "pricing",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/pricing-1.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/pricing/pricing-1/pricing-1.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/pricing-1",
-      "registryUrl": "https://registry.watermelon.sh/r/pricing-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/pricing-1.json",
+      "previewUrl": "https://melonui.pages.dev/block/pricing-1",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/pricing-1.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -11720,11 +11058,10 @@ export const catalog: CatalogData = {
       "title": "Pricing 2",
       "description": "Pricing sections are UI components designed to display different pricing plans and tiers for a product or service.",
       "category": "pricing",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/pricing-2.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/pricing/pricing-2/pricing-2.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/pricing-2",
-      "registryUrl": "https://registry.watermelon.sh/r/pricing-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/pricing-2.json",
+      "previewUrl": "https://melonui.pages.dev/block/pricing-2",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/pricing-2.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -11737,11 +11074,10 @@ export const catalog: CatalogData = {
       "title": "Pricing 3",
       "description": "Pricing sections are UI components designed to display different pricing plans and tiers for a product or service.",
       "category": "pricing",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/pricing-3.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/pricing/pricing-3/pricing-3.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/pricing-3",
-      "registryUrl": "https://registry.watermelon.sh/r/pricing-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/pricing-3.json",
+      "previewUrl": "https://melonui.pages.dev/block/pricing-3",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/pricing-3.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -11754,11 +11090,10 @@ export const catalog: CatalogData = {
       "title": "Pricing 4",
       "description": "Pricing sections are UI components designed to display different pricing plans and tiers for a product or service.",
       "category": "pricing",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/pricing-4.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/pricing/pricing-4/pricing-4.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/pricing-4",
-      "registryUrl": "https://registry.watermelon.sh/r/pricing-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/pricing-4.json",
+      "previewUrl": "https://melonui.pages.dev/block/pricing-4",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/pricing-4.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -11771,11 +11106,10 @@ export const catalog: CatalogData = {
       "title": "Pricing 5",
       "description": "Pricing sections are UI components designed to display different pricing plans and tiers for a product or service.",
       "category": "pricing",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/pricing-5.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/pricing/pricing-5/pricing-5.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/pricing-5",
-      "registryUrl": "https://registry.watermelon.sh/r/pricing-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/pricing-5.json",
+      "previewUrl": "https://melonui.pages.dev/block/pricing-5",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/pricing-5.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -11788,11 +11122,10 @@ export const catalog: CatalogData = {
       "title": "Stats 1",
       "description": "Statistics sections are data-driven UI components used to display key metrics, KPIs, and business insights in a clear and engaging format.",
       "category": "Stats",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/stats-1.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/stats/stats-1/stats-1.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/stats-1",
-      "registryUrl": "https://registry.watermelon.sh/r/stats-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/stats-1.json",
+      "previewUrl": "https://melonui.pages.dev/block/stats-1",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/stats-1.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -11805,11 +11138,10 @@ export const catalog: CatalogData = {
       "title": "Stats 2",
       "description": "Statistics sections are data-driven UI components used to display key metrics, KPIs, and business insights in a clear and engaging format.",
       "category": "Stats",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/stats-2.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/stats/stats-2/stats-2.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/stats-2",
-      "registryUrl": "https://registry.watermelon.sh/r/stats-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/stats-2.json",
+      "previewUrl": "https://melonui.pages.dev/block/stats-2",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/stats-2.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -11822,11 +11154,10 @@ export const catalog: CatalogData = {
       "title": "Stats 3",
       "description": "Statistics sections are data-driven UI components used to display key metrics, KPIs, and business insights in a clear and engaging format.",
       "category": "Stats",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/stats-3.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/stats/stats-3/stats-3.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/stats-3",
-      "registryUrl": "https://registry.watermelon.sh/r/stats-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/stats-3.json",
+      "previewUrl": "https://melonui.pages.dev/block/stats-3",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/stats-3.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -11839,11 +11170,10 @@ export const catalog: CatalogData = {
       "title": "Stats 4",
       "description": "Statistics sections are data-driven UI components used to display key metrics, KPIs, and business insights in a clear and engaging format.",
       "category": "Stats",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/stats-4.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/stats/stats-4/stats-4.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/stats-4",
-      "registryUrl": "https://registry.watermelon.sh/r/stats-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/stats-4.json",
+      "previewUrl": "https://melonui.pages.dev/block/stats-4",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/stats-4.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -11856,11 +11186,10 @@ export const catalog: CatalogData = {
       "title": "Team 1",
       "description": "Team sections are content-focused UI components designed to introduce your team members and highlight their expertise and contributions.",
       "category": "Team",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/team-1.png",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/team/team-1/team-1.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/team-1",
-      "registryUrl": "https://registry.watermelon.sh/r/team-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/team-1.json",
+      "previewUrl": "https://melonui.pages.dev/block/team-1",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/team-1.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -11873,11 +11202,10 @@ export const catalog: CatalogData = {
       "title": "Team 2",
       "description": "Team sections are content-focused UI components designed to introduce your team members and highlight their expertise and contributions.",
       "category": "Team",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/team-2.png",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/team/team-2/team-2.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/team-2",
-      "registryUrl": "https://registry.watermelon.sh/r/team-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/team-2.json",
+      "previewUrl": "https://melonui.pages.dev/block/team-2",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/team-2.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -11890,11 +11218,10 @@ export const catalog: CatalogData = {
       "title": "Team 3",
       "description": "Team sections are content-focused UI components designed to introduce your team members and highlight their expertise and contributions.",
       "category": "Team",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/team-3.png",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/team/team-3/team-3.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/team-3",
-      "registryUrl": "https://registry.watermelon.sh/r/team-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/team-3.json",
+      "previewUrl": "https://melonui.pages.dev/block/team-3",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/team-3.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -11907,11 +11234,10 @@ export const catalog: CatalogData = {
       "title": "Team 4",
       "description": "Team sections are content-focused UI components designed to introduce your team members and highlight their expertise and contributions.",
       "category": "Team",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/team-4.png",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/team/team-4/team-4.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/team-4",
-      "registryUrl": "https://registry.watermelon.sh/r/team-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/team-4.json",
+      "previewUrl": "https://melonui.pages.dev/block/team-4",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/team-4.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -11924,11 +11250,10 @@ export const catalog: CatalogData = {
       "title": "Team 5",
       "description": "Team sections are content-focused UI components designed to introduce your team members and highlight their expertise and contributions.",
       "category": "Team",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/team-5.png",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/team/team-5/team-5.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/team-5",
-      "registryUrl": "https://registry.watermelon.sh/r/team-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/team-5.json",
+      "previewUrl": "https://melonui.pages.dev/block/team-5",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/team-5.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -11941,11 +11266,10 @@ export const catalog: CatalogData = {
       "title": "testimonials 1",
       "description": "Testimonial sections are social proof UI components designed to build trust and credibility by showcasing positive feedback and experiences from real users.",
       "category": "testimonials",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/testimonials-1.png",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/testimonials/testimonials-1/testimonials-1.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/testimonials-1",
-      "registryUrl": "https://registry.watermelon.sh/r/testimonials-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/testimonials-1.json",
+      "previewUrl": "https://melonui.pages.dev/block/testimonials-1",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/testimonials-1.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -11958,11 +11282,10 @@ export const catalog: CatalogData = {
       "title": "testimonials 2",
       "description": "Testimonial sections are social proof UI components designed to build trust and credibility by showcasing positive feedback and experiences from real users.",
       "category": "testimonials",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/testimonials-2.png",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/testimonials/testimonials-2/testimonials-2.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/testimonials-2",
-      "registryUrl": "https://registry.watermelon.sh/r/testimonials-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/testimonials-2.json",
+      "previewUrl": "https://melonui.pages.dev/block/testimonials-2",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/testimonials-2.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -11975,11 +11298,10 @@ export const catalog: CatalogData = {
       "title": "testimonials 3",
       "description": "Testimonial sections are social proof UI components designed to build trust and credibility by showcasing positive feedback and experiences from real users.",
       "category": "testimonials",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/testimonials-3.png",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/testimonials/testimonials-3/testimonials-3.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/testimonials-3",
-      "registryUrl": "https://registry.watermelon.sh/r/testimonials-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/testimonials-3.json",
+      "previewUrl": "https://melonui.pages.dev/block/testimonials-3",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/testimonials-3.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -11992,11 +11314,10 @@ export const catalog: CatalogData = {
       "title": "testimonials 4",
       "description": "Testimonial sections are social proof UI components designed to build trust and credibility by showcasing positive feedback and experiences from real users.",
       "category": "testimonials",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/testimonials-4.png",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/testimonials/testimonials-4/testimonials-4.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/testimonials-4",
-      "registryUrl": "https://registry.watermelon.sh/r/testimonials-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/testimonials-4.json",
+      "previewUrl": "https://melonui.pages.dev/block/testimonials-4",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/testimonials-4.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -12009,11 +11330,10 @@ export const catalog: CatalogData = {
       "title": "widget 1",
       "description": "Widgets are modular, reusable UI components that encapsulate specific functionalities, data visualizations, or interactive elements to enhance user experience.",
       "category": "widget",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/widget-1.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/widget/widget-1/widget-1.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/widget-1",
-      "registryUrl": "https://registry.watermelon.sh/r/widget-1.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/widget-1.json",
+      "previewUrl": "https://melonui.pages.dev/block/widget-1",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/widget-1.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -12026,11 +11346,10 @@ export const catalog: CatalogData = {
       "title": "widget 2",
       "description": "Widgets are modular, reusable UI components that encapsulate specific functionalities, data visualizations, or interactive elements to enhance user experience.",
       "category": "widget",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/widget-2.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/widget/widget-2/widget-2.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/widget-2",
-      "registryUrl": "https://registry.watermelon.sh/r/widget-2.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/widget-2.json",
+      "previewUrl": "https://melonui.pages.dev/block/widget-2",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/widget-2.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -12043,11 +11362,10 @@ export const catalog: CatalogData = {
       "title": "widget 3",
       "description": "Widgets are modular, reusable UI components that encapsulate specific functionalities, data visualizations, or interactive elements to enhance user experience.",
       "category": "widget",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/widget-3.png",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/widget/widget-3/widget-3.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/widget-3",
-      "registryUrl": "https://registry.watermelon.sh/r/widget-3.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/widget-3.json",
+      "previewUrl": "https://melonui.pages.dev/block/widget-3",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/widget-3.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -12060,11 +11378,10 @@ export const catalog: CatalogData = {
       "title": "widget 4",
       "description": "Widgets are modular, reusable UI components that encapsulate specific functionalities, data visualizations, or interactive elements to enhance user experience.",
       "category": "widget",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/widget-4.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/widget/widget-4/widget-4.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/widget-4",
-      "registryUrl": "https://registry.watermelon.sh/r/widget-4.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/widget-4.json",
+      "previewUrl": "https://melonui.pages.dev/block/widget-4",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/widget-4.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -12077,11 +11394,10 @@ export const catalog: CatalogData = {
       "title": "widget 5",
       "description": "Widgets are modular, reusable UI components that encapsulate specific functionalities, data visualizations, or interactive elements to enhance user experience.",
       "category": "widget",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/widget-5.png",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/widget/widget-5/widget-5.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/widget-5",
-      "registryUrl": "https://registry.watermelon.sh/r/widget-5.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/widget-5.json",
+      "previewUrl": "https://melonui.pages.dev/block/widget-5",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/widget-5.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -12094,11 +11410,10 @@ export const catalog: CatalogData = {
       "title": "widget 6",
       "description": "Widgets are modular, reusable UI components that encapsulate specific functionalities, data visualizations, or interactive elements to enhance user experience.",
       "category": "widget",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/widget-6.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/widget/widget-6/widget-6.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/widget-6",
-      "registryUrl": "https://registry.watermelon.sh/r/widget-6.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/widget-6.json",
+      "previewUrl": "https://melonui.pages.dev/block/widget-6",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/widget-6.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -12111,11 +11426,10 @@ export const catalog: CatalogData = {
       "title": "widget 7",
       "description": "Widgets are modular, reusable UI components that encapsulate specific functionalities, data visualizations, or interactive elements to enhance user experience.",
       "category": "widget",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/widget-7.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/widget/widget-7/widget-7.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/widget-7",
-      "registryUrl": "https://registry.watermelon.sh/r/widget-7.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/widget-7.json",
+      "previewUrl": "https://melonui.pages.dev/block/widget-7",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/widget-7.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -12128,11 +11442,10 @@ export const catalog: CatalogData = {
       "title": "widget 8",
       "description": "Widgets are modular, reusable UI components that encapsulate specific functionalities, data visualizations, or interactive elements to enhance user experience.",
       "category": "widget",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/widget-8.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/widget/widget-8/widget-8.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/widget-8",
-      "registryUrl": "https://registry.watermelon.sh/r/widget-8.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/widget-8.json",
+      "previewUrl": "https://melonui.pages.dev/block/widget-8",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/widget-8.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -12145,11 +11458,10 @@ export const catalog: CatalogData = {
       "title": "widget 9",
       "description": "Widgets are modular, reusable UI components that encapsulate specific functionalities, data visualizations, or interactive elements to enhance user experience.",
       "category": "widget",
-      "image": "https://assets.watermelon.sh/components/watermelonoriginalassets/widget-9.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/blocks/widget/widget-9/widget-9.mdx",
-      "previewUrl": "https://ui.watermelon.sh/block/widget-9",
-      "registryUrl": "https://registry.watermelon.sh/r/widget-9.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/widget-9.json",
+      "previewUrl": "https://melonui.pages.dev/block/widget-9",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/widget-9.json",
       "dependencies": [
         "react-icons",
         "clsx",
@@ -12164,11 +11476,10 @@ export const catalog: CatalogData = {
       "title": "Agndex Dashboard",
       "description": "A developer portal for managing search indexes, API credentials, billing, and project settings with light and dark themes.",
       "category": "dashboard",
-      "image": "https://assets.watermelon.sh/components/agndex-dashboard-thumbnail.png",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/dashboards/agndex-dashboard/agndex-dashboard.mdx",
-      "previewUrl": "https://ui.watermelon.sh/dashboard/agndex-dashboard",
-      "registryUrl": "https://registry.watermelon.sh/r/agndex-dashboard.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/agndex-dashboard.json",
+      "previewUrl": "https://melonui.pages.dev/dashboard/agndex-dashboard",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/agndex-dashboard.json",
       "dependencies": [
         "lucide-react"
       ]
@@ -12179,11 +11490,10 @@ export const catalog: CatalogData = {
       "title": "Astrix Dashboard",
       "description": "A trade compliance workspace with AI classification metrics, a live pipeline, HS code stream review, and light and dark themes.",
       "category": "dashboard",
-      "image": "https://assets.watermelon.sh/components/astrix-dashboard-thumbnail.png",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/dashboards/astrix-dashboard/astrix-dashboard.mdx",
-      "previewUrl": "https://ui.watermelon.sh/dashboard/astrix-dashboard",
-      "registryUrl": "https://registry.watermelon.sh/r/astrix-dashboard.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/astrix-dashboard.json",
+      "previewUrl": "https://melonui.pages.dev/dashboard/astrix-dashboard",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/astrix-dashboard.json",
       "dependencies": [
         "lucide-react"
       ]
@@ -12194,11 +11504,10 @@ export const catalog: CatalogData = {
       "title": "Bionis Dashboard",
       "description": "A personal health and wellness analytics dashboard featuring sleep tracking, recovery scores, activity trends, body vitals, and AI health predictions.",
       "category": "dashboard",
-      "image": "https://assets.watermelon.sh/components/bionis-dashboard-thumbnail.png",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/dashboards/bionis-dashboard/bionis-dashboard.mdx",
-      "previewUrl": "https://ui.watermelon.sh/dashboard/bionis-dashboard",
-      "registryUrl": "https://registry.watermelon.sh/r/bionis-dashboard.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/bionis-dashboard.json",
+      "previewUrl": "https://melonui.pages.dev/dashboard/bionis-dashboard",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/bionis-dashboard.json",
       "dependencies": [
         "lucide-react",
         "recharts"
@@ -12210,11 +11519,10 @@ export const catalog: CatalogData = {
       "title": "Capitalio Dashboard",
       "description": "A wealth management dashboard with portfolio analytics, allocation insights, holdings, period filters, and responsive navigation.",
       "category": "dashboard",
-      "image": "https://assets.watermelon.sh/components/capitalio-dashboard-thumbnail.png",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/dashboards/capitalio-dashboard/capitalio-dashboard.mdx",
-      "previewUrl": "https://ui.watermelon.sh/dashboard/capitalio-dashboard",
-      "registryUrl": "https://registry.watermelon.sh/r/capitalio-dashboard.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/capitalio-dashboard.json",
+      "previewUrl": "https://melonui.pages.dev/dashboard/capitalio-dashboard",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/capitalio-dashboard.json",
       "dependencies": [
         "recharts"
       ]
@@ -12225,11 +11533,10 @@ export const catalog: CatalogData = {
       "title": "Demostack Dashboard",
       "description": "A responsive product-demo workspace with organization switching, resource discovery, team filtering, and light and dark themes.",
       "category": "dashboard",
-      "image": "https://assets.watermelon.sh/components/demostack-dashboard-thumbnail.png",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/dashboards/demostack-dashboard/demostack-dashboard.mdx",
-      "previewUrl": "https://ui.watermelon.sh/dashboard/demostack-dashboard",
-      "registryUrl": "https://registry.watermelon.sh/r/demostack-dashboard.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/demostack-dashboard.json",
+      "previewUrl": "https://melonui.pages.dev/dashboard/demostack-dashboard",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/demostack-dashboard.json",
       "dependencies": [
         "lucide-react"
       ]
@@ -12240,11 +11547,10 @@ export const catalog: CatalogData = {
       "title": "Gridline Dashboard",
       "description": "A responsive electrical-grid workspace for network modelling, asset flexibility, planning, operations, and stakeholder workflows.",
       "category": "dashboard",
-      "image": "https://assets.watermelon.sh/components/gridline-dashboard-thumbnail.png",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/dashboards/gridline-dashboard/gridline-dashboard.mdx",
-      "previewUrl": "https://ui.watermelon.sh/dashboard/gridline-dashboard",
-      "registryUrl": "https://registry.watermelon.sh/r/gridline-dashboard.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/gridline-dashboard.json",
+      "previewUrl": "https://melonui.pages.dev/dashboard/gridline-dashboard",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/gridline-dashboard.json",
       "dependencies": [
         "lucide-react"
       ]
@@ -12255,11 +11561,10 @@ export const catalog: CatalogData = {
       "title": "Jobtracker Dashboard",
       "description": "A responsive job management workspace with customer records, job pipelines, estimates, drag-and-drop line items, and light and dark themes.",
       "category": "dashboard",
-      "image": "https://assets.watermelon.sh/components/jobtracker-dashboard-thumbnail.png",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/dashboards/jobtracker-dashboard/jobtracker-dashboard.mdx",
-      "previewUrl": "https://ui.watermelon.sh/dashboard/jobtracker-dashboard",
-      "registryUrl": "https://registry.watermelon.sh/r/jobtracker-dashboard.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/jobtracker-dashboard.json",
+      "previewUrl": "https://melonui.pages.dev/dashboard/jobtracker-dashboard",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/jobtracker-dashboard.json",
       "dependencies": [
         "@dnd-kit/core",
         "@dnd-kit/modifiers",
@@ -12275,11 +11580,10 @@ export const catalog: CatalogData = {
       "title": "Library Dashboard",
       "description": "A responsive library management dashboard with collection metrics, circulation charts, branch switching, and intelligence alerts.",
       "category": "dashboard",
-      "image": "https://assets.watermelon.sh/components/library-dashboard-thumbnail.png",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/dashboards/library-dashboard/library-dashboard.mdx",
-      "previewUrl": "https://ui.watermelon.sh/dashboard/library-dashboard",
-      "registryUrl": "https://registry.watermelon.sh/r/library-dashboard.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/library-dashboard.json",
+      "previewUrl": "https://melonui.pages.dev/dashboard/library-dashboard",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/library-dashboard.json",
       "dependencies": [
         "lucide-react",
         "recharts"
@@ -12291,11 +11595,10 @@ export const catalog: CatalogData = {
       "title": "Medesk Dashboard",
       "description": "A healthcare operations dashboard for appointments, staff performance, department load, resources, and patient flow with light and dark themes.",
       "category": "dashboard",
-      "image": "https://assets.watermelon.sh/components/medesk-dashboard-thumbnail.png",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/dashboards/medesk-dashboard/medesk-dashboard.mdx",
-      "previewUrl": "https://ui.watermelon.sh/dashboard/medesk-dashboard",
-      "registryUrl": "https://registry.watermelon.sh/r/medesk-dashboard.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/medesk-dashboard.json",
+      "previewUrl": "https://melonui.pages.dev/dashboard/medesk-dashboard",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/medesk-dashboard.json",
       "dependencies": [
         "lucide-react",
         "recharts",
@@ -12310,11 +11613,10 @@ export const catalog: CatalogData = {
       "title": "portfolio Dashboard",
       "description": "An insurance policy portfolio dashboard with active policies, open claims, premiums collected, upcoming renewals, portfolio risk, and AI insights.",
       "category": "dashboard",
-      "image": "https://assets.watermelon.sh/components/task-management-dashboard.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/dashboards/portfolio-dashboard/portfolio-dashboard.mdx",
-      "previewUrl": "https://ui.watermelon.sh/dashboard/portfolio-dashboard",
-      "registryUrl": "https://registry.watermelon.sh/r/portfolio-dashboard.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/portfolio-dashboard.json",
+      "previewUrl": "https://melonui.pages.dev/dashboard/portfolio-dashboard",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/portfolio-dashboard.json",
       "dependencies": [
         "lucide-react",
         "tabler/icons-react"
@@ -12326,11 +11628,10 @@ export const catalog: CatalogData = {
       "title": "Tallie Dashboard",
       "description": "An expense audit workspace with live controls, exception tracking, transaction review, and light and dark themes.",
       "category": "dashboard",
-      "image": "https://assets.watermelon.sh/components/tallie-dashboard-thumbnail.png",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/dashboards/tallie-dashboard/tallie-dashboard.mdx",
-      "previewUrl": "https://ui.watermelon.sh/dashboard/tallie-dashboard",
-      "registryUrl": "https://registry.watermelon.sh/r/tallie-dashboard.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/tallie-dashboard.json",
+      "previewUrl": "https://melonui.pages.dev/dashboard/tallie-dashboard",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/tallie-dashboard.json",
       "dependencies": [
         "lucide-react",
         "@fontsource/geist",
@@ -12344,11 +11645,10 @@ export const catalog: CatalogData = {
       "title": "Web3 Dashboard",
       "description": "A DeFi dashboard with net worth, net APY, total supplied and borrowed, and top crypto markets, plus staking, vaults, and swap sections.",
       "category": "dashboard",
-      "image": "https://assets.watermelon.sh/components/task-management-dashboard.webp",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/dashboards/web3-dashboard/web3-dashboard.mdx",
-      "previewUrl": "https://ui.watermelon.sh/dashboard/web3-dashboard",
-      "registryUrl": "https://registry.watermelon.sh/r/web3-dashboard.json",
-      "installCommand": "npx shadcn@latest add https://registry.watermelon.sh/r/web3-dashboard.json",
+      "previewUrl": "https://melonui.pages.dev/dashboard/web3-dashboard",
+      "installCommand": "npx shadcn@latest add https://melonui.pages.dev/r/web3-dashboard.json",
       "dependencies": [
         "lucide-react",
         "tabler/icons-react"
@@ -12362,9 +11662,9 @@ export const catalog: CatalogData = {
       "title": "Landing Page 01",
       "description": "A modern dark-themed landing page with animated hero section, stats, feature showcase, component bento grids, testimonials, and a full footer.",
       "category": "landing",
-      "image": "https://assets.watermelon.sh/templates/landing-01.avif",
+      "image": "/media/placeholder-preview.svg",
       "path": "src/data/contents/templates/landing-01/landing-01.mdx",
-      "previewUrl": "https://ui.watermelon.sh/template/landing-01",
+      "previewUrl": "https://melonui.pages.dev/template/landing-01",
       "dependencies": [
         "motion",
         "hugeicons-react",

@@ -15,16 +15,16 @@ describe('mcp worker', () => {
 
   it('returns discovery metadata at the root', async () => {
     const response = await mcpWorker.fetch(
-      new Request('https://mcp.watermelon.sh/'),
+      new Request('https://melonui.pages.dev'),
     );
 
     expect(response.status).toBe(200);
     expect(response.headers.get('Content-Type')).toContain('application/json');
 
     const body = await response.json();
-    expect(body.name).toBe('watermelon-mcp');
+    expect(body.name).toBe('melonui');
     expect(body.endpoint).toBe('/mcp');
-    expect(body.status).toBe('https://ui.watermelon.sh/developers/status');
+    expect(body.status).toBe('https://melonui.pages.dev/developers/status');
     // Count from the generated catalog so adding components never breaks this test.
     const expectedTotal = Object.values(catalog).reduce((sum, entries) => sum + entries.length, 0);
     expect(body.totalEntries).toBe(expectedTotal);
@@ -34,14 +34,14 @@ describe('mcp worker', () => {
 
   it('returns health details from both health endpoints', async () => {
     const response = await mcpWorker.fetch(
-      new Request('https://mcp.watermelon.sh/mcp/health'),
+      new Request('https://melonui.pages.dev'),
     );
 
     expect(response.status).toBe(200);
 
     const body = await response.json();
     expect(body.ok).toBe(true);
-    expect(body.service).toBe('watermelon-mcp');
+    expect(body.service).toBe('melonui');
     expect(body.transport).toBe('streamable-http');
     expect(body.tools).toContain('get_component');
     expect(body.build.generatedAt).toBeTruthy();
@@ -49,7 +49,7 @@ describe('mcp worker', () => {
 
   it('accepts an MCP initialize handshake without a Worker crash', async () => {
     const response = await mcpWorker.fetch(
-      new Request('https://mcp.watermelon.sh/mcp', {
+      new Request('https://melonui.pages.dev', {
         method: 'POST',
         headers: {
           Accept: 'application/json, text/event-stream',
@@ -62,7 +62,7 @@ describe('mcp worker', () => {
           params: {
             protocolVersion: '2025-03-26',
             capabilities: {},
-            clientInfo: { name: 'watermelon-test-client', version: '1.0.0' },
+            clientInfo: { name: 'melonui-test-client', version: '1.0.0' },
           },
         }),
       }),
@@ -71,13 +71,13 @@ describe('mcp worker', () => {
     expect(response.status).toBe(200);
     expect(response.headers.get('Content-Type')).toContain('text/event-stream');
     const body = await response.text();
-    expect(body).toContain('"name":"watermelon-mcp"');
-    expect(body).toContain('Search Watermelon before writing UI from scratch');
+    expect(body).toContain('"name":"melonui"');
+    expect(body).toContain('Search MelonUI before writing UI from scratch');
   });
 
   it('advertises the purpose-built tools and compatibility aliases', async () => {
     const response = await mcpWorker.fetch(
-      new Request('https://mcp.watermelon.sh/mcp', {
+      new Request('https://melonui.pages.dev', {
         method: 'POST',
         headers: {
           Accept: 'application/json, text/event-stream',
@@ -103,7 +103,7 @@ describe('mcp worker', () => {
 
   it('gives every tool a title and read-only annotations for MCP directories', async () => {
     const response = await mcpWorker.fetch(
-      new Request('https://mcp.watermelon.sh/mcp', {
+      new Request('https://melonui.pages.dev', {
         method: 'POST',
         headers: {
           Accept: 'application/json, text/event-stream',
@@ -128,7 +128,7 @@ describe('mcp worker', () => {
   it('records aggregate MCP telemetry without storing client identifiers', async () => {
     const points: Array<{ blobs: string[]; doubles: number[]; indexes: string[] }> = [];
     const response = await mcpWorker.fetch(
-      new Request('https://mcp.watermelon.sh/mcp', {
+      new Request('https://melonui.pages.dev', {
         method: 'POST',
         headers: {
           Accept: 'application/json, text/event-stream',
@@ -162,7 +162,7 @@ describe('mcp worker', () => {
   it('records only allowlisted tool names in aggregate telemetry', async () => {
     const points: Array<{ blobs: string[]; doubles: number[]; indexes: string[] }> = [];
     const response = await mcpWorker.fetch(
-      new Request('https://mcp.watermelon.sh/mcp', {
+      new Request('https://melonui.pages.dev', {
         method: 'POST',
         headers: {
           Accept: 'application/json, text/event-stream',
@@ -191,7 +191,7 @@ describe('mcp worker', () => {
 
   it('returns a structured not-found response for unknown routes', async () => {
     const response = await mcpWorker.fetch(
-      new Request('https://mcp.watermelon.sh/nope'),
+      new Request('https://melonui.pages.dev'),
     );
 
     expect(response.status).toBe(404);

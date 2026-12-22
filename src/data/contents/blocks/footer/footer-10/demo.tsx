@@ -42,7 +42,7 @@ export default function Footer10Demo() {
   return (
     <div className="bg-background flex w-full flex-col justify-end">
       <Footer10
-        bannerBackgroundImage="https://assets.watermelon.sh/footer-10-bg.avif"
+        bannerBackgroundImage="/media/placeholder-preview.svg"
         linkColumns={linkColumns}
         onSubscribe={(email) => console.log('Subscribed:', email)}
       />

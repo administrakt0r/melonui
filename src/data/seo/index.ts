@@ -42,7 +42,7 @@ export const seoIndexPages: SeoIndexPage[] = [
       'Honest comparisons of popular React UI libraries, including shadcn/ui, Tailwind UI, Aceternity UI, Magic UI, daisyUI, and HeroUI, with free alternatives.',
     h1: 'UI Library Alternatives and Comparisons',
     intro:
-      'Looking for a shadcn/ui, Tailwind UI, or Aceternity UI alternative? These pages compare popular React UI libraries fairly, including where each one is stronger than Watermelon UI.',
+      'Looking for a shadcn/ui, Tailwind UI, or Aceternity UI alternative? These pages compare popular React UI libraries fairly, including where each one is stronger than MelonUI.',
     groups: [
       { heading: 'Alternatives', kind: 'alternative' },
       { heading: 'Head-to-head comparisons', kind: 'compare' },
@@ -52,10 +52,10 @@ export const seoIndexPages: SeoIndexPage[] = [
     path: '/free',
     title: 'Free React Components, Blocks, and Templates',
     description:
-      'Free React resources from Watermelon UI: dashboard templates, animated components, Tailwind blocks, and landing page sections. MIT licensed, no sign up.',
+      'Free React resources from MelonUI: dashboard templates, animated components, Tailwind blocks, and landing page sections. MIT licensed, no sign up.',
     h1: 'Free React Components, Blocks, and Templates',
     intro:
-      'Everything on Watermelon UI is free and MIT licensed. These collections group the catalog by what you are building.',
+      'Everything on MelonUI is free and MIT licensed. These collections group the catalog by what you are building.',
     groups: [{ heading: 'Free collections', kind: 'free' }],
   },
   {

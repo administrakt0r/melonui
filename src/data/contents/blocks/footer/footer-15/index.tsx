@@ -149,12 +149,12 @@ const ctaVariant: Variants = {
 
 export function Footer15({
   logoIcon,
-  brandName = 'Watermelon',
+  brandName = 'MelonUI',
   description = 'Craft adaptive systems, enhance results,\nand launch effortlessly with next-\ngeneration AI capabilities.',
   ctaLabel = 'Explore now',
   ctaHref = '#',
   columns = defaultColumns,
-  heroBrandName = 'Watermelon',
+  heroBrandName = 'MelonUI',
 
 }: Footer15Props) {
   return (

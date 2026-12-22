@@ -60,7 +60,7 @@ export default function Footer4Demo() {
     <div className="w-full ">
       <Footer4
         logo={<LogoIcon className="size-8" />}
-        brandName="Watermelon"
+        brandName="MelonUI"
         badge={{
           icon: <FaBoltLightning className="h-3 w-3" />,
           label: 'Now in public beta',
@@ -69,12 +69,12 @@ export default function Footer4Demo() {
         description="Stratum gives every engineering team the observability, deployment pipelines, and incident tooling they need to move at full speed — safely."
         newsletterTitle="Stay in the loop"
         newsletterSubtitle="Get product updates, engineering deep-dives, and early feature access."
-        newsletterPlaceholder="you@watermelon.com"
+        newsletterPlaceholder="hello@melonui.pages.dev"
         newsletterButtonLabel="Subscribe"
         linkGroups={linkGroups}
         socialLinks={socialLinks}
         legalLinks={legalLinks}
-        copyright="© 2026 Watermelon, Inc. All rights reserved."
+        copyright="© 2026 MelonUI, Inc. All rights reserved."
       />
     </div>
   );

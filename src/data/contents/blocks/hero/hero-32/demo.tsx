@@ -20,7 +20,7 @@ export default function Demo() {
           </>
         }
         primaryActionText="Book a demo"
-        backgroundImage="https://assets.watermelon.sh/hero-32-bg.avif"
+        backgroundImage="/media/placeholder-preview.svg"
       />
     </div>
   );

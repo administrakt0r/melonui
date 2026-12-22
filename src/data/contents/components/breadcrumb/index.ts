@@ -23,7 +23,7 @@ export const variants: UiVariant[] = [
     title: "Breadcrumb 1",
     description: "Breadcrumb trail centred inside a rounded bordered bar with default chevron separators.",
     component: Breadcrumb1,
-    cli: "npx shadcn@latest add https://registry.watermelon.sh/r/breadcrumb-1.json",
+    cli: "npx shadcn@latest add https://melonui.pages.dev/r/breadcrumb-1.json",
     code: code1,
   },
   {
@@ -31,7 +31,7 @@ export const variants: UiVariant[] = [
     title: "Breadcrumb 2",
     description: "Breadcrumb with a grid icon on the first link, slash separators and an underlined current page.",
     component: Breadcrumb2,
-    cli: "npx shadcn@latest add https://registry.watermelon.sh/r/breadcrumb-2.json",
+    cli: "npx shadcn@latest add https://melonui.pages.dev/r/breadcrumb-2.json",
     code: code2,
   },
   {
@@ -39,7 +39,7 @@ export const variants: UiVariant[] = [
     title: "Breadcrumb 3",
     description: "Breadcrumb with an icon before every item, such as home, folder and file, and chevron separators.",
     component: Breadcrumb3,
-    cli: "npx shadcn@latest add https://registry.watermelon.sh/r/breadcrumb-3.json",
+    cli: "npx shadcn@latest add https://melonui.pages.dev/r/breadcrumb-3.json",
     code: code3,
   },
   {
@@ -47,7 +47,7 @@ export const variants: UiVariant[] = [
     title: "Breadcrumb 4",
     description: "Breadcrumb with dot separators and a softly shaded highlight behind the current page.",
     component: Breadcrumb4,
-    cli: "npx shadcn@latest add https://registry.watermelon.sh/r/breadcrumb-4.json",
+    cli: "npx shadcn@latest add https://melonui.pages.dev/r/breadcrumb-4.json",
     code: code4,
   },
   {
@@ -55,7 +55,7 @@ export const variants: UiVariant[] = [
     title: "Breadcrumb 5",
     description: "Breadcrumb where each step is an outline badge, joined by arrow separators.",
     component: Breadcrumb5,
-    cli: "npx shadcn@latest add https://registry.watermelon.sh/r/breadcrumb-5.json",
+    cli: "npx shadcn@latest add https://melonui.pages.dev/r/breadcrumb-5.json",
     code: code5,
   },
   {
@@ -63,7 +63,7 @@ export const variants: UiVariant[] = [
     title: "Breadcrumb 6",
     description: "Badge-style breadcrumb whose last item is a dropdown for switching between sibling pages.",
     component: Breadcrumb6,
-    cli: "npx shadcn@latest add https://registry.watermelon.sh/r/breadcrumb-6.json",
+    cli: "npx shadcn@latest add https://melonui.pages.dev/r/breadcrumb-6.json",
     code: code6,
   },
   {
@@ -71,7 +71,7 @@ export const variants: UiVariant[] = [
     title: "Breadcrumb 7",
     description: "Breadcrumb with an icon-only home link and a folder icon that opens a menu of hidden sections.",
     component: Breadcrumb7,
-    cli: "npx shadcn@latest add https://registry.watermelon.sh/r/breadcrumb-7.json",
+    cli: "npx shadcn@latest add https://melonui.pages.dev/r/breadcrumb-7.json",
     code: code7,
   },
   {
@@ -79,7 +79,7 @@ export const variants: UiVariant[] = [
     title: "Breadcrumb 8",
     description: "Compact pill-shaped breadcrumb with a home icon and slash separators.",
     component: Breadcrumb8,
-    cli: "npx shadcn@latest add https://registry.watermelon.sh/r/breadcrumb-8.json",
+    cli: "npx shadcn@latest add https://melonui.pages.dev/r/breadcrumb-8.json",
     code: code8,
   }
 ];

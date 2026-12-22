@@ -19,7 +19,7 @@ export function DashboardCard({ item, onClick, trackType = "dashboard" }: Dashbo
     const url = new URL(src);
     const supportsWidthParams =
       url.hostname.includes("images.unsplash.com") ||
-      url.hostname.includes("assets.watermelon.sh");
+      url.hostname.includes("assets.melonui.pages.dev");
     if (!supportsWidthParams) return undefined;
 
     const mk = (width: number) => {

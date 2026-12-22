@@ -33,9 +33,9 @@ export default function Footer19Demo() {
   ];
 
   const customSocialLinks = [
-    { label: "Instagram", href: "https://instagram.com/watermelon" },
-    { label: "Linkedin", href: "https://linkedin.com/company/watermelon" },
-    { label: "Github", href: "https://github.com/watermelon" },
+    { label: "Instagram", href: "https://instagram.com/melonui" },
+    { label: "Linkedin", href: "https://linkedin.com/company/melonui" },
+    { label: "Github", href: "https://github.com/melonui" },
   ];
 
   return (
@@ -45,12 +45,12 @@ export default function Footer19Demo() {
         newsletterHeading={"The latest blocks,\ncomponents, and updates,\nin your inbox weekly."}
         newsletterPlaceholder="Enter your developer email"
         newsletterButtonText="Stay Updated"
-        brandName="Watermelon"
+        brandName="MelonUI"
         brandLogo={
           <LogoIcon className="text-violet-500 size-8" />
         }
         navColumns={customNavColumns}
-        copyright="© 2026 Watermelon Labs, Inc. All rights reserved."
+        copyright="© 2026 MelonUI Labs, Inc. All rights reserved."
         location="Brooklyn, NY"
         time="10:45:00 AM"
         socialLinks={customSocialLinks}

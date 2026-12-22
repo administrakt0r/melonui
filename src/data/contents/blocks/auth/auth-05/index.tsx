@@ -45,7 +45,7 @@ export interface Auth5Props {
 
 
 export function Auth5({
-  brandName = 'Watermelon',
+  brandName = 'MelonUI',
   submitLabel = 'Sign in',
   onSubmit,
   signUpHref = '#',

@@ -125,10 +125,10 @@ function ComponentInstallTabs() {
   const uid = useId();
 
   const cliCmds: Record<PM, string> = {
-    npm: 'npx shadcn@latest add https://registry.watermelon.sh/r/card-split-accordian.json',
-    pnpm: 'pnpm dlx shadcn@latest add https://registry.watermelon.sh/r/card-split-accordian.json',
-    yarn: 'yarn dlx shadcn@latest add https://registry.watermelon.sh/r/card-split-accordian.json',
-    bun: 'bunx --bun shadcn@latest add https://registry.watermelon.sh/r/card-split-accordian.json',
+    npm: 'npx shadcn@latest add https://melonui.pages.dev/r/card-split-accordian.json',
+    pnpm: 'pnpm dlx shadcn@latest add https://melonui.pages.dev/r/card-split-accordian.json',
+    yarn: 'yarn dlx shadcn@latest add https://melonui.pages.dev/r/card-split-accordian.json',
+    bun: 'bunx --bun shadcn@latest add https://melonui.pages.dev/r/card-split-accordian.json',
   };
 
   const depCmds: Record<PM, string> = {
@@ -245,7 +245,7 @@ export default function InstallationPage() {
     <>
       <SEOHead
         title="Installation Guide for the shadcn CLI"
-        description="Get started with Watermelon UI. Build modern, responsive projects with shadcn and Watermelon components, each installed through the shadcn CLI."
+        description="Get started with MelonUI. Build modern, responsive projects with shadcn and MelonUI components, each installed through the shadcn CLI."
         keywords="install, setup, npm, nextjs, vite, tailwind, react components, shadcn cli"
       />
 
@@ -273,7 +273,7 @@ export default function InstallationPage() {
             <p className="mb-2 text-xs font-medium uppercase tracking-widest text-gray-500 dark:text-neutral-600">Docs</p>
             <h1 className="text-3xl font-semibold tracking-tight text-gray-900 dark:text-white">Installation</h1>
             <p className="mt-3 text-sm leading-relaxed text-gray-500 max-w-xl dark:text-neutral-500">
-              Build modern, responsive, and customizable interfaces with ease. Follow these steps to get started with a new project or add Watermelon UI to your existing setup.
+              Build modern, responsive, and customizable interfaces with ease. Follow these steps to get started with a new project or add MelonUI to your existing setup.
             </p>
           </div>
 
@@ -282,7 +282,7 @@ export default function InstallationPage() {
             <div>
               <p className="text-xs font-medium uppercase tracking-widest text-gray-500 mb-1 dark:text-neutral-600">Getting started</p>
               <h2 className="text-xl font-semibold text-gray-900 dark:text-white">Start a New Project</h2>
-              <p className="mt-2 text-sm text-gray-500 dark:text-neutral-500">Initialize a new project using the shadcn CLI, then add Watermelon components.</p>
+              <p className="mt-2 text-sm text-gray-500 dark:text-neutral-500">Initialize a new project using the shadcn CLI, then add MelonUI components.</p>
             </div>
 
             {/* Step 1 */}
@@ -299,7 +299,7 @@ export default function InstallationPage() {
             <div className="flex flex-col gap-2">
               <StepBadge n={2} />
               <div className="space-y-3 min-w-0">
-                <p className="text-sm font-medium text-gray-800 dark:text-neutral-300">Add a Watermelon component</p>
+                <p className="text-sm font-medium text-gray-800 dark:text-neutral-300">Add a MelonUI component</p>
                 <p className="text-sm text-gray-500 dark:text-neutral-500">Use the CLI to pull any component directly into your project.</p>
                 <ComponentInstallTabs />
               </div>
@@ -338,7 +338,7 @@ export default function InstallationPage() {
             </div>
 
             <CodeBlock language="tsx" title="Usage Example">
-              {`import { CardSplitAccordian } from "@/components/ui/card-split-accordian";
+              {`import { CardSplitAccordian } from "@/components/melonui/card-split-accordian";
 
 export default function App() {
   return (
@@ -348,6 +348,22 @@ export default function App() {
   );
 }`}
             </CodeBlock>
+
+            <div className="pt-4 space-y-3">
+              <h3 className="text-base font-semibold text-gray-900 dark:text-white">
+                Optional: Register <code className="font-mono">@melonui</code> namespace
+              </h3>
+              <p className="text-sm text-gray-500 dark:text-neutral-500">
+                Add MelonUI to your project&apos;s <code className="rounded bg-gray-200 px-1.5 py-0.5 text-gray-700 dark:bg-white/6 dark:text-neutral-300">components.json</code> so you can install any item with <code className="rounded bg-gray-200 px-1.5 py-0.5 text-gray-700 dark:bg-white/6 dark:text-neutral-300">npx shadcn@latest add @melonui/&lt;name&gt;</code>.
+              </p>
+              <CodeBlock language="json" title="components.json">
+                {`{
+  "registries": {
+    "@melonui": "https://melonui.pages.dev/r/{name}.json"
+  }
+}`}
+              </CodeBlock>
+            </div>
           </section>
 
         </article>

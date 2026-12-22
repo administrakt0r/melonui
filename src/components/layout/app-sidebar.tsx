@@ -693,7 +693,7 @@ export function AppSidebar() {
 
         {/* ── Copyright notice ── */}
         <span className="text-muted-foreground mt-1 px-2 text-[10px]">
-          © {new Date().getFullYear()} Watermelon. All rights reserved.
+          © {new Date().getFullYear()} MelonUI. All rights reserved.
         </span>
       </SidebarFooter>
 

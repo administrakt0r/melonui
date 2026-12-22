@@ -23,4 +23,4 @@ Allow: /
 User-agent: ora-agent
 Allow: /
 
-Sitemap: https://ui.watermelon.sh/sitemap.xml
+Sitemap: https://melonui.pages.dev/sitemap.xml

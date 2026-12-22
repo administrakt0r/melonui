@@ -82,7 +82,7 @@ export default function Hero36() {
         className="pointer-events-none absolute inset-0 z-0 will-change-transform select-none"
       >
         <img
-          src="https://assets.watermelon.sh/bg-hero-36.avif"
+          src="/media/placeholder-preview.svg"
           alt="Wildflower meadow with colorful flowers"
           className="h-full w-full object-cover object-bottom outline -outline-offset-1 outline-black/[0.06]"
         />
@@ -99,7 +99,7 @@ export default function Hero36() {
             className="text-lg font-normal tracking-[0.14em] text-teal-900"
             style={{ fontFamily: 'sans-serif', letterSpacing: '0.06em' }}
           >
-            WATERMELON
+            MELONUI
           </span>
 
           <div

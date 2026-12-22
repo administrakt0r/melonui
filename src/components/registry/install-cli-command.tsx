@@ -21,8 +21,9 @@ interface InstallCliCommandProps {
 const buildShadcnCommand = (pm: PackageManager, componentName: string) => {
   switch (pm) {
     case "npm":
-    case "yarn":
       return `npx shadcn@latest add ${componentName}`;
+    case "yarn":
+      return `yarn dlx shadcn@latest add ${componentName}`;
     case "pnpm":
       return `pnpm dlx shadcn@latest add ${componentName}`;
     case "bun":

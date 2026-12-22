@@ -29,7 +29,7 @@ export default function Hero32({
         </>
     ),
     primaryActionText = "Book a demo",
-    backgroundImage = "https://assets.watermelon.sh/hero-32-bg.avif",
+    backgroundImage = "/media/placeholder-preview.svg",
 }: Hero32Props) {
     // Nav: single element, drops in from top with blur
     const navVariants: Variants = {

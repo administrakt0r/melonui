@@ -31,7 +31,7 @@ interface Hero4Props {
 }
 
 export default function Hero4({
-    brandName = 'Watermelon',
+    brandName = 'MelonUI',
     navLinks = [
         { label: 'Solution', href: '#', hasDropdown: true },
         { label: 'Pricing', href: '#', hasDropdown: true },
@@ -44,13 +44,13 @@ export default function Hero4({
     badgeText = '✦  Trusted by industry leaders',
     headingLine1 = 'Where Innovation',
     headingLine2 = 'Meets Impact.',
-    description = 'Watermelon empowers teams to build, scale, and transform with technology that drives real results.',
+    description = 'MelonUI empowers teams to build, scale, and transform with technology that drives real results.',
     primaryCtaLabel = 'Get Started',
     primaryCtaHref = '#',
     secondaryCtaLabel = 'Watch Demo',
     secondaryCtaHref = '#',
     achievementText = "We've completed over 100+ landmark projects",
-    backgroundImage = 'https://assets.watermelon.sh/hero-5.avif',
+    backgroundImage = '/media/placeholder-preview.svg',
 }: Hero4Props) {
 
     const line1Words = headingLine1.split(' ');
@@ -307,7 +307,7 @@ export default function Hero4({
                             {["wm_alex.png", "wm_olivia.png", "wm_mia.png"].map((i) => (
                                 <div key={i} className="w-7 h-7 md:w-8 md:h-8 rounded-full border-2 border-[#0d0b0f] bg-white/5 backdrop-blur-md overflow-hidden relative">
                                     <img 
-                                        src={`https://assets.watermelon.sh/${i}`} 
+                                        src={`/media/avatar-${['ben', 'alex', 'olivia', 'mia', 'emma'][(Number(i) || 0) % 5]}.svg`} 
                                         alt="User avatar" 
                                         className="absolute inset-0 h-full w-full object-cover opacity-80" 
                                     />

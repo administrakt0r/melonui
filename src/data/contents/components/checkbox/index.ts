@@ -39,7 +39,7 @@ export const variants: UiVariant[] = [
     title: "Checkbox 1",
     description: "Basic checkbox with a sky blue checked state and a clickable label beside it.",
     component: Checkbox1,
-    cli: "npx shadcn@latest add https://registry.watermelon.sh/r/checkbox-1.json",
+    cli: "npx shadcn@latest add https://melonui.pages.dev/r/checkbox-1.json",
     code: code1,
   },
   {
@@ -47,7 +47,7 @@ export const variants: UiVariant[] = [
     title: "Checkbox 2",
     description: "Checkbox that starts in an indeterminate state with a minus sign, plus a label and helper text.",
     component: Checkbox2,
-    cli: "npx shadcn@latest add https://registry.watermelon.sh/r/checkbox-2.json",
+    cli: "npx shadcn@latest add https://melonui.pages.dev/r/checkbox-2.json",
     code: code2,
   },
   {
@@ -55,7 +55,7 @@ export const variants: UiVariant[] = [
     title: "Checkbox 3",
     description: "Checkbox with a dashed border that fills sky blue when checked.",
     component: Checkbox3,
-    cli: "npx shadcn@latest add https://registry.watermelon.sh/r/checkbox-3.json",
+    cli: "npx shadcn@latest add https://melonui.pages.dev/r/checkbox-3.json",
     code: code3,
   },
   {
@@ -63,7 +63,7 @@ export const variants: UiVariant[] = [
     title: "Checkbox 4",
     description: "To-do style checkbox that strikes through and greys out its label when checked.",
     component: Checkbox4,
-    cli: "npx shadcn@latest add https://registry.watermelon.sh/r/checkbox-4.json",
+    cli: "npx shadcn@latest add https://melonui.pages.dev/r/checkbox-4.json",
     code: code4,
   },
   {
@@ -71,7 +71,7 @@ export const variants: UiVariant[] = [
     title: "Checkbox 5",
     description: "Three checkboxes side by side in default, medium and large sizes.",
     component: Checkbox5,
-    cli: "npx shadcn@latest add https://registry.watermelon.sh/r/checkbox-5.json",
+    cli: "npx shadcn@latest add https://melonui.pages.dev/r/checkbox-5.json",
     code: code5,
   },
   {
@@ -79,7 +79,7 @@ export const variants: UiVariant[] = [
     title: "Checkbox 6",
     description: "Selectable chip checkboxes for snack options, where the tick only appears inside selected chips.",
     component: Checkbox6,
-    cli: "npx shadcn@latest add https://registry.watermelon.sh/r/checkbox-6.json",
+    cli: "npx shadcn@latest add https://melonui.pages.dev/r/checkbox-6.json",
     code: code6,
   },
   {
@@ -87,7 +87,7 @@ export const variants: UiVariant[] = [
     title: "Checkbox 7",
     description: "Checkbox with a bold label and a smaller terms description underneath it.",
     component: Checkbox7,
-    cli: "npx shadcn@latest add https://registry.watermelon.sh/r/checkbox-7.json",
+    cli: "npx shadcn@latest add https://melonui.pages.dev/r/checkbox-7.json",
     code: code7,
   },
   {
@@ -95,7 +95,7 @@ export const variants: UiVariant[] = [
     title: "Checkbox 8",
     description: "Horizontal group of checkboxes under a Team roles heading for picking several options.",
     component: Checkbox8,
-    cli: "npx shadcn@latest add https://registry.watermelon.sh/r/checkbox-8.json",
+    cli: "npx shadcn@latest add https://melonui.pages.dev/r/checkbox-8.json",
     code: code8,
   },
   {
@@ -103,7 +103,7 @@ export const variants: UiVariant[] = [
     title: "Checkbox 9",
     description: "Vertical checkbox list of focus areas with an icon next to each option label.",
     component: Checkbox9,
-    cli: "npx shadcn@latest add https://registry.watermelon.sh/r/checkbox-9.json",
+    cli: "npx shadcn@latest add https://melonui.pages.dev/r/checkbox-9.json",
     code: code9,
   },
   {
@@ -111,7 +111,7 @@ export const variants: UiVariant[] = [
     title: "Checkbox 10",
     description: "Three slightly larger checkboxes in red, sky blue and green for destructive, info and success.",
     component: Checkbox10,
-    cli: "npx shadcn@latest add https://registry.watermelon.sh/r/checkbox-10.json",
+    cli: "npx shadcn@latest add https://melonui.pages.dev/r/checkbox-10.json",
     code: code10,
   },
   {
@@ -119,7 +119,7 @@ export const variants: UiVariant[] = [
     title: "Checkbox 11",
     description: "Icon checkboxes using triangle, diamond and hexagon shapes that fill with colour when checked.",
     component: Checkbox11,
-    cli: "npx shadcn@latest add https://registry.watermelon.sh/r/checkbox-11.json",
+    cli: "npx shadcn@latest add https://melonui.pages.dev/r/checkbox-11.json",
     code: code11,
   },
   {
@@ -127,7 +127,7 @@ export const variants: UiVariant[] = [
     title: "Checkbox 12",
     description: "Round coloured checkboxes in red, blue and green that show a white circle check when ticked.",
     component: Checkbox12,
-    cli: "npx shadcn@latest add https://registry.watermelon.sh/r/checkbox-12.json",
+    cli: "npx shadcn@latest add https://melonui.pages.dev/r/checkbox-12.json",
     code: code12,
   },
   {
@@ -135,7 +135,7 @@ export const variants: UiVariant[] = [
     title: "Checkbox 13",
     description: "Settings option cards with a checkbox, label and description that tint blue when selected.",
     component: Checkbox13,
-    cli: "npx shadcn@latest add https://registry.watermelon.sh/r/checkbox-13.json",
+    cli: "npx shadcn@latest add https://melonui.pages.dev/r/checkbox-13.json",
     code: code13,
   },
   {
@@ -143,7 +143,7 @@ export const variants: UiVariant[] = [
     title: "Checkbox 14",
     description: "Bordered list of skills with an icon and label on the left and a checkbox on the right.",
     component: Checkbox14,
-    cli: "npx shadcn@latest add https://registry.watermelon.sh/r/checkbox-14.json",
+    cli: "npx shadcn@latest add https://melonui.pages.dev/r/checkbox-14.json",
     code: code14,
   },
   {
@@ -151,7 +151,7 @@ export const variants: UiVariant[] = [
     title: "Checkbox 15",
     description: "Parent and child checkbox tree where Select all shows an indeterminate state for partial picks.",
     component: Checkbox15,
-    cli: "npx shadcn@latest add https://registry.watermelon.sh/r/checkbox-15.json",
+    cli: "npx shadcn@latest add https://melonui.pages.dev/r/checkbox-15.json",
     code: code15,
   },
   {
@@ -159,7 +159,7 @@ export const variants: UiVariant[] = [
     title: "Checkbox 16",
     description: "Consent checkbox with a description and Reset and Continue buttons, Continue disabled until checked.",
     component: Checkbox16,
-    cli: "npx shadcn@latest add https://registry.watermelon.sh/r/checkbox-16.json",
+    cli: "npx shadcn@latest add https://melonui.pages.dev/r/checkbox-16.json",
     code: code16,
   }
 ];

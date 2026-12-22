@@ -5,7 +5,7 @@ const Button15 = () => {
   return (
     <div className="flex h-12  items-center overflow-hidden rounded-lg border px-1">
       <p className="text-muted-foreground max-w-56 truncate overflow-hidden px-1 text-sm">
-        https://watermelon-ui.com/
+        https://melonui.pages.dev/
       </p>
       <Button
         size="icon"

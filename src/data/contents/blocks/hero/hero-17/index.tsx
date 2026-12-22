@@ -86,7 +86,7 @@ const imageVariants: Variants = {
 
 
 export default function Hero17({
-  brandName = 'Watermelon',
+  brandName = 'MelonUI',
   navLinks = navLinksDefault,
   eyebrow = 'NATURE DRIVEN DESIGN',
   headingLine1Prefix = 'Transform Your',
@@ -102,7 +102,7 @@ export default function Hero17({
   signupLabel = 'Sign Up',
   signupHref = '#',
   scrollLabel = 'Scroll for Depth',
-  backgroundImage = 'https://assets.watermelon.sh/hero-17-bg.avif',
+  backgroundImage = '/media/placeholder-preview.svg',
 }: Hero17Props) {
   return (
     <section className="relative isolate min-h-screen overflow-hidden font-sans text-neutral-950 antialiased">

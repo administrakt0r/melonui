@@ -311,7 +311,7 @@ export default function Footer28() {
           >
             <LogoIcon className="size-8 flex-shrink-0" />
             <span className="text-base font-semibold tracking-wide text-white select-none">
-              Watermelon
+              MelonUI
             </span>
           </motion.div>
 
@@ -490,7 +490,7 @@ export default function Footer28() {
                 letterSpacing="-0.025em"
                 fill="url(#f28-wordmark-gradient)"
               >
-                WATERMELON
+                MELONUI
               </text>
             </svg>
           </motion.div>

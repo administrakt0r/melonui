@@ -1,24 +1,21 @@
 {
-  "name": "watermelon-platform",
+  "name": "melonui",
   "private": true,
   "version": "0.0.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "bun run sitemap && bun run generate:og && bun run generate:mcp-catalog && bun run generate:ops && bun run generate:shadcn-registry && tsc -b && vite build && cp dist/index.html dist/404.html",
+    "build": "bun run sitemap && bun run generate:mcp-catalog && bun run generate:og && bun run generate:ops && bun run generate:shadcn-registry && tsc -b && vite build && cp dist/index.html dist/404.html",
     "lint": "eslint .",
     "preview": "vite preview",
     "sitemap": "bun run scripts/generate-sitemap.ts",
-    "deploy": "bun run build && bun run scripts/check-analytics-build.ts && npx wrangler deploy",
+    "sync:upstream": "bun run scripts/sync-upstream.ts",
+    "deploy": "bun run build && npx wrangler pages deploy dist --project-name=melonui --branch=main",
     "generate:mcp-catalog": "bun run scripts/generate-mcp-catalog.ts",
     "generate:ops": "bun run scripts/generate-ops-manifest.ts",
     "generate:og": "bun run scripts/generate-og-images.tsx",
-    "generate:star-history": "bun run scripts/generate-star-history.ts",
     "generate:shadcn-registry": "bun run scripts/generate-shadcn-registry.ts",
-    "prepare": "husky",
-    "mcp": "bun run generate:mcp-catalog && bun run mcp/server.ts",
-    "mcp:dev": "bun run generate:mcp-catalog && bunx wrangler dev --config wrangler.mcp.toml",
-    "mcp:deploy": "bun run generate:mcp-catalog && bunx wrangler deploy --config wrangler.mcp.toml"
+    "prepare": "husky"
   },
   "dependencies": {
     "@base-ui/react": "^1.8.0",

@@ -9,15 +9,15 @@ export default function Hero1Demo() {
   ];
 
   const customSocialLinks = [
-    { label: "LinkedIn", href: "https://linkedin.com/company/watermelon" },
-    { label: "Twitter", href: "https://twitter.com/watermelon" },
-    { label: "GitHub", href: "https://github.com/watermelon" },
+    { label: "LinkedIn", href: "https://linkedin.com/company/melonui" },
+    { label: "Twitter", href: "https://twitter.com/melonui" },
+    { label: "GitHub", href: "https://github.com/melonui" },
   ];
 
   return (
     <div className="bg-background flex min-h-screen w-full flex-col justify-center">
       <Hero1
-        brand="Watermelon"
+        brand="MelonUI"
         navLinks={customNavLinks}
         headline={
           <>
@@ -26,7 +26,7 @@ export default function Hero1Demo() {
             delivery is the speed.
           </>
         }
-        ctaLabel="Explore Watermelon Platform"
+        ctaLabel="Explore MelonUI Platform"
         ctaHref="#"
         description={"Premium UI components and building blocks that accelerate developers' workflows\n and elevate user experiences to next-generation heights."}
         socialLinks={customSocialLinks}

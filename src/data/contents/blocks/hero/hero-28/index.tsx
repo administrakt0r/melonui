@@ -7,10 +7,10 @@ import LogoIcon from '@/assets/logo-icon';
 
 
 const PLACEHOLDER_AVATARS = [
-  'https://assets.watermelon.sh/wm_ben.png',
-  'https://assets.watermelon.sh/wm_alex.png',
-  'https://assets.watermelon.sh/wm_olivia.png',
-  'https://assets.watermelon.sh/wm_mia.png',
+  '/media/avatar-ben.svg',
+  '/media/avatar-alex.svg',
+  '/media/avatar-olivia.svg',
+  '/media/avatar-mia.svg',
 ];
 
 interface Hero28Props {
@@ -34,7 +34,7 @@ export default function Hero28({
   primaryActionText = "Book a call",
   secondaryActionText = "Learn more",
   socialProofText = "200+ Brands Scaled",
-  backgroundImage = "https://assets.watermelon.sh/hero-28.webp",
+  backgroundImage = "/media/placeholder-preview.svg",
 }: Hero28Props) {
   const [activeNav, setActiveNav] = useState("Products");
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -57,10 +57,10 @@ export default function Hero28({
       >
         {/* Logo */}
         <div className="flex items-center justify-center gap-2">
-          {/* Using a stylized SVG to match the floral logo in the reference, while keeping Watermelon branding accessible */}
+          {/* Using a stylized SVG to match the floral logo in the reference, while keeping MelonUI branding accessible */}
           <LogoIcon className="size-8 text-[#FF745E]" />
           <span className="text-lg font-medium tracking-wide text-black">
-            Watermelon
+            MelonUI
           </span>
         </div>
 

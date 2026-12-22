@@ -126,18 +126,18 @@ const cards: Card[] = [
   })),
   // Docs, developer, and company pages.
   ...[
-    ['/installation', 'Docs', 'Installation', 'Set up Watermelon UI in Next.js or Vite and add components with the shadcn CLI.'],
-    ['/framework-support', 'Docs', 'Framework Support', 'Watermelon UI works with Next.js, Vite, Remix, and Astro.'],
-    ['/changelog', 'Docs', 'Changelog', 'The latest components, blocks, and improvements in Watermelon UI.'],
-    ['/developers', 'Developers', 'Watermelon UI for Developers', 'Public API, OpenAPI, llms.txt, sitemap, and a hosted MCP server.'],
+    ['/installation', 'Docs', 'Installation', 'Set up MelonUI in Next.js or Vite and add components with the shadcn CLI.'],
+    ['/framework-support', 'Docs', 'Framework Support', 'MelonUI works with Next.js, Vite, Remix, and Astro.'],
+    ['/changelog', 'Docs', 'Changelog', 'The latest components, blocks, and improvements in MelonUI.'],
+    ['/developers', 'Developers', 'MelonUI for Developers', 'Public API, OpenAPI, llms.txt, sitemap, and a hosted MCP server.'],
     ['/developers/auth', 'Developers', 'Authentication', 'Public, read-only APIs and MCP. No API key required.'],
-    ['/developers/mcp', 'Developers', 'Watermelon MCP Server', 'Connect Claude, Cursor, or Codex to the free hosted MCP server.'],
+    ['/developers/mcp', 'Developers', 'MelonUI MCP Server', 'Connect Claude, Cursor, or Codex to the free hosted MCP server.'],
     ['/developers/status', 'Developers', 'Status and Integrations', 'Endpoints, build metadata, and connection guidance.'],
-    ['/about', 'About', 'About Watermelon UI', 'Open-source React components, blocks, and dashboards built for the community.'],
+    ['/about', 'About', 'About MelonUI', 'Open-source React components, blocks, and dashboards built for the community.'],
     ['/contact', 'About', 'Contact', 'Support, partnerships, sponsorship, and reports.'],
-    ['/privacy', 'Legal', 'Privacy Policy', 'How Watermelon UI handles analytics and usage data.'],
-    ['/terms', 'Legal', 'Terms of Use', 'Rules for using Watermelon UI and its code examples.'],
-    ['/copyright', 'Legal', 'Copyright and Attribution', 'Watermelon UI copyright, inspiration, and attribution policy.'],
+    ['/privacy', 'Legal', 'Privacy Policy', 'How MelonUI handles analytics and usage data.'],
+    ['/terms', 'Legal', 'Terms of Use', 'Rules for using MelonUI and its code examples.'],
+    ['/copyright', 'Legal', 'Copyright and Attribution', 'MelonUI copyright, inspiration, and attribution policy.'],
   ].map(([p, eyebrow, title, description]) => ({ path: p, eyebrow, title, description })),
   ...[
     ['/home', 'Catalog', 'React components, dashboards, and blocks'],
@@ -183,7 +183,7 @@ function CardImage({ card }: { card: Card }) {
     >
       <div style={{ display: 'flex', alignItems: 'center', gap: 16 }}>
         <img src={logo} width={48} height={48} style={{ borderRadius: 12 }} />
-        <span style={{ fontSize: 30, fontWeight: 600 }}>Watermelon UI</span>
+        <span style={{ fontSize: 30, fontWeight: 600 }}>MelonUI</span>
       </div>
       <div style={{ display: 'flex', flexDirection: 'column', gap: 20 }}>
         <span style={{ fontSize: 24, fontWeight: 600, color: LIME, textTransform: 'uppercase', letterSpacing: 2 }}>
@@ -197,7 +197,7 @@ function CardImage({ card }: { card: Card }) {
         </span>
       </div>
       <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: 24, color: '#71717a' }}>
-        <span>ui.watermelon.sh</span>
+        <span>melonui.pages.dev</span>
         <span>Free · Open source · MIT</span>
       </div>
     </div>

@@ -55,13 +55,13 @@ export default function Footer1Demo() {
     <div className="w-full">
       <Footer1
         logo={<LogoIcon className="size-8" />}
-        brandName="Watermelon"
+        brandName="MelonUI"
         newsletterTitle="Stay in the loop."
         newsletterDescription="By subscribing you agree to our Terms & Conditions and Privacy Policy. You can unsubscribe at any time."
         newsletterPlaceholder="Enter your email"
         newsletterButtonText="Subscribe"
         linkGroups={linkGroups}
-        copyright="© 2026 Watermelon, Inc. All rights reserved."
+        copyright="© 2026 MelonUI, Inc. All rights reserved."
       />
     </div>
   );

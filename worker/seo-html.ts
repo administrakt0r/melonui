@@ -272,7 +272,7 @@ function usageHtml(name: string, install?: string, dependencies?: string[]) {
     deps.length
       ? `<p>Dependencies installed with it: ${deps.map((d) => `<code>${escapeHtml(d)}</code>`).join(', ')}.</p>`
       : '',
-    '<p>The code is yours: it lives in your repository, so there is no runtime package to keep updated. Watermelon UI is free and open source under the MIT license.</p>',
+    '<p>The code is yours: it lives in your repository, so there is no runtime package to keep updated. MelonUI is free and open source under the MIT license.</p>',
   ].join('');
 }
 
@@ -505,13 +505,13 @@ const staticPages: Record<string, { title: string; description: string; kind?: C
   },
   '/components': {
     title: 'Base React Components for Tailwind CSS',
-    description: 'Browse all Watermelon UI base components. Live-rendered, copy-paste ready React components for Tailwind CSS, installable with the shadcn CLI.',
+    description: 'Browse all MelonUI base components. Live-rendered, copy-paste ready React components for Tailwind CSS, installable with the shadcn CLI.',
     kind: 'components',
   },
   '/animated-components': {
     title: 'Animated Components',
     description:
-      'Browse all Watermelon UI animated components. High-quality, customizable React components with motion, built with Tailwind CSS for modern web apps.',
+      'Browse all MelonUI animated components. High-quality, customizable React components with motion, built with Tailwind CSS for modern web apps.',
     kind: 'animated-components',
   },
   '/blocks': {
@@ -533,20 +533,20 @@ const staticPages: Record<string, { title: string; description: string; kind?: C
   },
   '/installation': {
     title: 'Installation Guide for the shadcn CLI',
-    description: 'Get started with Watermelon UI. Build modern, responsive projects with shadcn and Watermelon components, each installed through the shadcn CLI.',
+    description: 'Get started with MelonUI. Build modern, responsive projects with shadcn and MelonUI components, each installed through the shadcn CLI.',
   },
   '/framework-support': {
     title: 'Framework Support',
     description:
-      'Watermelon UI works with all major React frameworks including Next.js, Vite, Remix, and Astro. Check compatibility and setup guides.',
+      'MelonUI works with all major React frameworks including Next.js, Vite, Remix, and Astro. Check compatibility and setup guides.',
   },
   '/changelog': {
     title: 'Changelog: Releases and Updates',
-    description: 'Stay updated with the latest changes and improvements to Watermelon UI: new React components, blocks, dashboards, templates, and fixes in each release.',
+    description: 'Stay updated with the latest changes and improvements to MelonUI: new React components, blocks, dashboards, templates, and fixes in each release.',
   },
   '/copyright': {
     title: 'Copyright & Attribution Policy',
-    description: 'Watermelon UI copyright, inspiration, and attribution policy: how we credit the designs that inspire our work and how to report a concern about a component.',
+    description: 'MelonUI copyright, inspiration, and attribution policy: how we credit the designs that inspire our work and how to report a concern about a component.',
   },
 };
 
@@ -574,7 +574,7 @@ const staticBodies: Record<string, (h1: string, description: string) => string> 
       list([
         { title: 'Installation', href: '/installation', description: staticPages['/installation'].description },
         { title: 'Framework support', href: '/framework-support', description: 'Next.js and Vite are fully supported; any React 18+ project with Tailwind CSS v4 works.' },
-        { title: 'Guides', href: '/guides', description: 'How-tos for building interfaces with Watermelon UI and shadcn/ui.' },
+        { title: 'Guides', href: '/guides', description: 'How-tos for building interfaces with MelonUI and shadcn/ui.' },
         { title: 'Changelog', href: '/changelog', description: 'New components, blocks, and fixes in each release.' },
       ]),
     ].join(''),
@@ -583,12 +583,12 @@ const staticBodies: Record<string, (h1: string, description: string) => string> 
       `<h1>${escapeHtml(h1)}</h1>`,
       `<p>${escapeHtml(description)}</p>`,
       '<h2>Start a new project</h2>',
-      '<p>Initialize a new project with the shadcn CLI, choosing the Next.js or Vite template, then add Watermelon components.</p>',
+      '<p>Initialize a new project with the shadcn CLI, choosing the Next.js or Vite template, then add MelonUI components.</p>',
       installStep('npx shadcn@latest init --template next'),
       installStep('npx shadcn@latest init --template vite'),
-      '<h2>Add a Watermelon component</h2>',
-      '<p>Use the CLI to pull any component straight into your project from the Watermelon registry:</p>',
-      installStep('npx shadcn@latest add https://registry.watermelon.sh/r/card-split-accordian.json'),
+      '<h2>Add a MelonUI component</h2>',
+      '<p>Use the CLI to pull any component straight into your project from the MelonUI registry:</p>',
+      installStep('npx shadcn@latest add https://melonui.pages.dev/r/card-split-accordian.json'),
       '<p>pnpm, yarn, and bun work too: <code>pnpm dlx</code>, <code>yarn dlx</code>, or <code>bunx --bun</code> in place of <code>npx</code>.</p>',
       '<h2>Add to an existing project</h2>',
       '<p>Make sure shadcn/ui is initialized in the project, then add any component with the same command. Once installed, import and use it like any other shadcn component.</p>',
@@ -599,7 +599,7 @@ const staticBodies: Record<string, (h1: string, description: string) => string> 
   '/framework-support': (h1) =>
     [
       `<h1>${escapeHtml(h1)}</h1>`,
-      '<p>Watermelon UI components work with any React-based framework that supports Tailwind CSS v4.</p>',
+      '<p>MelonUI components work with any React-based framework that supports Tailwind CSS v4.</p>',
       '<h2>Supported frameworks</h2>',
       `<table><thead><tr><th>Framework</th><th>Version</th><th>Status</th><th>Notes</th></tr></thead><tbody>${frameworks
         .map(
@@ -634,7 +634,7 @@ const staticBodies: Record<string, (h1: string, description: string) => string> 
       '<p>We do not intentionally take proprietary source code from other creators. We may reference visuals as inspiration and implement from scratch.</p>',
       '<p>When a source is known, we add explicit credit under “Inspired By”.</p>',
       '<h2>If you own a design featured here</h2>',
-      '<p>If you believe a design shown on this site is yours and is used without proper permission or attribution, email us at <a href="mailto:watermeloncorpui@gmail.com">watermeloncorpui@gmail.com</a> with proof. Please include direct source links, publication dates, repository or file history, and any other evidence that helps verify ownership.</p>',
+      '<p>If you believe a design shown on this site is yours and is used without proper permission or attribution, email us at <a href="mailto:hello@melonui.pages.dev">hello@melonui.pages.dev</a> with proof. Please include direct source links, publication dates, repository or file history, and any other evidence that helps verify ownership.</p>',
       '<h2>Review timeline</h2>',
       '<p>We aim to resolve valid reports within 7-15 days. Actions may include adding credit, updating implementation, or removing content.</p>',
     ].join(''),

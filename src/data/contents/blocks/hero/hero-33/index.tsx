@@ -17,7 +17,7 @@ export interface Hero33Props {
 }
 
 export default function Hero33({
-  logoText = 'Watermelon',
+  logoText = 'MelonUI',
   navItems = ['Flights', 'Destinations', 'Pricing', 'Contact'],
   primaryActionText = 'Explore Flights',
   secondaryActionText = 'Learn More',
@@ -34,7 +34,7 @@ export default function Hero33({
       description: 'Marvel at the world from\nnew heights',
     },
   ],
-  backgroundImage = 'https://assets.watermelon.sh/hero-33-bg.avif',
+  backgroundImage = '/media/placeholder-preview.svg',
 }: Hero33Props) {
   // Nav: quick fade+blur slide
   const navVariants: Variants = {

@@ -67,7 +67,7 @@ export function Navigation4() {
               </svg>
             </div>
             <span className="text-lg font-bold tracking-tight text-neutral-900 lg:hidden dark:text-white">
-              Watermelon
+              MelonUI
             </span>
           </div>
 
@@ -343,7 +343,7 @@ export function Navigation4() {
                         </svg>
                       </div>
                       <span className="text-xl font-bold tracking-tight text-neutral-900 dark:text-white">
-                        Watermelon
+                        MelonUI
                       </span>
                     </div>
                   </div>

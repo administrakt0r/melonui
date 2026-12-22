@@ -41,7 +41,7 @@ export default function NotFoundPage() {
         <p className="mt-10 text-xs text-muted-foreground/60">
           Think this is a bug?{" "}
           <a
-            href="mailto:watermeloncorpui@gmail.com"
+            href="mailto:hello@melonui.pages.dev"
             className="underline underline-offset-4 hover:text-muted-foreground transition-colors"
           >
             Let us know

@@ -30,7 +30,7 @@ const defaultNavItems: Hero10NavItem[] = [
   { label: 'FAQs', href: '#' },
 ];
 
-const defaultBackground = 'https://assets.watermelon.sh/hero-10-bg.avif';
+const defaultBackground = '/media/placeholder-preview.svg';
 
 const headerVariants: Variants = {
   hidden: { opacity: 0, y: -16, filter: 'blur(8px)' },
@@ -83,7 +83,7 @@ function MobileMenuIcon() {
 }
 
 export function Hero10({
-  brandName = 'Watermelon',
+  brandName = 'MelonUI',
   navItems = defaultNavItems,
   ctaText = 'Sign up',
   ctaHref = '#',

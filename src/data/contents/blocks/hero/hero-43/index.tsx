@@ -103,9 +103,9 @@ const featureCardVariants: Variants = {
 
 // ─── Feature data ──────────────────────────────────────────────────────────
 const FEATURES = [
-  "Everyone needs a Watermelon, not everyone has one.",
-  "Everyone needs a Watermelon, not everyone has one.",
-  "Everyone needs a Watermelon, not everyone has one.",
+  "Everyone needs a MelonUI, not everyone has one.",
+  "Everyone needs a MelonUI, not everyone has one.",
+  "Everyone needs a MelonUI, not everyone has one.",
 ] as const;
 
 // ─── Component ─────────────────────────────────────────────────────────────
@@ -132,7 +132,7 @@ export default function Hero43() {
           className="pointer-events-none absolute inset-0 z-0 will-change-transform select-none"
         >
           <img
-            src="https://assets.watermelon.sh/bg-hero-43.avif"
+            src="/media/placeholder-preview.svg"
             alt="Peaceful illustrated landscape with a lone golden autumn tree on rolling green hills under a blue-peach sky"
             className="h-full w-full object-cover object-center"
           />
@@ -150,7 +150,7 @@ export default function Hero43() {
             aria-label="Primary navigation"
           >
             {/* Wordmark — Geist Mono, no icon */}
-            <div className="flex items-center gap-2.5"><LogoIcon className="h-6 w-6 text-stone-500" /><span className="text-lg font-medium tracking-tight" style={{ color: TEXT_DARK, fontFamily: FONT }}>Watermelon</span></div>
+            <div className="flex items-center gap-2.5"><LogoIcon className="h-6 w-6 text-stone-500" /><span className="text-lg font-medium tracking-tight" style={{ color: TEXT_DARK, fontFamily: FONT }}>MelonUI</span></div>
 
             {/* Center nav links — hidden below md */}
             <nav
@@ -202,7 +202,7 @@ export default function Hero43() {
                   variants={headlineLineVariants}
                   className="block will-change-transform"
                 >
-                  Watermelon lets you automate your
+                  MelonUI lets you automate your
                 </motion.span>
                 {/* Line 2 */}
                 <motion.span
@@ -221,7 +221,7 @@ export default function Hero43() {
                 className="mt-4 text-sm leading-[1.6] font-normal text-pretty will-change-transform sm:text-base"
                 style={{ color: "#44403c", fontFamily: FONT }} // stone-700
               >
-                Watermelon can help you with things like CRM enrichment
+                MelonUI can help you with things like CRM enrichment
               </motion.p>
 
               {/* CTA button */}
@@ -235,7 +235,7 @@ export default function Hero43() {
                   className="group flex min-h-[42px] items-center gap-2.5 rounded-lg pl-5 pr-4 py-2.5 text-sm font-medium text-white shadow-[0_1px_3px_rgba(0,0,0,0.20),0_4px_12px_rgba(0,0,0,0.14),inset_0_1px_0_rgba(255,255,255,0.12)] transition-[transform,background-color,box-shadow] duration-150 ease-out hover:shadow-[0_2px_6px_rgba(0,0,0,0.25),0_8px_20px_rgba(0,0,0,0.18)] active:scale-[0.96]"
                   style={{ backgroundColor: TEAL_CTA, fontFamily: FONT }}
                 >
-                  Get Watermelon
+                  Get MelonUI
                   <ArrowRight
                     className="h-4 w-4 shrink-0 transition-transform duration-150 ease-out group-hover:translate-x-0.5"
                     aria-hidden="true"

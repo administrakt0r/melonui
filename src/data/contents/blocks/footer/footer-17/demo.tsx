@@ -31,9 +31,9 @@ export default function Footer17Demo() {
   ];
 
   const customSocialLinks = [
-    { label: "LINKEDIN", href: "https://linkedin.com/company/watermelon" },
-    { label: "TWITTER", href: "https://twitter.com/watermelon" },
-    { label: "GITHUB", href: "https://github.com/watermelon" },
+    { label: "LINKEDIN", href: "https://linkedin.com/company/melonui" },
+    { label: "TWITTER", href: "https://twitter.com/melonui" },
+    { label: "GITHUB", href: "https://github.com/melonui" },
     { label: "DRIBBBLE", href: "#" },
   ];
 
@@ -47,10 +47,10 @@ export default function Footer17Demo() {
     <div className="flex w-full items-end bg-neutral-950">
       <Footer17
         heading={"Connect\nwith us."}
-        brandName="Watermelon"
+        brandName="MelonUI"
         navColumns={customNavColumns}
         socialLinks={customSocialLinks}
-        legalText="© 2026 Watermelon Corp. — Premium UI components and building blocks that accelerate developer workflows. All rights reserved."
+        legalText="© 2026 MelonUI Corp. — Premium UI components and building blocks that accelerate developer workflows. All rights reserved."
         bottomLinks={customBottomLinks}
       />
     </div>

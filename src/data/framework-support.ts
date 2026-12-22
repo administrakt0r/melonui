@@ -22,7 +22,7 @@ export const frameworks: Framework[] = [
     name: 'Vite + React',
     version: '5+',
     status: 'full',
-    notes: 'Recommended setup — this is what Watermelon UI is built with.',
+    notes: 'Recommended setup — this is what MelonUI is built with.',
   },
 ];
 

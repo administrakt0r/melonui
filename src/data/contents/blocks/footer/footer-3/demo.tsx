@@ -49,11 +49,11 @@ export default function Footer3Demo() {
     <div className="w-full ">
       <Footer3
         logo={<LogoIcon className="size-8" />}
-        brandName="Watermelon"
+        brandName="MelonUI"
         description="Accelerate your digital transformation with our cutting-edge cloud infrastructure and tools."
         socialLinks={socialLinks}
         linkGroups={linkGroups}
-        copyright="© 2026 Watermelon. All rights reserved."
+        copyright="© 2026 MelonUI. All rights reserved."
         legalLinks={legalLinks}
       />
     </div>

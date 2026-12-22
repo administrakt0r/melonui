@@ -55,7 +55,7 @@ const gridItem: Variants = {
 };
 
 export default function Footer22({
-    brandName = "WATERMELON",
+    brandName = "MELONUI",
     offerColumns = [
         {
             title: "OFFER",
@@ -98,7 +98,7 @@ export default function Footer22({
     newsletterDescription = "Sign up for our monthly newsletter. That's it!",
     contactHeading = "Contact Us",
     contactDescription = "Receive calm nature wrapped in moonlight silence.",
-    emailContact = "Watermelon@business.com",
+    emailContact = "MelonUI@business.com",
     bottomLinks = [
         { label: "About", href: "#" },
         { label: "Support", href: "#" },

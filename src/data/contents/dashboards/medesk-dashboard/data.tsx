@@ -6,11 +6,11 @@ import {
   PillIcon,
 } from 'lucide-react'
 const staffHarrison =
-  'https://assets.watermelon.sh/components/doc-harrison-profile-picture.png'
+  '/media/avatar-alex.svg'
 const staffJefferson =
-  'https://assets.watermelon.sh/components/doc-jeff-profile-picture.png'
+  '/media/avatar-alex.svg'
 const staffPatel =
-  'https://assets.watermelon.sh/components/doc-anjali-profile-picture.png'
+  '/media/avatar-alex.svg'
 import * as Icons from './components/medesk/icons'
 
 export type NavIcon = ComponentType<SVGProps<SVGSVGElement>>

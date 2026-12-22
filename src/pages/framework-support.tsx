@@ -42,14 +42,14 @@ export default function FrameworkSupportPage() {
     <>
       <SEOHead
         title="Framework Support"
-        description="Watermelon UI works with all major React frameworks including Next.js, Vite, Remix, and Astro. Check compatibility and setup guides."
+        description="MelonUI works with all major React frameworks including Next.js, Vite, Remix, and Astro. Check compatibility and setup guides."
         keywords="Next.js, React, Vite, Remix, Astro, frameworks, compatibility"
       />
 
       <DocPage>
         <DocHeader
           title="Framework Support"
-          description="Watermelon UI components work with any React-based framework that supports Tailwind CSS v4."
+          description="MelonUI components work with any React-based framework that supports Tailwind CSS v4."
         />
 
         {/* ── Frameworks table ── */}

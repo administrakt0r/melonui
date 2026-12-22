@@ -48,7 +48,7 @@ const DEFAULT_SOCIAL: SocialLink[] = [
 ];
 
 export function Hero2({
-    brand = "Watermelon",
+    brand = "MelonUI",
     navLinks = DEFAULT_NAV,
     headline = (
         <>
@@ -90,7 +90,7 @@ export function Hero2({
             <div className="absolute inset-0 z-0">
                 <img
                     src={
-                    "https://assets.watermelon.sh/hero-2.avif"
+                    "/media/placeholder-preview.svg"
                     }
                     alt="Background"
                     className="absolute inset-0 h-full w-full object-cover object-right md:object-center opacity-100"

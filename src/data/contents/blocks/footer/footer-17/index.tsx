@@ -49,7 +49,7 @@ export interface Footer17Props {
 
 export default function Footer17({
   heading = 'Connect\nwith us.',
-  brandName = 'Watermelon',
+  brandName = 'MelonUI',
   navColumns = [
     {
       title: 'Menu',

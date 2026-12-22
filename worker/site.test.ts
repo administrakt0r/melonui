@@ -8,7 +8,7 @@ const mockEnv = {
     fetch(_request: Request | string) {
       return Promise.resolve(
         new Response(
-          '<!doctype html><html><head><title>Watermelon UI — Premium React Components, Dashboards & Blocks</title><meta name="description" content="Base description" /></head><body><noscript><main class="agent-preload" id="agent-preload"><h1>Default</h1></main></noscript></body></html>',
+          '<!doctype html><html><head><title>MelonUI — Premium React Components, Dashboards & Blocks</title><meta name="description" content="Base description" /></head><body><noscript><main class="agent-preload" id="agent-preload"><h1>Default</h1></main></noscript></body></html>',
           {
             headers: { 'Content-Type': 'text/html; charset=utf-8' },
           },
@@ -46,19 +46,19 @@ describe('agent page content', () => {
 
   it('publishes named agent pages for auth and MCP docs', () => {
     expect(agentPages['/developers/auth']?.title).toBe(
-      'API and MCP Authentication Docs | Watermelon UI',
+      'API and MCP Authentication Docs | MelonUI',
     );
     expect(agentPages['/developers/auth']?.markdown).toContain(
       'do not require authentication',
     );
     expect(agentPages['/developers/mcp']?.title).toBe(
-      'MCP Server Setup for AI Coding Agents | Watermelon UI',
+      'MCP Server Setup for AI Coding Agents | MelonUI',
     );
     expect(agentPages['/developers/mcp']?.markdown).toContain(
-      'https://mcp.watermelon.sh/mcp',
+      'https://melonui.pages.dev',
     );
     expect(agentPages['/developers/status']?.title).toBe(
-      'Status, Endpoints and Integrations | Watermelon UI',
+      'Status, Endpoints and Integrations | MelonUI',
     );
     expect(agentPages['/developers/status']?.markdown).toContain(
       '/api/v1/status',
@@ -80,7 +80,7 @@ describe('site worker', () => {
 
   it('serves AI crawlers the same HTML as browsers unless they ask for markdown', async () => {
     const response = await siteWorker.fetch(
-      new Request('https://ui.watermelon.sh/about', {
+      new Request('https://melonui.pages.dev/about', {
         headers: { 'User-Agent': 'Mozilla/5.0 (compatible; GPTBot/1.2)' },
       }),
       mockEnv,
@@ -91,7 +91,7 @@ describe('site worker', () => {
 
   it('returns markdown 404s to clients that ask for markdown', async () => {
     const response = await siteWorker.fetch(
-      new Request('https://ui.watermelon.sh/does-not-exist', {
+      new Request('https://melonui.pages.dev/does-not-exist', {
         headers: { Accept: 'text/markdown' },
       }),
       mockEnv,
@@ -107,7 +107,7 @@ describe('site worker', () => {
 
   it('returns real html 404s for browser-style requests', async () => {
     const response = await siteWorker.fetch(
-      new Request('https://ui.watermelon.sh/does-not-exist', {
+      new Request('https://melonui.pages.dev/does-not-exist', {
         headers: { Accept: 'text/html' },
       }),
       mockEnv,
@@ -119,11 +119,11 @@ describe('site worker', () => {
 
   it('serves generated embedded preview routes without weakening 404s', async () => {
     const previewResponse = await siteWorker.fetch(
-      new Request('https://ui.watermelon.sh/preview/dashboard/agndex-dashboard'),
+      new Request('https://melonui.pages.dev/preview/dashboard/agndex-dashboard'),
       mockEnv,
     );
     const missingPreviewResponse = await siteWorker.fetch(
-      new Request('https://ui.watermelon.sh/preview/dashboard/does-not-exist'),
+      new Request('https://melonui.pages.dev/preview/dashboard/does-not-exist'),
       mockEnv,
     );
 
@@ -134,7 +134,7 @@ describe('site worker', () => {
 
   it('supports versioned catalog routes with rate-limit headers', async () => {
     const response = await siteWorker.fetch(
-      new Request('https://ui.watermelon.sh/api/v1/catalog/summary'),
+      new Request('https://melonui.pages.dev/api/v1/catalog/summary'),
       mockEnv,
     );
 
@@ -146,7 +146,7 @@ describe('site worker', () => {
 
   it('marks legacy unversioned API routes as compatibility aliases', async () => {
     const response = await siteWorker.fetch(
-      new Request('https://ui.watermelon.sh/api/catalog/summary'),
+      new Request('https://melonui.pages.dev/api/catalog/summary'),
       mockEnv,
     );
 
@@ -157,7 +157,7 @@ describe('site worker', () => {
 
   it('returns typed API docs metadata with auth and MCP resources', async () => {
     const response = await siteWorker.fetch(
-      new Request('https://ui.watermelon.sh/api/docs'),
+      new Request('https://melonui.pages.dev/api/docs'),
       mockEnv,
     );
 
@@ -168,19 +168,19 @@ describe('site worker', () => {
     const body = await response.json();
     expect(body.version).toBe('v1');
     expect(body.auth.required).toBe(false);
-    expect(body.auth.docs).toBe('https://ui.watermelon.sh/developers/auth');
+    expect(body.auth.docs).toBe('https://melonui.pages.dev/developers/auth');
     expect(body.resources.mcpDocs).toBe(
-      'https://ui.watermelon.sh/developers/mcp',
+      'https://melonui.pages.dev/developers/mcp',
     );
     expect(body.resources.statusDocs).toBe(
-      'https://ui.watermelon.sh/developers/status',
+      'https://melonui.pages.dev/developers/status',
     );
-    expect(body.endpoints).not.toContain('/api/og?title=Watermelon%20UI');
+    expect(body.endpoints).not.toContain('/api/og?title=MelonUI%20UI');
   });
 
   it('returns machine-readable platform status metadata', async () => {
     const response = await siteWorker.fetch(
-      new Request('https://ui.watermelon.sh/api/v1/status'),
+      new Request('https://melonui.pages.dev/api/v1/status'),
       mockEnv,
     );
 
@@ -188,18 +188,18 @@ describe('site worker', () => {
     expect(response.headers.get('X-API-Version')).toBe('v1');
 
     const body = await response.json();
-    expect(body.product).toBe('Watermelon UI');
+    expect(body.product).toBe('MelonUI');
     expect(body.api.version).toBe('v1');
-    expect(body.mcp.endpoint).toBe('https://mcp.watermelon.sh/mcp');
+    expect(body.mcp.endpoint).toBe('https://melonui.pages.dev');
     expect(body.platformEndpoints.status).toBe(
-      'https://ui.watermelon.sh/developers/status',
+      'https://melonui.pages.dev/developers/status',
     );
     expect(body.build.shortSha).toBeTruthy();
   });
 
   it('supports the versioned API docs alias without deprecation headers', async () => {
     const response = await siteWorker.fetch(
-      new Request('https://ui.watermelon.sh/api/v1/docs'),
+      new Request('https://melonui.pages.dev/api/v1/docs'),
       mockEnv,
     );
 
@@ -210,7 +210,7 @@ describe('site worker', () => {
 
   it('rejects unsupported API versions with a machine-readable error', async () => {
     const response = await siteWorker.fetch(
-      new Request('https://ui.watermelon.sh/api/v2/catalog/summary'),
+      new Request('https://melonui.pages.dev/api/v2/catalog/summary'),
       mockEnv,
     );
 

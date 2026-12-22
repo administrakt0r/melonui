@@ -12,7 +12,7 @@ export default function Hero12Demo() {
   return (
     <div className="bg-background flex min-h-screen w-full flex-col justify-center">
       <Hero3
-        brandName="Watermelon"
+        brandName="MelonUI"
         navLinks={customNavLinks}
         language="EN"
         signUpLabel="Sign up"

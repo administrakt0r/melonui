@@ -97,7 +97,7 @@ const ctaVariants: Variants = {
 };
 
 export default function Hero24({
-  brandName = 'Watermelon',
+  brandName = 'MelonUI',
   navLinks = navLinksDefault,
   headingLine1 = 'Where Vision Begins',
   headingLine2Prefix = 'and Ideas',
@@ -108,7 +108,7 @@ export default function Hero24({
   videoHref = '#',
   loginLabel = 'Login',
   loginHref = '#',
-  backgroundImage = 'https://assets.watermelon.sh/hero-24-bg.avif',
+  backgroundImage = '/media/placeholder-preview.svg',
 }: Hero24Props) {
   return (
     <section className="relative isolate min-h-screen overflow-hidden bg-sky-200 font-sans text-slate-900 antialiased">

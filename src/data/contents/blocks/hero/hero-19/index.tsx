@@ -99,7 +99,7 @@ const buttonVariants: Variants = {
 };
 
 export default function Hero19({
-  brandName = 'Watermelon',
+  brandName = 'MelonUI',
   navLinks = navLinksDefault,
   eyebrow = "We've completed over 100+ landmark projects",
   headingLine1 = 'Build The Future With',
@@ -112,7 +112,7 @@ export default function Hero19({
   bookingLabel = 'Book Demo',
   bookingHref = '#',
   scrollLabel = 'Scroll to Explore',
-  backgroundImage = 'https://assets.watermelon.sh/hero-19-bg.avif',
+  backgroundImage = '/media/placeholder-preview.svg',
 }: Hero19Props) {
   return (
     <section className="relative isolate min-h-screen overflow-hidden font-sans text-white antialiased">

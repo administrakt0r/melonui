@@ -13,7 +13,7 @@ const Button34 = () => {
 
   const handleCopy = async () => {
     try {
-      await navigator.clipboard.writeText('Thank you for using Watermelon UI!');
+      await navigator.clipboard.writeText('Thank you for using MelonUI!');
       setCopied(true);
       setTimeout(() => setCopied(false), 2000);
     } catch (err) {

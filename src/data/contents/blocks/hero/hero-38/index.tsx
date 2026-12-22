@@ -67,7 +67,7 @@ export default function Hero38() {
         className="pointer-events-none absolute inset-0 z-0 will-change-transform select-none"
       >
         <img
-          src="https://assets.watermelon.sh/bg-hero-38.avif"
+          src="/media/placeholder-preview.svg"
           alt="Astronaut looking at a glowing planet"
           className="h-full w-full translate-y-20 object-cover object-bottom"
         />
@@ -85,7 +85,7 @@ export default function Hero38() {
           <div className="flex items-center gap-2.5 text-white">
             <LogoIcon className="size-8" />
             <span className="text-lg font-medium tracking-wide">
-              Watermelon
+              MelonUI
             </span>
           </div>
 

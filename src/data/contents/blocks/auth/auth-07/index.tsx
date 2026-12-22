@@ -53,7 +53,7 @@ export default function Auth7() {
       <div className="flex w-full flex-col lg:w-1/2">
         {/* Header Branding */}
         <div className="p-6 md:p-10 absolute md:top-4 md:left-4 top-2 left-2">
-          <span className="text-lg md:text-xl lg:text-2xl font-bold tracking-tight">WATERMELON</span>
+          <span className="text-lg md:text-xl lg:text-2xl font-bold tracking-tight">MELONUI</span>
         </div>
 
         {/* Form Container */}
@@ -200,7 +200,7 @@ export default function Auth7() {
       <div className="hidden lg:block lg:w-1/2 p-4">
         <div className="relative h-full w-full overflow-hidden rounded-[2rem]">
           <img
-            src="https://assets.watermelon.sh/auth-7.avif"
+            src="/media/placeholder-preview.svg"
             alt="Cloudscape background"
             className="h-full w-full object-cover"
           />

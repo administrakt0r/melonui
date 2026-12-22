@@ -28,7 +28,7 @@ export interface Footer7Props {
 
 export function Footer7({
   logo,
-  brandName = 'Watermelon',
+  brandName = 'MelonUI',
   badgeText = 'Loved by Creators',
   headline = 'Fresh insights, tutorials, and updates delivered to your inbox.',
   inputPlaceholder = 'Enter your email',

@@ -74,7 +74,7 @@ const imageVariants: Variants = {
 };
 
 export default function Hero16({
-  brandName = 'Watermelon',
+  brandName = 'MelonUI',
   navLinks = navLinksDefault,
   badgeText = 'Trusted by 500+ Innovation Teams',
   headingLine1 = 'Build The Future With',
@@ -86,7 +86,7 @@ export default function Hero16({
   secondaryCtaHref = '#',
   demoLabel = 'Book Demo',
   demoHref = '#',
-  backgroundImage = 'https://assets.watermelon.sh/hero-16-bg.avif',
+  backgroundImage = '/media/placeholder-preview.svg',
 }: Hero16Props) {
   return (
     <section className="relative isolate flex min-h-screen w-full overflow-hidden bg-slate-950 text-white antialiased">

@@ -77,7 +77,7 @@ const backgroundVariants: Variants = {
 
 export function Hero8({
   logo,
-  logoText = 'Watermelon',
+  logoText = 'MelonUI',
   navItems = navItemsDefault,
   loginText = 'Login',
   loginHref = '#',
@@ -88,7 +88,7 @@ export function Hero8({
   videoText = 'Watch Video',
   videoHref = '#',
   scrollText = 'Scroll to Discover',
-  backgroundImage = 'https://assets.watermelon.sh/hero-8-bg.avif',
+  backgroundImage = '/media/placeholder-preview.svg',
 }: Hero8Props) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 

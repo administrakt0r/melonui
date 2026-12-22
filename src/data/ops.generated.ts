@@ -2,12 +2,12 @@
 // Do not edit by hand.
 
 export const opsMetadata = {
-  productName: "watermelon-platform",
-  publicProductName: 'Watermelon UI',
+  productName: "melonui",
+  publicProductName: 'MelonUI',
   packageVersion: "0.0.0",
   branch: "main",
-  commitSha: "8b1fc95bc0244a85b05e7aa85a68e60302ad7971",
-  shortSha: "8b1fc95",
-  committedAt: "2026-09-27T01:15:56+05:30",
-  generatedAt: "2026-09-27T01:15:56+05:30",
+  commitSha: "f0305ba246bc68173cafdaee3f9e6657e31d9e3b",
+  shortSha: "f0305ba",
+  committedAt: "2026-12-22T23:54:15+01:00",
+  generatedAt: "2026-12-22T23:54:15+01:00",
 } as const;

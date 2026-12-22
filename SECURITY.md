@@ -12,7 +12,7 @@ Only the latest `main` branch is actively supported with security updates. We re
 
 Please do not report security vulnerabilities through public GitHub issues.
 
-If you believe you have found a security vulnerability in Watermelon Platform, please report it privately to our security team. You can reach out directly via our email or use GitHub's private vulnerability reporting feature on the repository.
+If you believe you have found a security vulnerability in MelonUI Platform, please report it privately to our security team. You can reach out directly via our email or use GitHub's private vulnerability reporting feature on the repository.
 
 We will acknowledge receipt of your vulnerability report as soon as possible and strive to send you regular updates about our progress.
 
@@ -24,4 +24,4 @@ For a prompt and effective response, please include the following in your report
 - The version(s) of the application affected.
 - Possible mitigations or solutions, if known.
 
-Thank you for helping us keep Watermelon Platform safe!
+Thank you for helping us keep MelonUI Platform safe!

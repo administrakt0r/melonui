@@ -8,7 +8,7 @@ import type { SeoPage, SeoTable } from '../types';
  */
 const updated = '2026-09-29';
 
-const watermelon = {
+const melonui = {
   price: 'Free, MIT',
   model: 'Copy-paste, installs with the shadcn CLI',
   styling: 'Tailwind CSS v4',
@@ -16,19 +16,19 @@ const watermelon = {
   sections: '180+ blocks, dashboards, templates',
 };
 
-function glance(name: string, other: Partial<typeof watermelon>): SeoTable {
+function glance(name: string, other: Partial<typeof melonui>): SeoTable {
   const rows: string[][] = [];
-  const labels: Record<keyof typeof watermelon, string> = {
+  const labels: Record<keyof typeof melonui, string> = {
     price: 'Price and license',
     model: 'How you use it',
     styling: 'Styling',
     motion: 'Animated components',
     sections: 'Page sections and dashboards',
   };
-  for (const key of Object.keys(labels) as (keyof typeof watermelon)[]) {
-    if (other[key]) rows.push([labels[key], watermelon[key], other[key]!]);
+  for (const key of Object.keys(labels) as (keyof typeof melonui)[]) {
+    if (other[key]) rows.push([labels[key], melonui[key], other[key]!]);
   }
-  return { columns: ['', 'Watermelon UI', name], rows };
+  return { columns: ['', 'MelonUI', name], rows };
 }
 
 export const alternativePages: SeoPage[] = [
@@ -37,7 +37,7 @@ export const alternativePages: SeoPage[] = [
     slug: 'shadcn-ui',
     title: 'shadcn/ui Alternative with Free Blocks and Animations',
     description:
-      'Looking for a shadcn/ui alternative? Watermelon UI keeps the shadcn copy-paste model and adds free blocks, dashboards, and 130+ animated components.',
+      'Looking for a shadcn/ui alternative? MelonUI keeps the shadcn copy-paste model and adds free blocks, dashboards, and 130+ animated components.',
     h1: 'A shadcn/ui Alternative with Blocks, Dashboards, and Animations',
     primaryKeyword: 'shadcn alternative',
     secondaryKeywords: [
@@ -48,8 +48,8 @@ export const alternativePages: SeoPage[] = [
       'best alternative to shadcn ui',
     ],
     intro: [
-      'If you like shadcn/ui but need more than primitives, Watermelon UI is a free alternative that works the same way. You copy the code into your project or install it with the shadcn CLI. On top of that it adds 180+ page blocks, full dashboards, and 130+ animated components, all MIT licensed.',
-      'You do not have to choose one. Watermelon publishes a shadcn registry, so its components install into an existing shadcn project next to the ones you already have.',
+      'If you like shadcn/ui but need more than primitives, MelonUI is a free alternative that works the same way. You copy the code into your project or install it with the shadcn CLI. On top of that it adds 180+ page blocks, full dashboards, and 130+ animated components, all MIT licensed.',
+      'You do not have to choose one. MelonUI publishes a shadcn registry, so its components install into an existing shadcn project next to the ones you already have.',
     ],
     sections: [
       {
@@ -71,7 +71,7 @@ export const alternativePages: SeoPage[] = [
         ],
       },
       {
-        heading: 'What Watermelon adds',
+        heading: 'What MelonUI adds',
         bullets: [
           'Finished sections: [hero sections](/blocks/hero), [pricing](/blocks/pricing), [footers](/blocks/footer), [login pages](/blocks/auth), and more.',
           'Complete [dashboard templates](/free/react-dashboard-templates) you can preview and copy.',
@@ -82,7 +82,7 @@ export const alternativePages: SeoPage[] = [
       {
         heading: 'Using both together',
         paragraphs: [
-          'Keep shadcn/ui for primitives and pull Watermelon items in by URL: `npx shadcn@latest add https://registry.watermelon.sh/r/<name>.json`. The files follow the same conventions, so there is nothing new to learn.',
+          'Keep shadcn/ui for primitives and pull MelonUI items in by URL: `npx shadcn@latest add https://melonui.pages.dev/r/<name>.json`. The files follow the same conventions, so there is nothing new to learn.',
         ],
       },
     ],
@@ -90,16 +90,16 @@ export const alternativePages: SeoPage[] = [
       {
         question: 'Is there a free shadcn/ui alternative?',
         answer:
-          'Yes. Watermelon UI is free, MIT licensed, and uses the same copy-paste model and CLI. See also the [best free shadcn alternatives](/guides/best-free-shadcn-alternatives).',
+          'Yes. MelonUI is free, MIT licensed, and uses the same copy-paste model and CLI. See also the [best free shadcn alternatives](/guides/best-free-shadcn-alternatives).',
       },
       {
         question: 'Is there a shadcn alternative for Next.js?',
-        answer: 'Watermelon UI works in Next.js and Vite, the same as shadcn/ui.',
+        answer: 'MelonUI works in Next.js and Vite, the same as shadcn/ui.',
       },
       {
         question: 'Is there a shadcn alternative without Tailwind?',
         answer:
-          'Watermelon also uses Tailwind. For a library without Tailwind, look at Mantine or MUI. See [shadcn vs Mantine](/compare/shadcn-vs-mantine).',
+          'MelonUI also uses Tailwind. For a library without Tailwind, look at Mantine or MUI. See [shadcn vs Mantine](/compare/shadcn-vs-mantine).',
       },
     ],
     related: [
@@ -116,7 +116,7 @@ export const alternativePages: SeoPage[] = [
     slug: 'tailwind-ui',
     title: 'Free Tailwind UI Alternative (Tailwind Plus) for React',
     description:
-      'A free Tailwind UI alternative for React. Tailwind UI is now the paid Tailwind Plus. Watermelon UI offers free, MIT licensed Tailwind blocks and dashboards.',
+      'A free Tailwind UI alternative for React. Tailwind UI is now the paid Tailwind Plus. MelonUI offers free, MIT licensed Tailwind blocks and dashboards.',
     h1: 'A Free Tailwind UI Alternative for React',
     primaryKeyword: 'tailwind ui free alternative',
     secondaryKeywords: [
@@ -127,7 +127,7 @@ export const alternativePages: SeoPage[] = [
       'free tailwind ui components',
     ],
     intro: [
-      'Tailwind UI was renamed Tailwind Plus in March 2025, and it is a paid product. If you want free Tailwind CSS components and page sections for React, Watermelon UI is an alternative with 180+ MIT licensed blocks, full dashboards, and 500+ component variants, and you do not need a license.',
+      'Tailwind UI was renamed Tailwind Plus in March 2025, and it is a paid product. If you want free Tailwind CSS components and page sections for React, MelonUI is an alternative with 180+ MIT licensed blocks, full dashboards, and 500+ component variants, and you do not need a license.',
     ],
     sections: [
       {
@@ -148,7 +148,7 @@ export const alternativePages: SeoPage[] = [
         ],
       },
       {
-        heading: 'Why pick Watermelon instead',
+        heading: 'Why pick MelonUI instead',
         bullets: [
           'It is free for commercial use, with no seats or license terms to track.',
           'Every item installs with the shadcn CLI, so it fits shadcn projects.',
@@ -174,7 +174,7 @@ export const alternativePages: SeoPage[] = [
       {
         question: 'What is the best free alternative to Tailwind UI?',
         answer:
-          'For React, Watermelon UI gives you free blocks and dashboards. Flowbite, Preline, and daisyUI are also good free options with different tradeoffs.',
+          'For React, MelonUI gives you free blocks and dashboards. Flowbite, Preline, and daisyUI are also good free options with different tradeoffs.',
       },
     ],
     related: [
@@ -201,7 +201,7 @@ export const alternativePages: SeoPage[] = [
       'aceternity vs',
     ],
     intro: [
-      'Watermelon UI is a free Aceternity UI alternative for animated React components. It has 130+ Motion-based components, released under the MIT license, that install with the shadcn CLI. It also includes page blocks and full dashboards, so you can build the rest of the app with the same library.',
+      'MelonUI is a free Aceternity UI alternative for animated React components. It has 130+ Motion-based components, released under the MIT license, that install with the shadcn CLI. It also includes page blocks and full dashboards, so you can build the rest of the app with the same library.',
     ],
     sections: [
       {
@@ -222,7 +222,7 @@ export const alternativePages: SeoPage[] = [
         ],
       },
       {
-        heading: 'Why pick Watermelon',
+        heading: 'Why pick MelonUI',
         bullets: [
           'It uses the MIT license. Aceternity\'s Pro license is custom and restricts redistribution.',
           'The animations focus on product UI, like cards, tabs, docks, and widgets, alongside marketing effects.',
@@ -256,12 +256,12 @@ export const alternativePages: SeoPage[] = [
     slug: 'magic-ui',
     title: 'Magic UI Alternative with Free Blocks and Dashboards',
     description:
-      'A Magic UI alternative for animated React components. Watermelon UI is MIT licensed like Magic UI, and adds free blocks, dashboards, and 30 component types.',
+      'A Magic UI alternative for animated React components. MelonUI is MIT licensed like Magic UI, and adds free blocks, dashboards, and 30 component types.',
     h1: 'A Magic UI Alternative with More Than Animations',
     primaryKeyword: 'magic ui alternative',
     secondaryKeywords: ['magic ui free alternative', 'magic ui alternative reddit', 'magic ui vs aceternity'],
     intro: [
-      'Magic UI and Watermelon UI are both free, MIT licensed, and install through the shadcn CLI. Choose Watermelon when you want animated components plus the rest of the app: 180+ page blocks, dashboard templates, and 500+ standard component variants.',
+      'Magic UI and MelonUI are both free, MIT licensed, and install through the shadcn CLI. Choose MelonUI when you want animated components plus the rest of the app: 180+ page blocks, dashboard templates, and 500+ standard component variants.',
     ],
     sections: [
       {
@@ -282,7 +282,7 @@ export const alternativePages: SeoPage[] = [
         ],
       },
       {
-        heading: 'Why pick Watermelon',
+        heading: 'Why pick MelonUI',
         bullets: [
           'You get the whole catalog free, with no Pro tier.',
           'It includes product UI animations, like cards, widgets, tabs, and inputs, alongside marketing effects.',
@@ -309,12 +309,12 @@ export const alternativePages: SeoPage[] = [
     slug: 'untitled-ui',
     title: 'Untitled UI React Alternative (Free and Open Source)',
     description:
-      'An Untitled UI React alternative that is completely free. Watermelon UI gives you React and Tailwind components, blocks, and dashboards under the MIT license.',
+      'An Untitled UI React alternative that is completely free. MelonUI gives you React and Tailwind components, blocks, and dashboards under the MIT license.',
     h1: 'A Free Untitled UI React Alternative',
     primaryKeyword: 'untitled ui react alternative',
     secondaryKeywords: ['untitled ui react', 'untitled ui free alternative', 'untitled ui pro alternative'],
     intro: [
-      'Untitled UI React has free open source components and a paid PRO tier. Watermelon UI is an alternative where everything is free, including blocks, dashboards, and animated components. It uses React, Tailwind CSS, and the MIT license.',
+      'Untitled UI React has free open source components and a paid PRO tier. MelonUI is an alternative where everything is free, including blocks, dashboards, and animated components. It uses React, Tailwind CSS, and the MIT license.',
     ],
     sections: [
       {
@@ -335,7 +335,7 @@ export const alternativePages: SeoPage[] = [
         ],
       },
       {
-        heading: 'Why pick Watermelon',
+        heading: 'Why pick MelonUI',
         bullets: [
           'There is nothing to buy. [Dashboards](/free/react-dashboard-templates) and [blocks](/free/tailwind-blocks) are free.',
           'It installs through the shadcn CLI, so it fits projects already on shadcn/ui.',
@@ -361,7 +361,7 @@ export const alternativePages: SeoPage[] = [
     primaryKeyword: 'daisyui alternative react',
     secondaryKeywords: ['daisyui alternative', 'shadcn vs daisyui', 'daisyui react'],
     intro: [
-      'daisyUI adds semantic class names like `btn` and `card` to Tailwind CSS and works in any framework. If you build with React and want real components with behavior, like dialogs, comboboxes, and date pickers, Watermelon UI is a free alternative. It gives you React source you own, installed through the shadcn CLI.',
+      'daisyUI adds semantic class names like `btn` and `card` to Tailwind CSS and works in any framework. If you build with React and want real components with behavior, like dialogs, comboboxes, and date pickers, MelonUI is a free alternative. It gives you React source you own, installed through the shadcn CLI.',
     ],
     sections: [
       {
@@ -382,7 +382,7 @@ export const alternativePages: SeoPage[] = [
         ],
       },
       {
-        heading: 'Why pick Watermelon',
+        heading: 'Why pick MelonUI',
         bullets: [
           'You get interactive React components, not just styles, for things like [comboboxes](/components/combobox), [dialogs](/components/dialog), and [data tables](/components/data-table).',
           'It includes [animated components](/free/animated-react-components) and full [page blocks](/free/tailwind-blocks).',
@@ -403,7 +403,7 @@ export const alternativePages: SeoPage[] = [
     primaryKeyword: 'flowbite react alternative',
     secondaryKeywords: ['flowbite alternative', 'flowbite pro alternative', 'flowbite react free'],
     intro: [
-      'Flowbite React is a free, MIT licensed npm package of Tailwind components, with a paid Flowbite Pro tier for more blocks. Watermelon UI is an alternative that gives you the source code instead of a package, and all of its blocks and dashboards are free.',
+      'Flowbite React is a free, MIT licensed npm package of Tailwind components, with a paid Flowbite Pro tier for more blocks. MelonUI is an alternative that gives you the source code instead of a package, and all of its blocks and dashboards are free.',
     ],
     sections: [
       {
@@ -424,7 +424,7 @@ export const alternativePages: SeoPage[] = [
         ],
       },
       {
-        heading: 'Why pick Watermelon',
+        heading: 'Why pick MelonUI',
         bullets: [
           'You own the code and can change any component directly.',
           'There is no Pro tier: [blocks](/free/tailwind-blocks) and [dashboards](/free/react-dashboard-templates) are free.',
@@ -445,7 +445,7 @@ export const alternativePages: SeoPage[] = [
     primaryKeyword: 'preline ui alternative',
     secondaryKeywords: ['preline alternative', 'preline react', 'preline pro alternative'],
     intro: [
-      'Preline UI is a Tailwind CSS library built on HTML and vanilla JavaScript plugins, with guides for many frameworks. If your app is React, Watermelon UI is an alternative written in React from the start: free components, blocks, and dashboards under the MIT license.',
+      'Preline UI is a Tailwind CSS library built on HTML and vanilla JavaScript plugins, with guides for many frameworks. If your app is React, MelonUI is an alternative written in React from the start: free components, blocks, and dashboards under the MIT license.',
     ],
     sections: [
       {
@@ -465,7 +465,7 @@ export const alternativePages: SeoPage[] = [
         ],
       },
       {
-        heading: 'Why pick Watermelon',
+        heading: 'Why pick MelonUI',
         bullets: [
           'Components are React from the start, using React state and hooks instead of DOM plugins.',
           'It installs with the shadcn CLI and follows shadcn conventions.',
@@ -481,12 +481,12 @@ export const alternativePages: SeoPage[] = [
     slug: 'heroui',
     title: 'HeroUI Alternative with Copy-Paste Tailwind Components',
     description:
-      'A HeroUI (formerly NextUI) alternative for teams that want to own their component code. Watermelon UI offers free copy-paste Tailwind components and blocks.',
+      'A HeroUI (formerly NextUI) alternative for teams that want to own their component code. MelonUI offers free copy-paste Tailwind components and blocks.',
     h1: 'A HeroUI Alternative with Copy-Paste Components',
     primaryKeyword: 'heroui alternative',
     secondaryKeywords: ['nextui alternative', 'shadcn vs heroui', 'heroui vs shadcn'],
     intro: [
-      'HeroUI, formerly NextUI, is a polished React component package built on React Aria and Tailwind CSS v4. Watermelon UI is an alternative for teams that would rather own the code: you copy components into your repository, edit them freely, and pull in free blocks and dashboards as you need them.',
+      'HeroUI, formerly NextUI, is a polished React component package built on React Aria and Tailwind CSS v4. MelonUI is an alternative for teams that would rather own the code: you copy components into your repository, edit them freely, and pull in free blocks and dashboards as you need them.',
     ],
     sections: [
       {
@@ -507,7 +507,7 @@ export const alternativePages: SeoPage[] = [
         ],
       },
       {
-        heading: 'Why pick Watermelon',
+        heading: 'Why pick MelonUI',
         bullets: [
           'You can change markup and behavior directly without overriding a package.',
           'It has page [blocks](/free/tailwind-blocks), [dashboards](/free/react-dashboard-templates), and [animations](/free/animated-react-components) for free.',
@@ -523,12 +523,12 @@ export const alternativePages: SeoPage[] = [
     slug: 'cult-ui',
     title: 'Cult UI Alternative for Animated shadcn Components',
     description:
-      'A Cult UI alternative for animated shadcn-style React components. Watermelon UI is free and MIT licensed, with 130+ animations, blocks, and dashboards.',
+      'A Cult UI alternative for animated shadcn-style React components. MelonUI is free and MIT licensed, with 130+ animations, blocks, and dashboards.',
     h1: 'A Cult UI Alternative',
     primaryKeyword: 'cult ui alternative',
     secondaryKeywords: ['cult ui', 'cult ui pro alternative', 'animated shadcn components'],
     intro: [
-      'Cult UI and Watermelon UI are both MIT licensed, animated, shadcn-style component libraries. Watermelon is the better fit when you want a large free catalog in one place: 130+ animated components, 180+ blocks, and full dashboard templates, with no Pro tier.',
+      'Cult UI and MelonUI are both MIT licensed, animated, shadcn-style component libraries. MelonUI is the better fit when you want a large free catalog in one place: 130+ animated components, 180+ blocks, and full dashboard templates, with no Pro tier.',
     ],
     sections: [
       {
@@ -548,7 +548,7 @@ export const alternativePages: SeoPage[] = [
         ],
       },
       {
-        heading: 'Why pick Watermelon',
+        heading: 'Why pick MelonUI',
         bullets: [
           'The whole catalog is free, including [dashboards](/free/react-dashboard-templates).',
           'It has 30 standard component categories alongside the animated ones.',
@@ -564,12 +564,12 @@ export const alternativePages: SeoPage[] = [
     slug: 'origin-ui',
     title: 'Origin UI Alternative After the Move to coss ui',
     description:
-      'Origin UI now redirects to coss.com/ui, and the original is a legacy snapshot. Watermelon UI is an actively updated shadcn-style alternative, free and MIT.',
+      'Origin UI now redirects to coss.com/ui, and the original is a legacy snapshot. MelonUI is an actively updated shadcn-style alternative, free and MIT.',
     h1: 'An Origin UI Alternative',
     primaryKeyword: 'origin ui alternative',
     secondaryKeywords: ['origin ui', 'originui', 'coss ui', 'origin ui shadcn'],
     intro: [
-      'Origin UI now redirects to coss.com/ui. The original Radix-based Origin UI is kept as a legacy snapshot, and new work happens in coss ui, which is built on Base UI. If you liked the Origin UI copy-paste style, Watermelon UI is an actively maintained alternative with the same shadcn conventions and a free MIT license.',
+      'Origin UI now redirects to coss.com/ui. The original Radix-based Origin UI is kept as a legacy snapshot, and new work happens in coss ui, which is built on Base UI. If you liked the Origin UI copy-paste style, MelonUI is an actively maintained alternative with the same shadcn conventions and a free MIT license.',
     ],
     sections: [
       {
@@ -588,7 +588,7 @@ export const alternativePages: SeoPage[] = [
         ],
       },
       {
-        heading: 'Why pick Watermelon',
+        heading: 'Why pick MelonUI',
         bullets: [
           'It is MIT licensed throughout, with no AGPL parts to track.',
           'It includes page [blocks](/free/tailwind-blocks), [dashboards](/free/react-dashboard-templates), and [animated components](/free/animated-react-components).',

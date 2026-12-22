@@ -347,10 +347,10 @@ export default function Bento2({ className }: Bento2Props) {
             {/* Pins */}
             <div className="absolute inset-0 w-full h-full">
                {[
-                 { src: 'https://assets.watermelon.sh/wm_ben.png', name: 'Mark', top: '10%', left: '15%', delay: 0 },
-                 { src: 'https://assets.watermelon.sh/wm_olivia.png', name: 'Olivia', top: '35%', left: '35%', delay: 0.4 },
-                 { src: 'https://assets.watermelon.sh/wm_josh.png', name: 'Josh', top: '5%', left: '60%', delay: 0.2 },
-                 { src: 'https://assets.watermelon.sh/wm_emma.png', name: 'Emma', top: '25%', left: '85%', delay: 0.6 },
+                 { src: '/media/avatar-ben.svg', name: 'Mark', top: '10%', left: '15%', delay: 0 },
+                 { src: '/media/avatar-olivia.svg', name: 'Olivia', top: '35%', left: '35%', delay: 0.4 },
+                 { src: '/media/placeholder-preview.svg', name: 'Josh', top: '5%', left: '60%', delay: 0.2 },
+                 { src: '/media/avatar-emma.svg', name: 'Emma', top: '25%', left: '85%', delay: 0.6 },
                ].map((avatar, idx) => (
                  <motion.div
                    key={idx}

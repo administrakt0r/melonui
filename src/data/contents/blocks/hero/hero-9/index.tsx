@@ -40,20 +40,20 @@ const defaultNavItems: Hero9NavItem[] = [
 
 const defaultAvatars: Hero9Avatar[] = [
   {
-    src: 'https://assets.watermelon.sh/wm_ben.png',
+    src: '/media/avatar-ben.svg',
     alt: 'MistPeak user',
   },
   {
-    src: 'https://assets.watermelon.sh/wm_alex.png',
+    src: '/media/avatar-alex.svg',
     alt: 'MistPeak user',
   },
   {
-    src: 'https://assets.watermelon.sh/wm_olivia.png',
+    src: '/media/avatar-olivia.svg',
     alt: 'MistPeak user',
   },
 ];
 
-const defaultBackground = 'https://assets.watermelon.sh/hero-9-bg.avif';
+const defaultBackground = '/media/placeholder-preview.svg';
 
 const headerVariants: Variants = {
   hidden: { opacity: 0, y: -18, filter: 'blur(8px)' },
@@ -100,7 +100,7 @@ const backgroundVariants: Variants = {
 
 export function Hero9({
   logo,
-  logoText = 'Watermelon',
+  logoText = 'MelonUI',
   navItems = defaultNavItems,
   ctaText = 'Book Demo',
   ctaHref = '#',

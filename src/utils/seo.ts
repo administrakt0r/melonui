@@ -3,13 +3,13 @@
  */
 
 export const siteConfig = {
-  name: 'Watermelon UI',
-  title: 'Watermelon UI - High-Quality React Components Registry',
+  name: 'MelonUI',
+  title: 'MelonUI - High-Quality React Components Registry',
   description:
     'A collection of high-quality React components, dashboards, and UI blocks. Copy and paste production-ready UI with ease.',
-  url: 'https://ui.watermelon.sh',
-  ogImage: 'https://ui.watermelon.sh/og/default.png',
-  twitterHandle: '@watermelonui',
+  url: 'https://melonui.pages.dev',
+  ogImage: 'https://melonui.pages.dev/og/default.png',
+  twitterHandle: '@melonui',
 };
 
 export const generateOgImageUrl = (_params: {
@@ -44,8 +44,8 @@ export const generateOrganizationSchema = () => ({
   url: siteConfig.url,
   logo: `${siteConfig.url}/logo.png`,
   sameAs: [
-    'https://github.com/watermeloncorp',
-    'https://x.com/watermelonui',
+    'https://github.com/administrakt0r/melonui',
+    'https://github.com/administrakt0r/melonui',
   ],
 });
 

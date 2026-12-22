@@ -145,7 +145,7 @@ export default function Footer27() {
     >
       <div className="relative w-full">
         <motion.img
-          src="https://assets.watermelon.sh/footer-25.avif"
+          src="/media/placeholder-preview.svg"
           alt="Dramatic golden-hour sunset over a mountain lake surrounded by pine trees"
           variants={imageReveal}
           initial="hidden"
@@ -235,7 +235,7 @@ export default function Footer27() {
             <div className="flex items-center gap-2.5">
               <LogoIcon className="size-9 flex-shrink-0" />
               <span className="font-mdium text-lg tracking-[0.05em] text-white uppercase select-none">
-                Watermelon
+                MelonUI
               </span>
             </div>
 
@@ -330,7 +330,7 @@ export default function Footer27() {
           className="mt-10 flex flex-col items-start justify-between gap-4 border-t border-white/[0.08] pt-5 pb-6 text-[13px] text-neutral-500 sm:flex-row sm:items-center"
         >
           <p className="leading-none tabular-nums">
-            © 2026 Watermelon, Inc. All rights reserved.
+            © 2026 MelonUI, Inc. All rights reserved.
           </p>
 
           <div className="flex flex-wrap items-center gap-5 leading-none">
@@ -397,7 +397,7 @@ export default function Footer27() {
                 letterSpacing="-0.025em"
                 fill="url(#wm-gradient)"
               >
-                Watermelon
+                MelonUI
               </text>
             </svg>
           </div>

@@ -183,7 +183,7 @@ function BrandMarkIcon({ icon }: { icon: BrandMark['icon'] }) {
 }
 
 export default function Hero20({
-  brandName = 'Watermelon',
+  brandName = 'MelonUI',
   navLinks = navLinksDefault,
   headingLine1 = 'Redefine Your',
   headingLine2 = 'Everyday Experience.',
@@ -199,7 +199,7 @@ export default function Hero20({
   trustLabel = 'Trusted By Leading Brands',
   trustItems = trustItemsDefault,
   brandMarks = brandMarksDefault,
-  backgroundImage = 'https://assets.watermelon.sh/hero-21-bg.avif',
+  backgroundImage = '/media/placeholder-preview.svg',
 }: Hero20Props) {
   return (
     <section className="relative isolate min-h-screen overflow-hidden bg-sky-600 font-sans text-white antialiased">

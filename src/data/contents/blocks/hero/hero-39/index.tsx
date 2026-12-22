@@ -88,7 +88,7 @@ export default function Hero39() {
         className="pointer-events-none absolute inset-0 z-0 will-change-transform select-none"
       >
         <img
-          src="https://assets.watermelon.sh/bg-hero-39.avif"
+          src="/media/placeholder-preview.svg"
           alt="Peaceful nature landscape painting"
           className="h-full w-full object-cover object-bottom"
         />

@@ -70,7 +70,7 @@ export const variants: UiVariant[] = [
     title: 'Alert 1',
     description: "Single-line bordered alert with an info icon and a short message title.",
     component: Alert1,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/alert-1.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/alert-1.json',
     code: code1,
   },
   {
@@ -78,7 +78,7 @@ export const variants: UiVariant[] = [
     title: 'Alert 2',
     description: "Message notification with a sender avatar, a reply title and an unread count line.",
     component: Alert2,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/alert-2.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/alert-2.json',
     code: code2,
   },
   {
@@ -86,7 +86,7 @@ export const variants: UiVariant[] = [
     title: 'Alert 3',
     description: "Dismissible alert with a title, description and a close button that hides it.",
     component: Alert3,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/alert-3.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/alert-3.json',
     code: code3,
   },
   {
@@ -94,7 +94,7 @@ export const variants: UiVariant[] = [
     title: 'Alert 4',
     description: "Teal bordered single-line alert with an inline link that has a sliding arrow.",
     component: Alert4,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/alert-4.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/alert-4.json',
     code: code4,
   },
   {
@@ -102,7 +102,7 @@ export const variants: UiVariant[] = [
     title: 'Alert 5',
     description: "Square-cornered file warning with a red icon block attached to the left edge.",
     component: Alert5,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/alert-5.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/alert-5.json',
     code: code5,
   },
   {
@@ -110,7 +110,7 @@ export const variants: UiVariant[] = [
     title: 'Alert 6',
     description: "File warning with the alert icon inside a red rounded square avatar tile.",
     component: Alert6,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/alert-6.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/alert-6.json',
     code: code6,
   },
   {
@@ -118,7 +118,7 @@ export const variants: UiVariant[] = [
     title: 'Alert 7',
     description: "File upload alert with a cyan progress bar, Cancel and Upload another actions, and close button.",
     component: Alert7,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/alert-7.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/alert-7.json',
     code: code7,
   },
   {
@@ -126,7 +126,7 @@ export const variants: UiVariant[] = [
     title: 'Alert 8',
     description: "Dark primary filled update prompt with Later and Update now buttons and a close button.",
     component: Alert8,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/alert-8.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/alert-8.json',
     code: code8,
   },
   {
@@ -134,7 +134,7 @@ export const variants: UiVariant[] = [
     title: 'Alert 9',
     description: "Task assignment alert with an assigner avatar, task details and a yellow progress bar.",
     component: Alert9,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/alert-9.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/alert-9.json',
     code: code9,
   },
   {
@@ -142,7 +142,7 @@ export const variants: UiVariant[] = [
     title: 'Alert 10',
     description: "Dismissible email verification notice with a soft accent gradient fading top to bottom.",
     component: Alert10,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/alert-10.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/alert-10.json',
     code: code10,
   },
   {
@@ -150,7 +150,7 @@ export const variants: UiVariant[] = [
     title: 'Alert 11',
     description: "Green success alert with a thick left border accent and a user check icon.",
     component: Alert11,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/alert-11.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/alert-11.json',
     code: code11,
   },
   {
@@ -158,7 +158,7 @@ export const variants: UiVariant[] = [
     title: 'Alert 12',
     description: "Square red declined notice with a thick left border and a user remove icon.",
     component: Alert12,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/alert-12.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/alert-12.json',
     code: code12,
   },
   {
@@ -166,7 +166,7 @@ export const variants: UiVariant[] = [
     title: 'Alert 13',
     description: "Single-line message alert with a ghost Open button aligned to the right.",
     component: Alert13,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/alert-13.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/alert-13.json',
     code: code13,
   },
   {
@@ -174,7 +174,7 @@ export const variants: UiVariant[] = [
     title: 'Alert 14',
     description: "Error message using the built-in destructive alert variant with a warning icon.",
     component: Alert14,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/alert-14.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/alert-14.json',
     code: code14,
   },
   {
@@ -182,7 +182,7 @@ export const variants: UiVariant[] = [
     title: 'Alert 15',
     description: "Payment failure error with a red border and faint red background tint.",
     component: Alert15,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/alert-15.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/alert-15.json',
     code: code15,
   },
   {
@@ -190,7 +190,7 @@ export const variants: UiVariant[] = [
     title: 'Alert 16',
     description: "Minimal text-only alert on an accent background with no icon.",
     component: Alert16,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/alert-16.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/alert-16.json',
     code: code16,
   },
   {
@@ -198,7 +198,7 @@ export const variants: UiVariant[] = [
     title: 'Alert 17',
     description: "Default bordered alert with an icon, a bold title and a supporting description.",
     component: Alert17,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/alert-17.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/alert-17.json',
     code: code17,
   },
   {
@@ -206,7 +206,7 @@ export const variants: UiVariant[] = [
     title: 'Alert 18',
     description: "Sky blue info alert with a matching border, tinted background and description.",
     component: Alert18,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/alert-18.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/alert-18.json',
     code: code18,
   },
   {
@@ -214,7 +214,7 @@ export const variants: UiVariant[] = [
     title: 'Alert 19',
     description: "Green success alert with a check circle icon for confirming a placed order.",
     component: Alert19,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/alert-19.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/alert-19.json',
     code: code19,
   },
   {
@@ -222,7 +222,7 @@ export const variants: UiVariant[] = [
     title: 'Alert 20',
     description: "Yellow warning alert with border and tint for unstable connection messages.",
     component: Alert20,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/alert-20.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/alert-20.json',
     code: code20,
   },
   {
@@ -230,7 +230,7 @@ export const variants: UiVariant[] = [
     title: 'Alert 21',
     description: "Borderless alert on a faint primary tint listing supported upload file formats.",
     component: Alert21,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/alert-21.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/alert-21.json',
     code: code21,
   },
   {
@@ -238,7 +238,7 @@ export const variants: UiVariant[] = [
     title: 'Alert 22',
     description: "Borderless sky blue info callout giving upload format and size guidelines.",
     component: Alert22,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/alert-22.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/alert-22.json',
     code: code22,
   },
   {
@@ -246,7 +246,7 @@ export const variants: UiVariant[] = [
     title: 'Alert 23',
     description: "Borderless soft green success callout with a check icon for completed uploads.",
     component: Alert23,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/alert-23.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/alert-23.json',
     code: code23,
   },
   {
@@ -254,7 +254,7 @@ export const variants: UiVariant[] = [
     title: 'Alert 24',
     description: "Borderless soft yellow warning callout with an alert icon for large file uploads.",
     component: Alert24,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/alert-24.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/alert-24.json',
     code: code24,
   },
   {
@@ -262,7 +262,7 @@ export const variants: UiVariant[] = [
     title: 'Alert 25',
     description: "Borderless soft red error callout for a request that could not be completed.",
     component: Alert25,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/alert-25.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/alert-25.json',
     code: code25,
   },
   {
@@ -270,7 +270,7 @@ export const variants: UiVariant[] = [
     title: 'Alert 26',
     description: "Solid primary filled alert with inverted text for an unsaved settings reminder.",
     component: Alert26,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/alert-26.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/alert-26.json',
     code: code26,
   },
   {
@@ -278,7 +278,7 @@ export const variants: UiVariant[] = [
     title: 'Alert 27',
     description: "Solid green filled alert with white text confirming saved preferences.",
     component: Alert27,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/alert-27.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/alert-27.json',
     code: code27,
   },
   {
@@ -286,7 +286,7 @@ export const variants: UiVariant[] = [
     title: 'Alert 28',
     description: "Solid yellow filled alert with white text and a warning icon for incomplete setup.",
     component: Alert28,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/alert-28.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/alert-28.json',
     code: code28,
   },
   {
@@ -294,7 +294,7 @@ export const variants: UiVariant[] = [
     title: 'Alert 29',
     description: "Solid blue filled alert with white text announcing a profile visibility change.",
     component: Alert29,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/alert-29.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/alert-29.json',
     code: code29,
   },
   {
@@ -302,7 +302,7 @@ export const variants: UiVariant[] = [
     title: 'Alert 30',
     description: "Solid red filled alert with white text reporting a failed update.",
     component: Alert30,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/alert-30.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/alert-30.json',
     code: code30,
   },
 ];

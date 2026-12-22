@@ -45,7 +45,7 @@ export interface Footer21Props {
 }
 
 export default function Footer21({
-    brandName = "Watermelon",
+    brandName = "MelonUI",
     socialLinks = [
         { label: "INSTAGRAM", href: "#" },
         { label: "FACEBOOK", href: "#" },
@@ -65,7 +65,7 @@ export default function Footer21({
     description = "Discover rich culinary experiences inspired by bold flavors, refined techniques, and passion where every bite is crafted to impress.",
     buttonText = "Get Started",
     buttonLink = "#",
-    copyright = "Watermelon 2026 @ All rights reserved",
+    copyright = "MelonUI 2026 @ All rights reserved",
 }: Footer21Props) {
     return (
         <motion.footer

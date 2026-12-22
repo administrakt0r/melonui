@@ -102,7 +102,7 @@ const socialProofVariants: Variants = {
 };
 
 export default function Hero25({
-  brandName = 'Watermelon',
+  brandName = 'MelonUI',
   navLinks = navLinksDefault,
   headingLine1 = 'Build focus and move',
   headingLine2 = 'a with purpose',
@@ -112,7 +112,7 @@ export default function Hero25({
   signupLabel = 'Sign up',
   signupHref = '#',
   socialProofText = 'Trusted by over 20k users',
-  backgroundImage = 'https://assets.watermelon.sh/hero-25-bg.avif',
+  backgroundImage = '/media/placeholder-preview.svg',
 }: Hero25Props) {
   return (
     <section className="relative isolate min-h-screen overflow-hidden bg-zinc-100 font-sans antialiased">

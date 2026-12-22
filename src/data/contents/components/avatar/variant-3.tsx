@@ -11,7 +11,7 @@ type Profile = {
 
 const profile: Profile = {
   name: 'Sara Patel',
-  avatar:     'https://assets.watermelon.sh/wm_mia.png',
+  avatar:     '/media/avatar-mia.svg',
 };
 
 const getInitials = (name: string) =>

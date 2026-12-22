@@ -32,21 +32,21 @@ export default function Footer22Demo() {
   ];
 
   const customBottomLinks = [
-    { label: "About Watermelon", href: "#" },
+    { label: "About MelonUI", href: "#" },
     { label: "Developer License", href: "#" },
-    { label: "GitHub Repository", href: "https://github.com/watermelon" },
+    { label: "GitHub Repository", href: "https://github.com/melonui" },
   ];
 
   return (
     <div className="flex w-full items-end bg-white dark:bg-[#0a0a0a]">
       <Footer22
-        brandName="Watermelon"
+        brandName="MelonUI"
         offerColumns={customOfferColumns}
         newsletterHeadline="Subscribe for Component Updates"
         newsletterDescription="Get the latest premium UI components and code snippets in your inbox."
         contactHeading="Need Custom Work?"
         contactDescription="Our expert designers and engineers can help you build bespoke interface systems."
-        emailContact="hello@watermelon.sh"
+        emailContact="hello@melonui.pages.dev"
         bottomLinks={customBottomLinks}
       />
     </div>

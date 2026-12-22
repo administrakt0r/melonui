@@ -112,7 +112,7 @@ export default function Hero40() {
         className="pointer-events-none absolute inset-0 z-0 will-change-transform select-none"
       >
         <img
-          src="https://assets.watermelon.sh/bg-hero-40.avif"
+          src="/media/placeholder-preview.svg"
           alt="Background"
           className="absolute inset-0 h-full w-full object-cover"
         />
@@ -133,7 +133,7 @@ export default function Hero40() {
           <div className="flex items-center gap-2.5">
             <LogoIcon className="h-7 w-7 shrink-0 sm:h-8 sm:w-8 text-white" />
             <span className="text-lg font-medium tracking-[-0.01em] text-white">
-              Watermelon
+              MelonUI
             </span>
           </div>
 
@@ -190,7 +190,7 @@ export default function Hero40() {
             animate="show"
             className="mt-6 max-w-[500px]  leading-[1.65] font-medium text-pretty text-white/80 will-change-transform text-sm"
           >
-            Watermelon&nbsp; takes messy transaction data and turns it into
+            MelonUI&nbsp; takes messy transaction data and turns it into
             structured, verified records —{" "}
             with AI agents that help you use it everywhere it matters.
           </motion.p>

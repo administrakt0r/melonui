@@ -48,7 +48,7 @@ export interface Footer20Props {
 }
 
 export default function Footer20({
-    brandName = "Watermelon",
+    brandName = "MelonUI",
     description = "Craft adaptive systems, enhance results, and launch effortlessly with next-generation AI capabilities.",
     email = "mindora@business.com",
     links = {

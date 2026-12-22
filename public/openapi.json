@@ -1,16 +1,16 @@
 {
   "openapi": "3.1.0",
   "info": {
-    "title": "Watermelon UI Public API",
+    "title": "MelonUI Public API",
     "version": "1.0.0",
-    "description": "Public machine-readable endpoints exposed by Watermelon UI for discovery and catalog lookup. Canonical endpoints are versioned under /api/v1/. Unversioned /api/* routes are compatibility aliases and will emit Deprecation and Sunset headers before retirement."
+    "description": "Public machine-readable endpoints exposed by MelonUI for discovery and catalog lookup. Canonical endpoints are versioned under /api/v1/. Unversioned /api/* routes are compatibility aliases and will emit Deprecation and Sunset headers before retirement."
   },
   "servers": [
     {
-      "url": "https://ui.watermelon.sh"
+      "url": "https://melonui.pages.dev"
     },
     {
-      "url": "https://ui.watermelon.sh/api/v1",
+      "url": "https://melonui.pages.dev/api/v1",
       "description": "Canonical versioned API base"
     }
   ],
@@ -18,7 +18,7 @@
     "/api/v1/catalog/summary": {
       "get": {
         "operationId": "getCatalogSummaryV1",
-        "summary": "Get Watermelon catalog summary",
+        "summary": "Get MelonUI catalog summary",
         "description": "Canonical v1 endpoint. Returns top-level counts for animated components, blocks, dashboards, and templates.",
         "responses": {
           "200": {
@@ -59,7 +59,7 @@
     "/api/catalog/summary": {
       "get": {
         "operationId": "getCatalogSummary",
-        "summary": "Get Watermelon catalog summary",
+        "summary": "Get MelonUI catalog summary",
         "description": "Compatibility alias for /api/v1/catalog/summary. Returns top-level counts for animated components, blocks, dashboards, and templates.",
         "responses": {
           "200": {
@@ -103,8 +103,8 @@
     "/api/v1/catalog/entries": {
       "get": {
         "operationId": "listCatalogEntriesV1",
-        "summary": "List Watermelon catalog entries",
-        "description": "Canonical v1 endpoint. Lists public Watermelon catalog entries for one content kind, with optional category and query filtering.",
+        "summary": "List MelonUI catalog entries",
+        "description": "Canonical v1 endpoint. Lists public MelonUI catalog entries for one content kind, with optional category and query filtering.",
         "parameters": [
           {
             "name": "kind",
@@ -190,8 +190,8 @@
     "/api/catalog/entries": {
       "get": {
         "operationId": "listCatalogEntries",
-        "summary": "List Watermelon catalog entries",
-        "description": "Compatibility alias for /api/v1/catalog/entries. Lists public Watermelon catalog entries for one content kind, with optional category and query filtering.",
+        "summary": "List MelonUI catalog entries",
+        "description": "Compatibility alias for /api/v1/catalog/entries. Lists public MelonUI catalog entries for one content kind, with optional category and query filtering.",
         "parameters": [
           {
             "name": "kind",
@@ -260,7 +260,7 @@
     "/api/v1/catalog/entries/{kind}/{slug}": {
       "get": {
         "operationId": "getCatalogEntryV1",
-        "summary": "Get one Watermelon catalog entry",
+        "summary": "Get one MelonUI catalog entry",
         "description": "Canonical v1 endpoint. Returns one catalog entry by kind and slug.",
         "parameters": [
           {
@@ -336,7 +336,7 @@
     "/api/catalog/entries/{kind}/{slug}": {
       "get": {
         "operationId": "getCatalogEntry",
-        "summary": "Get one Watermelon catalog entry",
+        "summary": "Get one MelonUI catalog entry",
         "description": "Compatibility alias for /api/v1/catalog/entries/{kind}/{slug}. Returns one catalog entry by kind and slug.",
         "parameters": [
           {
@@ -396,7 +396,7 @@
       "get": {
         "operationId": "getApiDocsIndex",
         "summary": "Get API docs index",
-        "description": "Returns a small discovery document with the main Watermelon public API endpoints, canonical versioning path, and compatibility policy.",
+        "description": "Returns a small discovery document with the main MelonUI public API endpoints, canonical versioning path, and compatibility policy.",
         "responses": {
           "200": {
             "description": "API docs index returned successfully.",

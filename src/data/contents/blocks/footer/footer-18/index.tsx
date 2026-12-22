@@ -54,7 +54,7 @@ export interface Footer18Props {
 export default function Footer18({
     newsletterHeading = "Subscribe to our\nnewsletter",
     newsletterPlaceholder = "Email address",
-    brandName = "Watermelon",
+    brandName = "MelonUI",
     features = [
         { label: "Accounts Payable", href: "#" },
         { label: "Approval Workflows", href: "#" },

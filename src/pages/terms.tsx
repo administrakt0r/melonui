@@ -6,19 +6,19 @@ export default function TermsPage() {
     <>
       <SEOHead
         title="Terms of Use for Components and Code"
-        description="Rules and conditions for using Watermelon UI, its code examples, and public materials, including licensing, attribution, and how to report a concern."
-        keywords="terms, legal, watermelon ui"
+        description="Rules and conditions for using MelonUI, its code examples, and public materials, including licensing, attribution, and how to report a concern."
+        keywords="terms, legal, MelonUI"
       />
 
       <DocPage>
         <DocHeader
           title="Terms of Use"
-          description="Rules and conditions for using Watermelon UI."
+          description="Rules and conditions for using MelonUI."
         />
 
         <DocSection title="Acceptance">
           <DocText>
-            By accessing or using Watermelon UI, you agree to these terms. If you do
+            By accessing or using MelonUI, you agree to these terms. If you do
             not agree, please do not use the website or its materials.
           </DocText>
         </DocSection>
@@ -45,7 +45,7 @@ export default function TermsPage() {
         <DocSection title="Claims and Disputes">
           <DocText>
             If you believe a design or implementation on this site is yours and is
-            being used improperly, email us at <a href="mailto:watermeloncorpui@gmail.com" className="bg-muted px-2 py-px rounded-sm text-black dark:text-white">watermeloncorpui@gmail.com</a>{" "}
+            being used improperly, email us at <a href="mailto:hello@melonui.pages.dev" className="bg-muted px-2 py-px rounded-sm text-black dark:text-white">hello@melonui.pages.dev</a>{" "}
             with proof (original source links, timestamps, repository links, or
             equivalent evidence).
           </DocText>
@@ -62,7 +62,7 @@ export default function TermsPage() {
             code.
           </DocText>
           <DocText>
-            Watermelon UI is meant to accelerate development, not replace engineering judgment. You are responsible for validating the code, reviewing the dependencies, confirming accessibility, and making sure any borrowed implementation fits your own product, legal, and security requirements. We care about quality, but we want to be direct that reuse still requires thoughtful review on the adopter side.
+            MelonUI is meant to accelerate development, not replace engineering judgment. You are responsible for validating the code, reviewing the dependencies, confirming accessibility, and making sure any borrowed implementation fits your own product, legal, and security requirements. We care about quality, but we want to be direct that reuse still requires thoughtful review on the adopter side.
           </DocText>
         </DocSection>
       </DocPage>

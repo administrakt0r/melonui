@@ -81,7 +81,7 @@ export function Navigation7() {
                     </svg>
                   </div>
                   <span className="text-lg font-bold tracking-tight text-neutral-900 dark:text-white">
-                    Watermelon
+                    MelonUI
                   </span>
                 </div>
               </div>

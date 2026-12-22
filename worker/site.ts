@@ -43,7 +43,7 @@ const documentSecurityHeaders = {
   'Content-Security-Policy': [
     `script-src ${scriptSources.join(' ')}`,
     "worker-src 'self' blob:",
-    "frame-ancestors 'self' https://watermelon.sh https://*.watermelon.sh",
+    "frame-ancestors 'self' https://melonui.pages.dev https://*.melonui.pages.dev",
     "base-uri 'self'",
     "object-src 'none'",
   ].join('; '),
@@ -158,7 +158,7 @@ function isAssetPath(pathname: string) {
 
 function buildCatalogSummary() {
   return {
-    product: 'Watermelon UI',
+    product: 'MelonUI',
     totalEntries: Object.values(catalog).reduce(
       (sum, entries) => sum + entries.length,
       0,
@@ -171,9 +171,9 @@ function buildCatalogSummary() {
 
 function buildStatusPayload() {
   return {
-    product: 'Watermelon UI',
-    website: 'https://ui.watermelon.sh',
-    developers: 'https://ui.watermelon.sh/developers',
+    product: 'MelonUI',
+    website: 'https://melonui.pages.dev',
+    developers: 'https://melonui.pages.dev/developers',
     build: {
       packageVersion: opsMetadata.packageVersion,
       branch: opsMetadata.branch,
@@ -185,32 +185,32 @@ function buildStatusPayload() {
     api: {
       version: canonicalApiVersion,
       versionPolicy: 'path',
-      docs: 'https://ui.watermelon.sh/api/docs',
-      openapi: 'https://ui.watermelon.sh/openapi.json',
+      docs: 'https://melonui.pages.dev/api/docs',
+      openapi: 'https://melonui.pages.dev/openapi.json',
       rateLimitPolicy,
       compatibilityAliases: true,
       deprecationPolicy:
-        'Unversioned /api/* routes are compatibility aliases. Watermelon signals retirement windows with Deprecation and Sunset headers before removal.',
+        'Unversioned /api/* routes are compatibility aliases. MelonUI signals retirement windows with Deprecation and Sunset headers before removal.',
     },
     platformEndpoints: {
-      home: 'https://ui.watermelon.sh/home',
-      developers: 'https://ui.watermelon.sh/developers',
-      status: 'https://ui.watermelon.sh/developers/status',
-      llms: 'https://ui.watermelon.sh/llms.txt',
-      sitemap: 'https://ui.watermelon.sh/sitemap.xml',
+      home: 'https://melonui.pages.dev/home',
+      developers: 'https://melonui.pages.dev/developers',
+      status: 'https://melonui.pages.dev/developers/status',
+      llms: 'https://melonui.pages.dev/llms.txt',
+      sitemap: 'https://melonui.pages.dev/sitemap.xml',
     },
     mcp: {
-      discovery: 'https://mcp.watermelon.sh/',
-      health: 'https://mcp.watermelon.sh/health',
-      llms: 'https://mcp.watermelon.sh/llms.txt',
-      endpoint: 'https://mcp.watermelon.sh/mcp',
+      discovery: 'https://melonui.pages.dev',
+      health: 'https://melonui.pages.dev',
+      llms: 'https://melonui.pages.dev',
+      endpoint: 'https://melonui.pages.dev',
       transport: 'streamable-http',
       auth: 'public read-only',
-      docs: 'https://ui.watermelon.sh/developers/mcp',
+      docs: 'https://melonui.pages.dev/developers/mcp',
     },
     source: {
-      repository: 'https://github.com/WatermelonCorp/watermelon-platform',
-      commit: `https://github.com/WatermelonCorp/watermelon-platform/commit/${opsMetadata.commitSha}`,
+      repository: 'https://github.com/administrakt0r/melonui',
+      commit: `https://github.com/administrakt0r/melonui${opsMetadata.commitSha}`,
     },
     catalog: buildCatalogSummary(),
   };
@@ -246,10 +246,10 @@ async function injectAgentHtml(env: Env, pathname: string) {
   const description = fitDescription(routeSeo?.description ?? agentPage.description);
   const canonical =
     routeSeo?.canonical ??
-    `https://ui.watermelon.sh${pathname === '/' ? '/' : pathname}`;
+    `https://melonui.pages.dev${pathname === '/' ? '/' : pathname}`;
   const bodyHtml = routeSeo?.bodyHtml ?? renderMarkdownAsHtml(agentPage.markdown);
   // Hand-written agent pages have no RouteSeo; they still get their own card.
-  const ogImage = routeSeo?.ogImage ?? `https://ui.watermelon.sh${ogImageForPath(pathname)}`;
+  const ogImage = routeSeo?.ogImage ?? `https://melonui.pages.dev${ogImageForPath(pathname)}`;
   const schemaTags = (routeSeo?.schemas ?? [])
     .map(
       (schema) =>
@@ -313,13 +313,13 @@ async function injectAgentHtml(env: Env, pathname: string) {
 function notFoundMarkdown() {
   return `# 404 Not Found
 
-The requested Watermelon UI page does not exist.
+The requested MelonUI page does not exist.
 
 Useful entry points:
-- [Sitemap](https://ui.watermelon.sh/sitemap.xml)
-- [llms.txt](https://ui.watermelon.sh/llms.txt)
-- [Developers](https://ui.watermelon.sh/developers)
-- [OpenAPI](https://ui.watermelon.sh/openapi.json)`;
+- [Sitemap](https://melonui.pages.dev/sitemap.xml)
+- [llms.txt](https://melonui.pages.dev/llms.txt)
+- [Developers](https://melonui.pages.dev/developers)
+- [OpenAPI](https://melonui.pages.dev/openapi.json)`;
 }
 
 function notFoundHtml() {
@@ -328,13 +328,13 @@ function notFoundHtml() {
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>404 Not Found | Watermelon UI</title>
+    <title>404 Not Found | MelonUI</title>
     <meta name="robots" content="noindex, follow" />
   </head>
   <body>
     <main>
       <h1>404 Not Found</h1>
-      <p>The requested Watermelon UI page does not exist.</p>
+      <p>The requested MelonUI page does not exist.</p>
       <p>Useful entry points:</p>
       <ul>
         <li><a href="/sitemap.xml">Sitemap</a></li>
@@ -494,25 +494,25 @@ export default {
     if (pathname === '/api/docs') {
       return jsonResponse(
         {
-          name: 'Watermelon UI Public API',
+          name: 'MelonUI Public API',
           version: canonicalApiVersion,
-          canonicalBase: `https://ui.watermelon.sh/api/${canonicalApiVersion}`,
+          canonicalBase: `https://melonui.pages.dev/api/${canonicalApiVersion}`,
           compatibilityAliases: true,
           deprecationPolicy:
-            'Unversioned /api/* routes are compatibility aliases. When they are retired, Watermelon will signal deprecation with Deprecation and Sunset headers before removal.',
+            'Unversioned /api/* routes are compatibility aliases. When they are retired, MelonUI will signal deprecation with Deprecation and Sunset headers before removal.',
           auth: {
             required: false,
             mode: 'none',
-            docs: 'https://ui.watermelon.sh/developers/auth',
+            docs: 'https://melonui.pages.dev/developers/auth',
           },
           resources: {
-            developers: 'https://ui.watermelon.sh/developers',
-            authDocs: 'https://ui.watermelon.sh/developers/auth',
-            mcpDocs: 'https://ui.watermelon.sh/developers/mcp',
-            statusDocs: 'https://ui.watermelon.sh/developers/status',
-            mcpServer: 'https://mcp.watermelon.sh/',
+            developers: 'https://melonui.pages.dev/developers',
+            authDocs: 'https://melonui.pages.dev/developers/auth',
+            mcpDocs: 'https://melonui.pages.dev/developers/mcp',
+            statusDocs: 'https://melonui.pages.dev/developers/status',
+            mcpServer: 'https://melonui.pages.dev',
           },
-          openapi: 'https://ui.watermelon.sh/openapi.json',
+          openapi: 'https://melonui.pages.dev/openapi.json',
           endpoints: [
             `/api/${canonicalApiVersion}/status`,
             `/api/${canonicalApiVersion}/catalog/summary`,

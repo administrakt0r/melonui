@@ -30,7 +30,7 @@ export const variants: UiVariant[] = [
     title: 'Input OTP 1',
     description: "Four separate digit-only OTP boxes, centred under an Enter OTP label.",
     component: InputOtp1,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/input-otp-1.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/input-otp-1.json',
     code: code1,
   },
   {
@@ -38,7 +38,7 @@ export const variants: UiVariant[] = [
     title: 'Input OTP 2',
     description: "Four-digit code input with a 30 second countdown that enables a Resend link when it ends.",
     component: InputOtp2,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/input-otp-2.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/input-otp-2.json',
     code: code2,
   },
   {
@@ -46,7 +46,7 @@ export const variants: UiVariant[] = [
     title: 'Input OTP 3',
     description: "Four-character code input that accepts both letters and numbers, with a case-insensitive tip.",
     component: InputOtp3,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/input-otp-3.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/input-otp-3.json',
     code: code3,
   },
   {
@@ -54,7 +54,7 @@ export const variants: UiVariant[] = [
     title: 'Input OTP 4',
     description: "Joined four-slot code input on a muted background with a Resend link underneath.",
     component: InputOtp4,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/input-otp-4.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/input-otp-4.json',
     code: code4,
   },
   {
@@ -62,7 +62,7 @@ export const variants: UiVariant[] = [
     title: 'Input OTP 5',
     description: "Four spaced grey OTP boxes where the active slot grows slightly and gets a ring when focused.",
     component: InputOtp5,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/input-otp-5.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/input-otp-5.json',
     code: code5,
   },
   {
@@ -70,7 +70,7 @@ export const variants: UiVariant[] = [
     title: 'Input OTP 6',
     description: "Four-digit OTP input with a shield icon heading and smaller rounded boxes that highlight on hover.",
     component: InputOtp6,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/input-otp-6.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/input-otp-6.json',
     code: code6,
   },
   {
@@ -78,7 +78,7 @@ export const variants: UiVariant[] = [
     title: 'Input OTP 7',
     description: "Six-digit OTP input split into two joined groups of three with a dash between them.",
     component: InputOtp7,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/input-otp-7.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/input-otp-7.json',
     code: code7,
   },
   {
@@ -86,7 +86,7 @@ export const variants: UiVariant[] = [
     title: 'Input OTP 8',
     description: "Underline-style OTP input with no boxes, where a primary line animates under each slot.",
     component: InputOtp8,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/input-otp-8.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/input-otp-8.json',
     code: code8,
   },
   {
@@ -94,7 +94,7 @@ export const variants: UiVariant[] = [
     title: 'Input OTP 9',
     description: "Six-digit OTP with two groups of three separately spaced grey boxes divided by a long dash.",
     component: InputOtp9,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/input-otp-9.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/input-otp-9.json',
     code: code9,
   },
   {
@@ -102,7 +102,7 @@ export const variants: UiVariant[] = [
     title: 'Input OTP 10',
     description: "Compact six-slot code input with small boxes and a dot separator between the two halves.",
     component: InputOtp10,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/input-otp-10.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/input-otp-10.json',
     code: code10,
   },
 ];

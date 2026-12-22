@@ -10,7 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - Added a dedicated showcase system so curated page compositions can be contributed through source-backed MDX files and pull requests.
 - Added developer-facing AI discovery surfaces including `llms.txt`, stronger OpenAPI coverage, a public API docs index, and structured catalog JSON endpoints.
-- Added a repository-backed Watermelon MCP server plus a Cloudflare Worker deployment path for hosted MCP.
+- Added a repository-backed MelonUI MCP server plus a Cloudflare Worker deployment path for hosted MCP.
 - Added new trust and developer pages including `/about`, `/contact`, and `/developers`.
 
 ### Changed
@@ -64,7 +64,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Added 10 new Hero sections featuring modern layouts, interactive elements, and conversion-focused designs.
 - Added 4 new Footer sections with improved navigation, responsive structures, and enhanced content organization.
 - Added a new Insurance Portfolio Dashboard with policy management, claims monitoring, renewal tracking, portfolio risk analysis, and AI-powered operational insights.
-- Released the official Watermelon UI landing page, showcasing the component registry, dashboards, templates, and design system.
+- Released the official MelonUI landing page, showcasing the component registry, dashboards, templates, and design system.
 
 ### Changed
 - Enhanced component consistency across the registry for a more polished developer experience.

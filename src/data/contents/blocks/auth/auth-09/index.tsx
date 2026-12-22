@@ -55,14 +55,14 @@ export default function Auth9() {
       <div className="relative flex w-full flex-col justify-between overflow-hidden p-8 md:p-12 lg:w-1/2 min-h-[40vh] lg:min-h-screen">
         {/* Background Image */}
         <img
-          src="https://assets.watermelon.sh/auth-9.avif"
+          src="/media/placeholder-preview.svg"
           alt="Abstract blue background"
           className="absolute inset-0 h-full w-full object-cover"
         />
 
         {/* Top Header */}
         <div className="relative z-10 flex items-center justify-between">
-          <span className="md:text-lg lg:text-xl font-semibold tracking-tight text-white">Watermelon</span>
+          <span className="md:text-lg lg:text-xl font-semibold tracking-tight text-white">MelonUI</span>
 
           <a
             href="#"
@@ -81,7 +81,7 @@ export default function Auth9() {
             Meets Impact.
           </h1>
           <p className="max-w-md text-base leading-relaxed text-white/90 sm:text-lg">
-            Watermelon empowers teams to build, scale, and transform with
+            MelonUI empowers teams to build, scale, and transform with
             technology that drives real results.
           </p>
         </div>

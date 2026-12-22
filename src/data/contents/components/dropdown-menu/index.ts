@@ -38,7 +38,7 @@ export const variants: UiVariant[] = [
     title: 'Dropdown Menu 1',
     description: "Settings menu with a Dashboard header, icon items for account, notifications and privacy, and a red Logout.",
     component: DropdownMenu1,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/dropdown-menu-1.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/dropdown-menu-1.json',
     code: code1,
   },
   {
@@ -46,7 +46,7 @@ export const variants: UiVariant[] = [
     title: 'Dropdown Menu 2',
     description: "Account menu opened from an avatar button, with a shaded header and a short description under each item.",
     component: DropdownMenu2,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/dropdown-menu-2.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/dropdown-menu-2.json',
     code: code2,
   },
   {
@@ -54,7 +54,7 @@ export const variants: UiVariant[] = [
     title: 'Dropdown Menu 3',
     description: "Text formatting menu opened from a font icon button, each tool shown in a grey icon tile with a hint.",
     component: DropdownMenu3,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/dropdown-menu-3.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/dropdown-menu-3.json',
     code: code3,
   },
   {
@@ -62,7 +62,7 @@ export const variants: UiVariant[] = [
     title: 'Dropdown Menu 4',
     description: "Item actions menu with described Edit, Duplicate and Favorite options and a destructive Delete at the bottom.",
     component: DropdownMenu4,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/dropdown-menu-4.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/dropdown-menu-4.json',
     code: code4,
   },
   {
@@ -70,7 +70,7 @@ export const variants: UiVariant[] = [
     title: 'Dropdown Menu 5',
     description: "File menu with New File, Open Project, Downloads and Settings items showing keyboard shortcuts on the right.",
     component: DropdownMenu5,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/dropdown-menu-5.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/dropdown-menu-5.json',
     code: code5,
   },
   {
@@ -78,7 +78,7 @@ export const variants: UiVariant[] = [
     title: 'Dropdown Menu 6',
     description: "Inbox menu listing developer messages with avatars, timestamps and unread count badges.",
     component: DropdownMenu6,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/dropdown-menu-6.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/dropdown-menu-6.json',
     code: code6,
   },
   {
@@ -86,7 +86,7 @@ export const variants: UiVariant[] = [
     title: 'Dropdown Menu 7',
     description: "Team member menu with online status dots, a remove button per person and an Add Member button.",
     component: DropdownMenu7,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/dropdown-menu-7.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/dropdown-menu-7.json',
     code: code7,
   },
   {
@@ -94,7 +94,7 @@ export const variants: UiVariant[] = [
     title: 'Dropdown Menu 8',
     description: "Compact account menu with five icon items and a Logout whose icon slides right on hover.",
     component: DropdownMenu8,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/dropdown-menu-8.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/dropdown-menu-8.json',
     code: code8,
   },
   {
@@ -102,7 +102,7 @@ export const variants: UiVariant[] = [
     title: 'Dropdown Menu 9',
     description: "Theme menu with Light, Dark and System radio options, where the System option is disabled.",
     component: DropdownMenu9,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/dropdown-menu-9.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/dropdown-menu-9.json',
     code: code9,
   },
   {
@@ -110,7 +110,7 @@ export const variants: UiVariant[] = [
     title: 'Dropdown Menu 10',
     description: "Preferences menu of checkbox items like Auto Save and Code Hints, with Debug Mode disabled.",
     component: DropdownMenu10,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/dropdown-menu-10.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/dropdown-menu-10.json',
     code: code10,
   },
   {
@@ -118,7 +118,7 @@ export const variants: UiVariant[] = [
     title: 'Dropdown Menu 11',
     description: "Notification level menu with colour-coded volume icons and the selected level highlighted.",
     component: DropdownMenu11,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/dropdown-menu-11.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/dropdown-menu-11.json',
     code: code11,
   },
   {
@@ -126,7 +126,7 @@ export const variants: UiVariant[] = [
     title: 'Dropdown Menu 12',
     description: "Profile menu with an online avatar header and a nested Share Workspace submenu for email or link.",
     component: DropdownMenu12,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/dropdown-menu-12.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/dropdown-menu-12.json',
     code: code12,
   },
   {
@@ -134,7 +134,7 @@ export const variants: UiVariant[] = [
     title: 'Dropdown Menu 13',
     description: "Daily schedule menu with coloured time chips, attendee avatars and a switch to toggle each session.",
     component: DropdownMenu13,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/dropdown-menu-13.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/dropdown-menu-13.json',
     code: code13,
   },
   {
@@ -142,7 +142,7 @@ export const variants: UiVariant[] = [
     title: 'Dropdown Menu 14',
     description: "Workspace switcher with a recent section, plan and member counts, a check on the current one and create options.",
     component: DropdownMenu14,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/dropdown-menu-14.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/dropdown-menu-14.json',
     code: code14,
   },
 ];

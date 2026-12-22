@@ -17,7 +17,7 @@ export default function Hero3Demo() {
   return (
     <div className="bg-background flex  w-full flex-col justify-center">
       <Hero3
-        logoText="Watermelon"
+        logoText="MelonUI"
         navItems={customNavItems}
         signInText="Sign in"
         signInHref="#"
@@ -29,7 +29,7 @@ export default function Hero3Demo() {
         primaryCtaHref="#"
         secondaryCtaText="Request Access"
         secondaryCtaHref="#"
-        backgroundImage="https://assets.watermelon.sh/hero-3-bg.avif"
+        backgroundImage="/media/placeholder-preview.svg"
         stats={customStats}
         scrollText="Scroll to Discover"
         scrollHref="#"

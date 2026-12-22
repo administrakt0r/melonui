@@ -8,7 +8,7 @@ export const guidePages: SeoPage[] = [
     slug: 'react-component-mcp-server',
     title: 'React Component MCP Server for Claude, Cursor, and Codex',
     description:
-      'Connect a free React component MCP server to Claude, Cursor, or Codex. Watermelon MCP lets agents search 800+ components and pull installable source.',
+      'Connect a free React component MCP server to Claude, Cursor, or Codex. MelonUI MCP lets agents search 800+ components and pull installable source.',
     h1: 'React Component MCP Server',
     primaryKeyword: 'react component mcp server',
     secondaryKeywords: [
@@ -19,19 +19,19 @@ export const guidePages: SeoPage[] = [
       'shadcn mcp alternative',
     ],
     intro: [
-      'Watermelon MCP is a free, hosted Model Context Protocol server that lets AI coding agents search the Watermelon UI catalog and pull installable React component source. Add `https://mcp.watermelon.sh/mcp` as a remote MCP server in Claude, Cursor, Codex, or any client that supports Streamable HTTP. No API key is needed.',
+      'MelonUI MCP is a free, hosted Model Context Protocol server that lets AI coding agents search the MelonUI catalog and pull installable React component source. Add `https://melonui.pages.dev` as a remote MCP server in Claude, Cursor, Codex, or any client that supports Streamable HTTP. No API key is needed.',
       'Instead of the agent guessing at UI from memory, it can search real components, compare options, and install one with the shadcn CLI.',
     ],
     sections: [
       {
         heading: 'Connect it',
         bullets: [
-          'Server URL: `https://mcp.watermelon.sh/mcp`',
+          'Server URL: `https://melonui.pages.dev`',
           'Transport: Streamable HTTP',
           'Auth: none, read-only and public',
         ],
         paragraphs: [
-          'In Claude Code, run `claude mcp add --transport http watermelon https://mcp.watermelon.sh/mcp`. In Cursor, add the URL under MCP servers in settings. Full setup notes are on the [MCP docs page](/developers/mcp).',
+          'In Claude Code, run `claude mcp add --transport http melonui https://melonui.pages.dev`. In Cursor, add the URL under MCP servers in settings. Full setup notes are on the [MCP docs page](/developers/mcp).',
         ],
       },
       {
@@ -56,7 +56,7 @@ export const guidePages: SeoPage[] = [
     ],
     faqs: [
       {
-        question: 'Is the Watermelon MCP server free?',
+        question: 'Is the MelonUI MCP server free?',
         answer: 'Yes. It is public, read-only, and needs no account or API key.',
       },
       {
@@ -79,7 +79,7 @@ export const guidePages: SeoPage[] = [
     slug: 'best-free-shadcn-alternatives',
     title: 'Best Free shadcn/ui Alternatives in 2026',
     description:
-      'The best free shadcn/ui alternatives in 2026, compared honestly: Watermelon UI, Aceternity UI, Magic UI, daisyUI, HeroUI, Flowbite, and more.',
+      'The best free shadcn/ui alternatives in 2026, compared honestly: MelonUI, Aceternity UI, Magic UI, daisyUI, HeroUI, Flowbite, and more.',
     h1: 'Best Free shadcn/ui Alternatives in 2026',
     primaryKeyword: 'best free shadcn alternatives',
     secondaryKeywords: [
@@ -89,7 +89,7 @@ export const guidePages: SeoPage[] = [
       'shadcn alternative without tailwind',
     ],
     intro: [
-      'The best free shadcn/ui alternative depends on what you are missing. For more animated components and full page blocks in the same copy-paste style, use Watermelon UI, Aceternity UI, or Magic UI. For a classic npm package, use HeroUI or Mantine. For CSS-only styling that works outside React, use daisyUI.',
+      'The best free shadcn/ui alternative depends on what you are missing. For more animated components and full page blocks in the same copy-paste style, use MelonUI, Aceternity UI, or Magic UI. For a classic npm package, use HeroUI or Mantine. For CSS-only styling that works outside React, use daisyUI.',
       'shadcn/ui itself is excellent and free. Most people looking for an alternative actually want something alongside it: more sections, more motion, or less setup.',
     ],
     sections: [
@@ -98,7 +98,7 @@ export const guidePages: SeoPage[] = [
         table: {
           columns: ['Library', 'Best for', 'Model', 'Free'],
           rows: [
-            ['[Watermelon UI](/alternatives/shadcn-ui)', 'Blocks, dashboards, and animated components in shadcn style', 'Copy-paste, shadcn registry', 'Yes, MIT'],
+            ['[MelonUI](/alternatives/shadcn-ui)', 'Blocks, dashboards, and animated components in shadcn style', 'Copy-paste, shadcn registry', 'Yes, MIT'],
             ['[Aceternity UI](/alternatives/aceternity-ui)', 'Eye-catching animated effects', 'Copy-paste', 'Free tier plus paid Pro'],
             ['[Magic UI](/alternatives/magic-ui)', 'Animated landing page components', 'Copy-paste, shadcn registry', 'Free tier plus paid Pro'],
             ['[daisyUI](/alternatives/daisyui)', 'Semantic Tailwind classes, any framework', 'Tailwind plugin', 'Yes, MIT'],
@@ -116,7 +116,7 @@ export const guidePages: SeoPage[] = [
       {
         heading: 'How to choose',
         bullets: [
-          'You like shadcn but need page sections: use a block library alongside it, such as [Watermelon blocks](/blocks).',
+          'You like shadcn but need page sections: use a block library alongside it, such as [MelonUI blocks](/blocks).',
           'You want motion: start with [free animated React components](/free/animated-react-components).',
           'You want less code in your repo: pick an npm package like HeroUI or Mantine.',
           'You need non-React support: pick daisyUI or Flowbite.',
@@ -127,12 +127,12 @@ export const guidePages: SeoPage[] = [
       {
         question: 'Is there a free alternative to shadcn/ui?',
         answer:
-          'Yes. Watermelon UI, daisyUI, and Mantine are free with no paid tier for their core components. Aceternity UI, Magic UI, HeroUI, and Flowbite have free libraries with paid upgrades.',
+          'Yes. MelonUI, daisyUI, and Mantine are free with no paid tier for their core components. Aceternity UI, Magic UI, HeroUI, and Flowbite have free libraries with paid upgrades.',
       },
       {
-        question: 'Can I use Watermelon UI together with shadcn/ui?',
+        question: 'Can I use MelonUI together with shadcn/ui?',
         answer:
-          'Yes. Watermelon publishes a shadcn registry, so its components install into an existing shadcn project with the same CLI.',
+          'Yes. MelonUI publishes a shadcn registry, so its components install into an existing shadcn project with the same CLI.',
       },
     ],
     related: [
@@ -165,7 +165,7 @@ export const guidePages: SeoPage[] = [
       {
         heading: 'Side by side',
         table: {
-          columns: ['', 'Copy-paste (shadcn, Watermelon)', 'Installed package (MUI, Mantine, HeroUI)'],
+          columns: ['', 'Copy-paste (shadcn, MelonUI)', 'Installed package (MUI, Mantine, HeroUI)'],
           rows: [
             ['Ownership', 'Code lives in your repo', 'Code lives in node_modules'],
             ['Customization', 'Edit anything', 'Props, themes, and overrides'],
@@ -195,7 +195,7 @@ export const guidePages: SeoPage[] = [
       {
         heading: 'The hybrid most teams use',
         paragraphs: [
-          'Use a shadcn-style base for primitives, then copy in finished [blocks](/blocks) and [dashboards](/dashboards) for the parts that take longest to build. Watermelon UI is designed for that workflow: every item installs through the shadcn CLI.',
+          'Use a shadcn-style base for primitives, then copy in finished [blocks](/blocks) and [dashboards](/dashboards) for the parts that take longest to build. MelonUI is designed for that workflow: every item installs through the shadcn CLI.',
         ],
       },
     ],
@@ -229,7 +229,7 @@ export const guidePages: SeoPage[] = [
       'react component library for ai',
     ],
     intro: [
-      'For vibe coding, pick a UI library that AI agents can read and edit as plain source. Copy-paste libraries built on shadcn/ui work best, because the agent sees the actual component code. Watermelon UI adds an MCP server on top, so Cursor, Claude, and Codex can search and install components directly.',
+      'For vibe coding, pick a UI library that AI agents can read and edit as plain source. Copy-paste libraries built on shadcn/ui work best, because the agent sees the actual component code. MelonUI adds an MCP server on top, so Cursor, Claude, and Codex can search and install components directly.',
     ],
     sections: [
       {
@@ -244,7 +244,7 @@ export const guidePages: SeoPage[] = [
       {
         heading: 'A workflow that works',
         bullets: [
-          'Connect the [Watermelon MCP server](/guides/react-component-mcp-server) to your editor.',
+          'Connect the [MelonUI MCP server](/guides/react-component-mcp-server) to your editor.',
           'Ask the agent for a page, for example "a SaaS landing page with pricing and FAQ".',
           'The agent searches the catalog, picks blocks, and installs them with the shadcn CLI.',
           'You review the diff and adjust copy and colors.',
@@ -253,7 +253,7 @@ export const guidePages: SeoPage[] = [
       {
         heading: 'Using v0 output',
         paragraphs: [
-          'v0 generates shadcn-based React code, so anything it produces sits next to Watermelon components without conflicts. Many people generate a rough layout in v0, then replace sections with polished [free Tailwind blocks](/free/tailwind-blocks).',
+          'v0 generates shadcn-based React code, so anything it produces sits next to MelonUI components without conflicts. Many people generate a rough layout in v0, then replace sections with polished [free Tailwind blocks](/free/tailwind-blocks).',
         ],
       },
     ],
@@ -280,7 +280,7 @@ export const guidePages: SeoPage[] = [
       'tailwind plus free',
     ],
     intro: [
-      'No. Tailwind UI, now sold as Tailwind Plus, is a paid product with a one-time license. Tailwind CSS itself is free and open source under the MIT license. If you want free, ready-made Tailwind components and blocks, use an open source library like Watermelon UI.',
+      'No. Tailwind UI, now sold as Tailwind Plus, is a paid product with a one-time license. Tailwind CSS itself is free and open source under the MIT license. If you want free, ready-made Tailwind components and blocks, use an open source library like MelonUI.',
     ],
     sections: [
       {
@@ -291,7 +291,7 @@ export const guidePages: SeoPage[] = [
             ['Tailwind CSS', 'Free, MIT', 'The utility-first CSS framework'],
             ['Headless UI', 'Free, MIT', 'Unstyled accessible components from the Tailwind team'],
             ['Tailwind Plus (Tailwind UI)', 'Paid license', 'Premium components, blocks, and templates'],
-            ['Watermelon UI', 'Free, MIT', 'React components, blocks, and dashboards for Tailwind'],
+            ['MelonUI', 'Free, MIT', 'React components, blocks, and dashboards for Tailwind'],
           ],
         },
         paragraphs: [
@@ -301,7 +301,7 @@ export const guidePages: SeoPage[] = [
       {
         heading: 'Free Tailwind UI alternatives',
         bullets: [
-          '[Watermelon UI](/alternatives/tailwind-ui): free React blocks, dashboards, and animated components.',
+          '[MelonUI](/alternatives/tailwind-ui): free React blocks, dashboards, and animated components.',
           '[Flowbite](/alternatives/flowbite): free tier with Tailwind components across frameworks.',
           '[Preline UI](/alternatives/preline): free Tailwind components and examples.',
           '[daisyUI](/alternatives/daisyui): a free Tailwind plugin with semantic class names.',
@@ -349,7 +349,7 @@ export const guidePages: SeoPage[] = [
         bullets: [
           'Set up Tailwind CSS and shadcn in your project. See [installation](/installation).',
           'Pick a component from [animated components](/animated-components).',
-          'Copy its install command, for example `npx shadcn@latest add https://registry.watermelon.sh/r/<name>.json`.',
+          'Copy its install command, for example `npx shadcn@latest add https://melonui.pages.dev/r/<name>.json`.',
           'Import the component from your components folder and render it.',
           'Adjust durations and easing in the component file to match your product.',
         ],
@@ -417,7 +417,7 @@ export const guidePages: SeoPage[] = [
       {
         heading: 'Step 4: ship the responsive version',
         paragraphs: [
-          'Every Watermelon dashboard is previewed at desktop, tablet, and phone widths, so the responsive layout is already handled. Check that your longer real labels still fit.',
+          'Every MelonUI dashboard is previewed at desktop, tablet, and phone widths, so the responsive layout is already handled. Check that your longer real labels still fit.',
         ],
       },
     ],

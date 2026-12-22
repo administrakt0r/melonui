@@ -99,7 +99,7 @@ function PartnerMark({ mark }: { mark: PartnerLogo['mark'] }) {
 }
 
 export default function Hero14({
-  brandName = 'Watermelon',
+  brandName = 'MelonUI',
   navLinks = navLinksDefault,
   badgeText = 'AI-Powered Creativity',
   headingLine1 = 'Unlock the Power',
@@ -111,7 +111,7 @@ export default function Hero14({
   demoHref = '#',
   partnerEyebrow = 'Powering leading companies',
   partners = partnerLogosDefault,
-  backgroundImage = 'https://assets.watermelon.sh/hero-14-bg.avif',
+  backgroundImage = '/media/placeholder-preview.svg',
 }: Hero14Props) {
   return (
     <section className="relative isolate flex min-h-screen w-full overflow-hidden bg-slate-950 text-white antialiased">

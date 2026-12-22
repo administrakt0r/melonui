@@ -59,7 +59,7 @@ export default function Hero35() {
       {/* Background Image */}
       <div className="absolute inset-0 z-0">
         <img
-          src="https://assets.watermelon.sh/hero-35-bg.avif"
+          src="/media/placeholder-preview.svg"
           alt="Magical landscape"
           className="h-full w-full object-cover"
         />
@@ -79,7 +79,7 @@ export default function Hero35() {
         >
           <div className="group flex cursor-pointer items-center gap-2 text-white">
             <LogoIcon className="size-8" />
-            <span className="text-lg font-medium tracking-wide">Watermelon</span>
+            <span className="text-lg font-medium tracking-wide">MelonUI</span>
           </div>
 
           <div className="hidden items-center gap-10 text-[13px] font-medium tracking-[0.05em] text-white/80 md:flex">

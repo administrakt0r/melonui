@@ -81,7 +81,7 @@ const item: Variants = {
 
 export function Hero3({
   logo,
-  logoText = 'Watermelon',
+  logoText = 'MelonUI',
   navItems = [
     { label: 'Solutions', href: '#', hasDropdown: true },
     { label: 'Technology', href: '#', hasDropdown: true },

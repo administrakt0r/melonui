@@ -40,7 +40,7 @@ export const comparePages: SeoPage[] = [
         bullets: [
           'Building an app or dashboard: use shadcn/ui.',
           'Building a flashy landing page: add Aceternity effects on top.',
-          'Want both styles under one MIT license: [Watermelon UI](/alternatives/aceternity-ui) has shadcn-compatible components plus 130+ animations.',
+          'Want both styles under one MIT license: [MelonUI](/alternatives/aceternity-ui) has shadcn-compatible components plus 130+ animations.',
         ],
       },
     ],
@@ -78,7 +78,7 @@ export const comparePages: SeoPage[] = [
         bullets: [
           'You want MIT and a shadcn-native install: Magic UI.',
           'You want the most dramatic effects and do not mind the license terms: Aceternity UI.',
-          'You want MIT animations plus blocks and dashboards in one place: [Watermelon UI](/free/animated-react-components).',
+          'You want MIT animations plus blocks and dashboards in one place: [MelonUI](/free/animated-react-components).',
         ],
       },
     ],
@@ -154,7 +154,7 @@ export const comparePages: SeoPage[] = [
         bullets: [
           'React app with dialogs, menus, and comboboxes: shadcn/ui.',
           'Server-rendered HTML, Vue, Svelte, or mixed stacks: daisyUI.',
-          'React plus ready-made page sections: shadcn/ui with [Watermelon blocks](/free/tailwind-blocks).',
+          'React plus ready-made page sections: shadcn/ui with [MelonUI blocks](/free/tailwind-blocks).',
         ],
       },
     ],
@@ -192,7 +192,7 @@ export const comparePages: SeoPage[] = [
         bullets: [
           'You want to change markup freely: shadcn/ui.',
           'You want upstream updates and a consistent API: HeroUI.',
-          'You want free page sections and dashboards on the shadcn side: [Watermelon UI](/alternatives/heroui).',
+          'You want free page sections and dashboards on the shadcn side: [MelonUI](/alternatives/heroui).',
         ],
       },
     ],
@@ -227,7 +227,7 @@ export const comparePages: SeoPage[] = [
       {
         heading: 'Do you need both?',
         paragraphs: [
-          'If you use shadcn/ui with the Radix option, Radix is installed for you as a dependency. Use Radix directly only when you want to write all the styling yourself. Watermelon UI components follow the same shadcn conventions, so they sit next to either setup. Browse [free React components](/free/react-components).',
+          'If you use shadcn/ui with the Radix option, Radix is installed for you as a dependency. Use Radix directly only when you want to write all the styling yourself. MelonUI components follow the same shadcn conventions, so they sit next to either setup. Browse [free React components](/free/react-components).',
         ],
       },
     ],
@@ -263,7 +263,7 @@ export const comparePages: SeoPage[] = [
       {
         heading: 'Which to pick',
         bullets: [
-          'Tailwind project with a custom design: shadcn/ui plus [Watermelon blocks](/free/tailwind-blocks).',
+          'Tailwind project with a custom design: shadcn/ui plus [MelonUI blocks](/free/tailwind-blocks).',
           'No Tailwind, many forms and dates, small team: Mantine.',
         ],
       },

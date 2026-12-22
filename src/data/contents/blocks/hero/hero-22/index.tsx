@@ -119,7 +119,7 @@ const featureVariants: Variants = {
 };
 
 export default function Hero22({
-  brandName = 'Watermelon',
+  brandName = 'MelonUI',
   navLinks = navLinksDefault,
   headingLine1 = 'The Best Ideas Begin',
   headingLine2Prefix = 'When',
@@ -134,7 +134,7 @@ export default function Hero22({
   signupLabel = 'Get Started',
   signupHref = '#',
   features = featuresDefault,
-  backgroundImage = 'https://assets.watermelon.sh/hero-22-bg.avif',
+  backgroundImage = '/media/placeholder-preview.svg',
 }: Hero22Props) {
   return (
     <section className="relative isolate min-h-screen overflow-hidden bg-stone-50 font-sans text-emerald-950 antialiased">

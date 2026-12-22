@@ -53,14 +53,14 @@ export function Footer10({
   bannerCtaHref = '#',
   bannerBackgroundImage,
   contactLabel = 'Reach out :',
-  contactEmail = 'hello@watermelon.ui',
-  contactEmailHref = 'mailto:hello@watermelon.ui',
+  contactEmail = 'hello@melonui.ui',
+  contactEmailHref = 'mailto:hello@melonui.ui',
   description = 'Next-generation cloud platform delivering unmatched speed, security, and scalability. Designed for developers. Engineered for the future.',
   newsletterPlaceholder = 'Email address',
   onSubscribe,
   linkColumns = [],
-  brandName = 'Watermelon Corp',
-  copyright = '© 2026 Watermelon Corp. All rights reserved.',
+  brandName = 'MelonUI Corp',
+  copyright = '© 2026 MelonUI Corp. All rights reserved.',
 }: Footer10Props) {
   const [email, setEmail] = React.useState('');
 

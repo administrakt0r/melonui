@@ -20,28 +20,28 @@ import {
 
 const members = [
   {
-    src: 'https://assets.watermelon.sh/wm_alex.png',
+    src: '/media/avatar-alex.svg',
     fallback: 'AX',
     name: 'Alex',
     role: 'Frontend Engineer',
     status: 'online',
   },
   {
-    src: 'https://assets.watermelon.sh/wm_ben.png',
+    src: '/media/avatar-ben.svg',
     fallback: 'BN',
     name: 'Ben',
     role: 'Platform Lead',
     status: 'online',
   },
   {
-    src: 'https://assets.watermelon.sh/wm_josh.png',
+    src: '/media/placeholder-preview.svg',
     fallback: 'JS',
     name: 'Josh',
     role: 'Fullstack Dev',
     status: 'offline',
   },
   {
-    src: 'https://assets.watermelon.sh/wm_olivia.png',
+    src: '/media/avatar-olivia.svg',
     fallback: 'OL',
     name: 'Olivia',
     role: 'React Core',

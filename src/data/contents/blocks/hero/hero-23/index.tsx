@@ -112,7 +112,7 @@ const footerVariants: Variants = {
 };
 
 export default function Hero23({
-  brandName = 'Watermelon.',
+  brandName = 'MelonUI.',
   navLinks = navLinksDefault,
   headingLine1 = 'Where focus',
   headingLine2Prefix = 'meets',
@@ -127,7 +127,7 @@ export default function Hero23({
   quote = '"The peaceful setting, the pristine court, the clear mind it gives me- Serenity Court is my escape and my edge."',
   quoteAuthor = '-ALEX R, MEMBERSHIP PLAYER',
   scrollLabel = 'Scroll to Discover',
-  backgroundImage = 'https://assets.watermelon.sh/hero-23-bg.avif',
+  backgroundImage = '/media/placeholder-preview.svg',
 }: Hero23Props) {
   return (
     <section className="relative isolate min-h-screen overflow-hidden bg-emerald-950 font-sans text-white antialiased">

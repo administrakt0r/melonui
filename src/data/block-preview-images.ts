@@ -4,7 +4,7 @@
 // To add a new category, add an entry here — the rest is automatic.
 //
 // Image URL pattern:
-//   `https://assets.watermelon.sh/${urlPath}/${filePrefix}-${paddedNumber}.avif`
+//   local repo-owned preview asset or `/media/placeholder-preview.svg`
 
 export interface BlockPreviewImageConfig {
   /** URL path segment after the base domain (e.g. "announce", "auth") */
@@ -46,7 +46,7 @@ export const blockPreviewImages: Record<string, BlockPreviewImageConfig> = {
   footer:        { urlPath: 'footer',       filePrefix: 'footer' },
 };
 
-const BASE_URL = 'https://assets.watermelon.sh';
+// All remote upstream previews are replaced with local MelonUI assets.
 
 /**
  * Extract the numeric part from a block slug (e.g. "hero-12" → 12, "auth-01" → 1).
@@ -76,6 +76,5 @@ export function getBlockPreviewImageUrl(
   const num = extractBlockNumber(blockSlug);
   if (num === null) return null;
 
-  const paddedNumber = String(num).padStart(2, '0');
-  return `${BASE_URL}/${config.urlPath}/${config.filePrefix}-${paddedNumber}.avif`;
+  return config.directUrl ?? '/media/placeholder-preview.svg';
 }

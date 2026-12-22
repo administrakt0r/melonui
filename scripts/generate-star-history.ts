@@ -2,7 +2,7 @@ import { execFileSync } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
 
-const REPOSITORY = 'WatermelonCorp/watermelon-platform';
+const REPOSITORY = 'MelonUI/melonui';
 const OUTPUT_PATH = path.resolve(process.cwd(), 'public/star-history.svg');
 
 type Stargazer = {
@@ -104,11 +104,11 @@ function buildChart(stargazers: Stargazer[]) {
 
   return `<?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img" aria-labelledby="title description">
-  <title id="title">Watermelon Platform GitHub star history</title>
+  <title id="title">MelonUI Platform GitHub star history</title>
   <desc id="description">A chart showing ${stargazers.length} GitHub stars from ${formatLabel(start)} to ${formatLabel(end)}.</desc>
   <rect width="${width}" height="${height}" rx="24" fill="#101614"/>
   <rect x="24" y="24" width="${width - 48}" height="${height - 48}" rx="18" fill="#151e1a" stroke="#2b3931"/>
-  <text x="${padding.left}" y="64" fill="#f4f7f5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" font-weight="700">Watermelon Platform Star History</text>
+  <text x="${padding.left}" y="64" fill="#f4f7f5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" font-weight="700">MelonUI Platform Star History</text>
   <text x="${padding.left}" y="92" fill="#9caea4" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16">${stargazers.length} GitHub stars · updated ${escapeXml(formatDate(end))}</text>
   ${tickValues
     .map((value) => {

@@ -13,7 +13,7 @@ export function ThemeCssProvider({ children }: { children: React.ReactNode }) {
   const [customGlobalCss, setCustomGlobalCss] = useState(() => {
     // try loading from local storage on mount
     if (typeof window !== "undefined") {
-      return localStorage.getItem("watermelon-custom-global-css") || "";
+      return localStorage.getItem("melonui-custom-global-css") || "";
     }
     return "";
   });
@@ -21,7 +21,7 @@ export function ThemeCssProvider({ children }: { children: React.ReactNode }) {
   // Save to local storage whenever it changes
   useEffect(() => {
     if (typeof window !== "undefined") {
-      localStorage.setItem("watermelon-custom-global-css", customGlobalCss);
+      localStorage.setItem("melonui-custom-global-css", customGlobalCss);
     }
   }, [customGlobalCss]);
 

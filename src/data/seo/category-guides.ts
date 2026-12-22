@@ -22,7 +22,7 @@ export interface CategoryGuide {
 export const componentGuides: Record<string, CategoryGuide> = {
   accordion: {
     answer:
-      'A React accordion is a stack of headings that each expand to reveal a panel of content. Watermelon UI accordions are built on Radix UI primitives with Tailwind CSS, so they are keyboard accessible and support single or multiple open items. Add one with the shadcn CLI, then edit the Tailwind classes to match your design.',
+      'A React accordion is a stack of headings that each expand to reveal a panel of content. MelonUI accordions are built on Radix UI primitives with Tailwind CSS, so they are keyboard accessible and support single or multiple open items. Add one with the shadcn CLI, then edit the Tailwind classes to match your design.',
     useWhen: [
       'FAQ sections where each answer should stay hidden until asked for.',
       'Settings or filter panels with groups the user only needs one at a time.',
@@ -54,7 +54,7 @@ export const componentGuides: Record<string, CategoryGuide> = {
   },
   alerts: {
     answer:
-      'A React alert is a static message box that tells the user something important, like a success, a warning, or an error, without interrupting what they are doing. Watermelon UI alerts are built with Tailwind CSS and class-variance-authority, with default and destructive variants and role="alert" on the container. Add one with the shadcn CLI, then swap the icon and classes to match your design.',
+      'A React alert is a static message box that tells the user something important, like a success, a warning, or an error, without interrupting what they are doing. MelonUI alerts are built with Tailwind CSS and class-variance-authority, with default and destructive variants and role="alert" on the container. Add one with the shadcn CLI, then swap the icon and classes to match your design.',
     useWhen: [
       'Form-level errors shown above a form after a failed submit.',
       'Billing, quota, or account warnings that should stay on a dashboard until resolved.',
@@ -86,7 +86,7 @@ export const componentGuides: Record<string, CategoryGuide> = {
   },
   avatar: {
     answer:
-      'A React avatar is a small image that represents a user or account, with a fallback such as initials when the image is missing. Watermelon UI avatars are built on the Radix UI Avatar primitive with Tailwind CSS, so the fallback only shows while the image loads or if it fails. Add one with the shadcn CLI, then adjust size and shape with Tailwind classes.',
+      'A React avatar is a small image that represents a user or account, with a fallback such as initials when the image is missing. MelonUI avatars are built on the Radix UI Avatar primitive with Tailwind CSS, so the fallback only shows while the image loads or if it fails. Add one with the shadcn CLI, then adjust size and shape with Tailwind classes.',
     useWhen: [
       'Comment threads, chat messages, and activity feeds that show who did what.',
       'Account menus in a navbar or sidebar.',
@@ -117,7 +117,7 @@ export const componentGuides: Record<string, CategoryGuide> = {
   },
   badge: {
     answer:
-      'A React badge is a small inline label for a status, count, or category, such as New, Paid, or 3 unread. Watermelon UI badges are built with Tailwind CSS and class-variance-authority, with variants like default, secondary, destructive, and outline, and an asChild option to render them as links. Add one with the shadcn CLI, then change the variant classes to fit your palette.',
+      'A React badge is a small inline label for a status, count, or category, such as New, Paid, or 3 unread. MelonUI badges are built with Tailwind CSS and class-variance-authority, with variants like default, secondary, destructive, and outline, and an asChild option to render them as links. Add one with the shadcn CLI, then change the variant classes to fit your palette.',
     useWhen: [
       'Status labels in a table row, like Active, Pending, or Failed.',
       'Tags or categories on a card or blog post.',
@@ -149,7 +149,7 @@ export const componentGuides: Record<string, CategoryGuide> = {
   },
   breadcrumb: {
     answer:
-      'A React breadcrumb is a row of links that shows where the current page sits in the site hierarchy, like Home / Docs / Components. Watermelon UI breadcrumbs are built with Tailwind CSS on semantic nav and ordered-list markup, with separators, an ellipsis for collapsed levels, and asChild links for your router. Add one with the shadcn CLI, then set the links and separator icon.',
+      'A React breadcrumb is a row of links that shows where the current page sits in the site hierarchy, like Home / Docs / Components. MelonUI breadcrumbs are built with Tailwind CSS on semantic nav and ordered-list markup, with separators, an ellipsis for collapsed levels, and asChild links for your router. Add one with the shadcn CLI, then set the links and separator icon.',
     useWhen: [
       'Docs sites or knowledge bases with nested sections.',
       'E-commerce category and product pages.',
@@ -181,7 +181,7 @@ export const componentGuides: Record<string, CategoryGuide> = {
   },
   button: {
     answer:
-      'A React button triggers an action, such as submitting a form, opening a dialog, or saving a change. Watermelon UI buttons are built with Tailwind CSS and class-variance-authority, with variants like default, outline, secondary, ghost, destructive, and link, several sizes including icon sizes, and an asChild option. Add one with the shadcn CLI, then edit the variants to match your brand.',
+      'A React button triggers an action, such as submitting a form, opening a dialog, or saving a change. MelonUI buttons are built with Tailwind CSS and class-variance-authority, with variants like default, outline, secondary, ghost, destructive, and link, several sizes including icon sizes, and an asChild option. Add one with the shadcn CLI, then edit the variants to match your brand.',
     useWhen: [
       'Primary and secondary actions on forms, cards, and dialogs.',
       'Icon-only toolbar actions like edit, copy, or delete.',
@@ -213,7 +213,7 @@ export const componentGuides: Record<string, CategoryGuide> = {
   },
   'button-group': {
     answer:
-      'A React button group joins related buttons into one connected control, like a split button, a segmented toolbar, or an action with a count. Watermelon UI button groups are composed from the shadcn Button with Tailwind CSS, merging borders and rounding only the outer corners. Add one with the shadcn CLI, then change the buttons, icons, and labels inside it.',
+      'A React button group joins related buttons into one connected control, like a split button, a segmented toolbar, or an action with a count. MelonUI button groups are composed from the shadcn Button with Tailwind CSS, merging borders and rounding only the outer corners. Add one with the shadcn CLI, then change the buttons, icons, and labels inside it.',
     useWhen: [
       'Editor toolbars with bold, italic, and underline next to each other.',
       'Split buttons with a main action and a menu of related ones.',
@@ -245,7 +245,7 @@ export const componentGuides: Record<string, CategoryGuide> = {
   },
   calendar: {
     answer:
-      'A React calendar is a month grid for picking or showing dates, with support for single dates, multiple dates, and ranges. Watermelon UI calendars are built on react-day-picker with Tailwind CSS, so selection modes, disabled days, and month and year dropdowns come from its props. Add one with the shadcn CLI, then pass mode, selected, and onSelect to wire it to your state.',
+      'A React calendar is a month grid for picking or showing dates, with support for single dates, multiple dates, and ranges. MelonUI calendars are built on react-day-picker with Tailwind CSS, so selection modes, disabled days, and month and year dropdowns come from its props. Add one with the shadcn CLI, then pass mode, selected, and onSelect to wire it to your state.',
     useWhen: [
       'Booking pages where users pick an available day.',
       'Dashboards that filter data by a date range.',
@@ -276,7 +276,7 @@ export const componentGuides: Record<string, CategoryGuide> = {
   },
   card: {
     answer:
-      'A React card is a bordered container that groups related content, like a product, a stat, a profile, or a form. Watermelon UI cards are plain React components styled with Tailwind CSS, with CardHeader, CardTitle, CardDescription, CardAction, CardContent, and CardFooter slots. Add one with the shadcn CLI, then fill the slots with your content.',
+      'A React card is a bordered container that groups related content, like a product, a stat, a profile, or a form. MelonUI cards are plain React components styled with Tailwind CSS, with CardHeader, CardTitle, CardDescription, CardAction, CardContent, and CardFooter slots. Add one with the shadcn CLI, then fill the slots with your content.',
     useWhen: [
       'Pricing plans and product tiles laid out in a grid.',
       'Dashboard stat blocks and small charts.',
@@ -308,7 +308,7 @@ export const componentGuides: Record<string, CategoryGuide> = {
   },
   checkbox: {
     answer:
-      'A React checkbox lets users turn an option on or off, or pick several options from a list. Most Watermelon UI checkboxes are built on the Radix UI Checkbox primitive with Tailwind CSS, and a few use Base UI, so they are keyboard accessible and support an indeterminate state. Add one with the shadcn CLI, then pair it with a Label and wire checked and onCheckedChange.',
+      'A React checkbox lets users turn an option on or off, or pick several options from a list. Most MelonUI checkboxes are built on the Radix UI Checkbox primitive with Tailwind CSS, and a few use Base UI, so they are keyboard accessible and support an indeterminate state. Add one with the shadcn CLI, then pair it with a Label and wire checked and onCheckedChange.',
     useWhen: [
       'Accepting terms or opting in to emails on a form.',
       'Selecting rows in a table, with a select-all checkbox in the header.',
@@ -340,7 +340,7 @@ export const componentGuides: Record<string, CategoryGuide> = {
   },
   collapsible: {
     answer:
-      'A React collapsible is a single region that shows or hides content when a trigger is clicked, like a show more section. Watermelon UI collapsibles are built on the Radix UI Collapsible primitive with Tailwind CSS, so the trigger gets aria-expanded and the open state can be controlled or left uncontrolled. Add one with the shadcn CLI, then put your trigger and content inside it.',
+      'A React collapsible is a single region that shows or hides content when a trigger is clicked, like a show more section. MelonUI collapsibles are built on the Radix UI Collapsible primitive with Tailwind CSS, so the trigger gets aria-expanded and the open state can be controlled or left uncontrolled. Add one with the shadcn CLI, then put your trigger and content inside it.',
     useWhen: [
       'Show more sections on long descriptions or reviews.',
       'Advanced options hidden under a simple form.',
@@ -372,7 +372,7 @@ export const componentGuides: Record<string, CategoryGuide> = {
   },
   combobox: {
     answer:
-      'A React combobox is an input that lets users type to filter a list and pick an option, like a searchable select. Watermelon UI comboboxes combine a Radix UI Popover with a cmdk Command list, styled with Tailwind CSS, and include single and multi-select patterns. Add one with the shadcn CLI, then pass your options and keep the selected value in state.',
+      'A React combobox is an input that lets users type to filter a list and pick an option, like a searchable select. MelonUI comboboxes combine a Radix UI Popover with a cmdk Command list, styled with Tailwind CSS, and include single and multi-select patterns. Add one with the shadcn CLI, then pass your options and keep the selected value in state.',
     useWhen: [
       'Picking a country, timezone, or currency from a long list.',
       'Assigning users or tags where typing is faster than scrolling.',
@@ -404,7 +404,7 @@ export const componentGuides: Record<string, CategoryGuide> = {
   },
   'data-table': {
     answer:
-      'A React data table is a table with built-in behavior, such as sorting, filtering, row selection, and pagination, for working with many records. Watermelon UI data tables are built on the shadcn Table with Tailwind CSS, using React state together with checkboxes, inputs, selects, and dropdown menus. Add one with the shadcn CLI, then replace the sample rows and columns with your data.',
+      'A React data table is a table with built-in behavior, such as sorting, filtering, row selection, and pagination, for working with many records. MelonUI data tables are built on the shadcn Table with Tailwind CSS, using React state together with checkboxes, inputs, selects, and dropdown menus. Add one with the shadcn CLI, then replace the sample rows and columns with your data.',
     useWhen: [
       'Admin screens for users, orders, or invoices.',
       'Lists where people need to search, sort, and act on rows in bulk.',
@@ -417,7 +417,7 @@ export const componentGuides: Record<string, CategoryGuide> = {
     faq: [
       {
         q: 'Do I need TanStack Table for a shadcn data table?',
-        a: 'No. Watermelon UI’s data tables handle sorting, filtering, and selection with plain React state, so there is no extra table library to install. For very large or complex grids, you can move to TanStack Table later.',
+        a: 'No. MelonUI’s data tables handle sorting, filtering, and selection with plain React state, so there is no extra table library to install. For very large or complex grids, you can move to TanStack Table later.',
       },
       {
         q: 'How do I add row selection with checkboxes?',
@@ -435,7 +435,7 @@ export const componentGuides: Record<string, CategoryGuide> = {
   },
   'date-picker': {
     answer:
-      'A React date picker is a field that opens a calendar so users can choose a date or a date range. Most Watermelon UI date pickers put a react-day-picker calendar inside a Radix UI Popover, styled with Tailwind CSS, with single-date and date range variants. Add one with the shadcn CLI, then store the selected date in state or your form library.',
+      'A React date picker is a field that opens a calendar so users can choose a date or a date range. Most MelonUI date pickers put a react-day-picker calendar inside a Radix UI Popover, styled with Tailwind CSS, with single-date and date range variants. Add one with the shadcn CLI, then store the selected date in state or your form library.',
     useWhen: [
       'Forms that ask for a single date, like a due date or a birthday.',
       'Report filters that need a start and end date.',
@@ -467,7 +467,7 @@ export const componentGuides: Record<string, CategoryGuide> = {
   },
   dialog: {
     answer:
-      'A React dialog, often called a modal, is a window that opens over the page and holds focus until it is closed. Watermelon UI dialogs are built on the Radix UI Dialog primitive with Tailwind CSS, so focus trapping, Escape to close, and screen reader labels work out of the box. Add one with the shadcn CLI, then put your form or message inside DialogContent.',
+      'A React dialog, often called a modal, is a window that opens over the page and holds focus until it is closed. MelonUI dialogs are built on the Radix UI Dialog primitive with Tailwind CSS, so focus trapping, Escape to close, and screen reader labels work out of the box. Add one with the shadcn CLI, then put your form or message inside DialogContent.',
     useWhen: [
       'Short forms like inviting a teammate or renaming a file.',
       'Confirming a destructive action such as deleting a project.',
@@ -499,7 +499,7 @@ export const componentGuides: Record<string, CategoryGuide> = {
   },
   'dropdown-menu': {
     answer:
-      'A React dropdown menu is a list of actions or options that opens from a button, like an account menu or a row’s more actions menu. Watermelon UI dropdown menus are built on the Radix UI DropdownMenu primitive with Tailwind CSS, with support for groups, separators, checkbox items, radio items, and submenus. Add one with the shadcn CLI, then fill DropdownMenuContent with your items.',
+      'A React dropdown menu is a list of actions or options that opens from a button, like an account menu or a row’s more actions menu. MelonUI dropdown menus are built on the Radix UI DropdownMenu primitive with Tailwind CSS, with support for groups, separators, checkbox items, radio items, and submenus. Add one with the shadcn CLI, then fill DropdownMenuContent with your items.',
     useWhen: [
       'User account menus in a navbar.',
       'More actions menus on table rows and cards.',
@@ -531,7 +531,7 @@ export const componentGuides: Record<string, CategoryGuide> = {
   },
   form: {
     answer:
-      'A React form collects user input, validates it, and submits it. Watermelon UI forms are built with react-hook-form and zod through @hookform/resolvers, using shadcn Field components for labels, descriptions, and error messages, styled with Tailwind CSS. Add one with the shadcn CLI, then edit the zod schema and fields to match your data.',
+      'A React form collects user input, validates it, and submits it. MelonUI forms are built with react-hook-form and zod through @hookform/resolvers, using shadcn Field components for labels, descriptions, and error messages, styled with Tailwind CSS. Add one with the shadcn CLI, then edit the zod schema and fields to match your data.',
     useWhen: [
       'Sign-up, login, and contact forms with field-level errors.',
       'Settings pages that save several values at once.',
@@ -562,7 +562,7 @@ export const componentGuides: Record<string, CategoryGuide> = {
   },
   'input-mask': {
     answer:
-      'A React input mask formats what users type into a fixed pattern, like a card number, an expiry date, or a license plate. Watermelon UI masked inputs use react-payment-inputs for card fields and use-mask-input for pattern masks, on top of the shadcn Input with Tailwind CSS. Add one with the shadcn CLI, then change the mask pattern or payment fields you need.',
+      'A React input mask formats what users type into a fixed pattern, like a card number, an expiry date, or a license plate. MelonUI masked inputs use react-payment-inputs for card fields and use-mask-input for pattern masks, on top of the shadcn Input with Tailwind CSS. Add one with the shadcn CLI, then change the mask pattern or payment fields you need.',
     useWhen: [
       'Checkout forms with card number, expiry, and CVC fields.',
       'Codes with a fixed shape, like license plates or postal codes.',
@@ -594,7 +594,7 @@ export const componentGuides: Record<string, CategoryGuide> = {
   },
   'input-otp': {
     answer:
-      'A React OTP input is a row of boxes for entering a one-time code, like a 6-digit login or verification code. Watermelon UI OTP inputs are built on the input-otp library with Tailwind CSS, so paste, autofill, and keyboard navigation work across the slots. Add one with the shadcn CLI, then set maxLength and handle the finished code in onComplete or onChange.',
+      'A React OTP input is a row of boxes for entering a one-time code, like a 6-digit login or verification code. MelonUI OTP inputs are built on the input-otp library with Tailwind CSS, so paste, autofill, and keyboard navigation work across the slots. Add one with the shadcn CLI, then set maxLength and handle the finished code in onComplete or onChange.',
     useWhen: [
       'Email or SMS verification during sign-up.',
       'Two-factor authentication codes at login.',
@@ -625,7 +625,7 @@ export const componentGuides: Record<string, CategoryGuide> = {
   },
   pagination: {
     answer:
-      'A React pagination control lets users move through a long list one page at a time, with previous, next, and numbered links. Watermelon UI pagination is built with Tailwind CSS on semantic nav and list markup, with an isActive link that sets aria-current="page" and an ellipsis for skipped pages. Add one with the shadcn CLI, then compute the page numbers from your data.',
+      'A React pagination control lets users move through a long list one page at a time, with previous, next, and numbered links. MelonUI pagination is built with Tailwind CSS on semantic nav and list markup, with an isActive link that sets aria-current="page" and an ellipsis for skipped pages. Add one with the shadcn CLI, then compute the page numbers from your data.',
     useWhen: [
       'Blog archives and search results with many pages.',
       'Tables with more rows than fit on one screen.',
@@ -657,7 +657,7 @@ export const componentGuides: Record<string, CategoryGuide> = {
   },
   popover: {
     answer:
-      'A React popover is a small floating panel that opens next to its trigger and can hold interactive content, like a form or a set of controls. Watermelon UI popovers are built on the Radix UI Popover primitive with Tailwind CSS, so positioning, collision handling, focus management, and Escape to close are handled for you. Add one with the shadcn CLI, then put your content in PopoverContent.',
+      'A React popover is a small floating panel that opens next to its trigger and can hold interactive content, like a form or a set of controls. MelonUI popovers are built on the Radix UI Popover primitive with Tailwind CSS, so positioning, collision handling, focus management, and Escape to close are handled for you. Add one with the shadcn CLI, then put your content in PopoverContent.',
     useWhen: [
       'Quick edit forms, like renaming an item in place.',
       'Filter or settings panels opened from a toolbar button.',
@@ -689,7 +689,7 @@ export const componentGuides: Record<string, CategoryGuide> = {
   },
   'radio-group': {
     answer:
-      'A React radio group is a set of options where only one can be selected, like a shipping speed or a plan. Watermelon UI radio groups are built on the Radix UI RadioGroup primitive with Tailwind CSS, so arrow keys move between options and the group exposes the right roles. Add one with the shadcn CLI, then pair each RadioGroupItem with a Label and wire value and onValueChange.',
+      'A React radio group is a set of options where only one can be selected, like a shipping speed or a plan. MelonUI radio groups are built on the Radix UI RadioGroup primitive with Tailwind CSS, so arrow keys move between options and the group exposes the right roles. Add one with the shadcn CLI, then pair each RadioGroupItem with a Label and wire value and onValueChange.',
     useWhen: [
       'Choosing a plan, shipping method, or payment option.',
       'Survey questions with a few fixed answers.',
@@ -721,7 +721,7 @@ export const componentGuides: Record<string, CategoryGuide> = {
   },
   select: {
     answer:
-      'A React select lets users choose one value from a list that opens from a trigger. Most Watermelon UI selects are built on the Radix UI Select primitive with Tailwind CSS, and others use a styled native select element, so you can pick custom styling or native mobile pickers. Add one with the shadcn CLI, then fill SelectContent with SelectItem options.',
+      'A React select lets users choose one value from a list that opens from a trigger. Most MelonUI selects are built on the Radix UI Select primitive with Tailwind CSS, and others use a styled native select element, so you can pick custom styling or native mobile pickers. Add one with the shadcn CLI, then fill SelectContent with SelectItem options.',
     useWhen: [
       'Choosing a country, role, or category in a form.',
       'Sort or filter controls above a list.',
@@ -753,7 +753,7 @@ export const componentGuides: Record<string, CategoryGuide> = {
   },
   sheet: {
     answer:
-      'A React sheet is a panel that slides in from an edge of the screen, often called a drawer or side panel. Watermelon UI sheets are built on the Radix UI Dialog primitive with Tailwind CSS, so they trap focus and close on Escape like a modal, and open from the top, right, bottom, or left. Add one with the shadcn CLI, then put your content in SheetContent.',
+      'A React sheet is a panel that slides in from an edge of the screen, often called a drawer or side panel. MelonUI sheets are built on the Radix UI Dialog primitive with Tailwind CSS, so they trap focus and close on Escape like a modal, and open from the top, right, bottom, or left. Add one with the shadcn CLI, then put your content in SheetContent.',
     useWhen: [
       'Mobile navigation menus.',
       'Edit forms that should keep the list visible behind them.',
@@ -785,7 +785,7 @@ export const componentGuides: Record<string, CategoryGuide> = {
   },
   sonner: {
     answer:
-      'Sonner is a toast library for React that shows short notifications which stack and close on their own. Watermelon UI toasts use sonner with a themed Toaster styled with Tailwind CSS, covering success, error, action, and promise toasts. Add it with the shadcn CLI, render one Toaster in your root layout, then call toast() from anywhere in your app.',
+      'Sonner is a toast library for React that shows short notifications which stack and close on their own. MelonUI toasts use sonner with a themed Toaster styled with Tailwind CSS, covering success, error, action, and promise toasts. Add it with the shadcn CLI, render one Toaster in your root layout, then call toast() from anywhere in your app.',
     useWhen: [
       'Confirming that a save, copy, or upload worked.',
       'Showing loading, success, and error states for an async request.',
@@ -816,7 +816,7 @@ export const componentGuides: Record<string, CategoryGuide> = {
   },
   switch: {
     answer:
-      'A React switch is an on and off toggle for a setting that takes effect right away, like dark mode or notifications. Watermelon UI switches are built on the Radix UI Switch primitive with Tailwind CSS, so they use role="switch", toggle with Space, and can be controlled or uncontrolled. Add one with the shadcn CLI, then pair it with a Label and wire checked and onCheckedChange.',
+      'A React switch is an on and off toggle for a setting that takes effect right away, like dark mode or notifications. MelonUI switches are built on the Radix UI Switch primitive with Tailwind CSS, so they use role="switch", toggle with Space, and can be controlled or uncontrolled. Add one with the shadcn CLI, then pair it with a Label and wire checked and onCheckedChange.',
     useWhen: [
       'Notification and privacy settings that save immediately.',
       'Feature toggles in an admin panel.',
@@ -848,7 +848,7 @@ export const componentGuides: Record<string, CategoryGuide> = {
   },
   table: {
     answer:
-      'A React table shows rows and columns of data using semantic HTML table elements. Watermelon UI tables are plain React components styled with Tailwind CSS, with Table, TableHeader, TableBody, TableFooter, TableRow, TableHead, TableCell, and TableCaption parts, and a scroll wrapper for narrow screens. Add one with the shadcn CLI, then map your data to rows.',
+      'A React table shows rows and columns of data using semantic HTML table elements. MelonUI tables are plain React components styled with Tailwind CSS, with Table, TableHeader, TableBody, TableFooter, TableRow, TableHead, TableCell, and TableCaption parts, and a scroll wrapper for narrow screens. Add one with the shadcn CLI, then map your data to rows.',
     useWhen: [
       'Invoices, price lists, and comparison grids.',
       'Small read-only lists of records on a dashboard.',
@@ -879,7 +879,7 @@ export const componentGuides: Record<string, CategoryGuide> = {
   },
   tabs: {
     answer:
-      'React tabs switch between related panels of content in the same space, showing one at a time. Watermelon UI tabs are built on the Radix UI Tabs primitive with Tailwind CSS, so arrow keys move between tabs and each panel is linked to its tab for screen readers. Add them with the shadcn CLI, then set defaultValue and give each TabsTrigger and TabsContent a matching value.',
+      'React tabs switch between related panels of content in the same space, showing one at a time. MelonUI tabs are built on the Radix UI Tabs primitive with Tailwind CSS, so arrow keys move between tabs and each panel is linked to its tab for screen readers. Add them with the shadcn CLI, then set defaultValue and give each TabsTrigger and TabsContent a matching value.',
     useWhen: [
       'Account or settings pages split into sections.',
       'Product pages with description, specs, and reviews.',
@@ -911,7 +911,7 @@ export const componentGuides: Record<string, CategoryGuide> = {
   },
   textarea: {
     answer:
-      'A React textarea is a multi-line text field for longer input, like comments, messages, or descriptions. Watermelon UI textareas are styled native textarea elements built with Tailwind CSS, using field-sizing-content so they grow with their content in browsers that support it. Add one with the shadcn CLI, then pair it with a Label and set rows, maxLength, or placeholder as needed.',
+      'A React textarea is a multi-line text field for longer input, like comments, messages, or descriptions. MelonUI textareas are styled native textarea elements built with Tailwind CSS, using field-sizing-content so they grow with their content in browsers that support it. Add one with the shadcn CLI, then pair it with a Label and set rows, maxLength, or placeholder as needed.',
     useWhen: [
       'Comment boxes and chat message composers.',
       'Feedback and support forms.',
@@ -942,7 +942,7 @@ export const componentGuides: Record<string, CategoryGuide> = {
   },
   tooltip: {
     answer:
-      'A React tooltip is a short text label that appears when a user hovers over or focuses an element, like the name of an icon button. Watermelon UI tooltips are built on Radix UI Tooltip, with some variants using Radix Hover Card for richer previews, styled with Tailwind CSS. Add one with the shadcn CLI, wrap your app in TooltipProvider, then put the trigger and content inside Tooltip.',
+      'A React tooltip is a short text label that appears when a user hovers over or focuses an element, like the name of an icon button. MelonUI tooltips are built on Radix UI Tooltip, with some variants using Radix Hover Card for richer previews, styled with Tailwind CSS. Add one with the shadcn CLI, wrap your app in TooltipProvider, then put the trigger and content inside Tooltip.',
     useWhen: [
       'Labels for icon-only buttons in a toolbar.',
       'Short explanations of a field or metric.',

@@ -4,8 +4,8 @@ import type { SeoPage } from '../types';
  * Tooling pages: CLI, registry, and MCP. Keyword demand from Google autocomplete
  * ("shadcn cli install", "shadcn registry list", "shadcn mcp claude code").
  *
- * Watermelon installs through the shadcn CLI (there is no separate
- * Watermelon CLI package), so the CLI page documents that path.
+ * MelonUI installs through the shadcn CLI (there is no separate
+ * MelonUI CLI package), so the CLI page documents that path.
  */
 const updated = '2026-09-29';
 
@@ -16,12 +16,12 @@ export const toolPages: SeoPage[] = [
     path: '/cli',
     title: 'Install Components with the shadcn CLI',
     description:
-      'Install any Watermelon UI component, block, or dashboard with the shadcn CLI in one command. Setup, install commands, the base variant, and common fixes.',
-    h1: 'Install Watermelon UI with the CLI',
+      'Install any MelonUI component, block, or dashboard with the shadcn CLI in one command. Setup, install commands, the base variant, and common fixes.',
+    h1: 'Install MelonUI with the CLI',
     primaryKeyword: 'shadcn cli install',
-    secondaryKeywords: ['shadcn cli', 'shadcn add component', 'watermelon ui cli', 'install shadcn components'],
+    secondaryKeywords: ['shadcn cli', 'shadcn add component', 'MelonUI cli', 'install shadcn components'],
     intro: [
-      'Every Watermelon UI component, block, and dashboard installs with the shadcn CLI in one command: `npx shadcn@latest add https://registry.watermelon.sh/r/<name>.json`. The CLI copies the source into your project and installs its dependencies, so the code is yours to edit.',
+      'Every MelonUI component, block, and dashboard installs with the shadcn CLI in one command: `npx shadcn@latest add https://melonui.pages.dev/r/<name>.json`. The CLI copies the source into your project and installs its dependencies, so the code is yours to edit.',
     ],
     sections: [
       {
@@ -34,14 +34,14 @@ export const toolPages: SeoPage[] = [
         heading: '2. Add a component',
         paragraphs: [
           'Copy the install command from any component page, or build it from the component name:',
-          '`npx shadcn@latest add https://registry.watermelon.sh/r/card-split-accordian.json`',
+          '`npx shadcn@latest add https://melonui.pages.dev/r/card-split-accordian.json`',
           'The files land in your components folder, and any npm packages the component needs are installed for you.',
         ],
       },
       {
         heading: 'Theme-token variants',
         paragraphs: [
-          'Many animated components also ship a base variant that uses your theme tokens instead of fixed colors. Add `-base` to the name: `https://registry.watermelon.sh/r/card-split-accordian-base.json`.',
+          'Many animated components also ship a base variant that uses your theme tokens instead of fixed colors. Add `-base` to the name: `https://melonui.pages.dev/r/card-split-accordian-base.json`.',
         ],
       },
       {
@@ -59,13 +59,13 @@ export const toolPages: SeoPage[] = [
       {
         heading: 'Let your AI agent install for you',
         paragraphs: [
-          'Connect the free [Watermelon MCP server](/guides/react-component-mcp-server) to Claude Code, Cursor, or Codex, and the agent can search the catalog and run these install commands itself.',
+          'Connect the free [MelonUI MCP server](/guides/react-component-mcp-server) to Claude Code, Cursor, or Codex, and the agent can search the catalog and run these install commands itself.',
         ],
       },
     ],
     faqs: [
       {
-        question: 'Do I need shadcn/ui to use Watermelon components?',
+        question: 'Do I need shadcn/ui to use MelonUI components?',
         answer:
           'You need the shadcn CLI and a `components.json` file, which `npx shadcn@latest init` creates. You do not need to install any shadcn components first.',
       },
@@ -82,7 +82,7 @@ export const toolPages: SeoPage[] = [
     slug: 'shadcn-registry',
     title: 'shadcn Registry Guide: Install From Any Registry',
     description:
-      'What a shadcn registry is, how to install from a registry URL or @namespace, how the registry directory works, and a list of popular registries including Watermelon.',
+      'What a shadcn registry is, how to install from a registry URL or @namespace, how the registry directory works, and a list of popular registries including MelonUI.',
     h1: 'shadcn Registries: How They Work, and Which to Use',
     primaryKeyword: 'shadcn registry',
     secondaryKeywords: [
@@ -93,7 +93,7 @@ export const toolPages: SeoPage[] = [
       'shadcn registry namespace',
     ],
     intro: [
-      'A shadcn registry is a set of JSON files that describe components, so the shadcn CLI can install them into your project. You install from a registry either by URL (`npx shadcn@latest add https://.../hero.json`) or by namespace (`npx shadcn@latest add @watermelon/hero-3`). Registries listed in the official shadcn directory, Watermelon UI included, need no setup for the namespace to work.',
+      'A shadcn registry is a set of JSON files that describe components, so the shadcn CLI can install them into your project. You install from a registry either by URL (`npx shadcn@latest add https://.../hero.json`) or by namespace (`npx shadcn@latest add @melonui/hero-3`). Registries listed in the official shadcn directory, MelonUI included, need no setup for the namespace to work.',
     ],
     sections: [
       {
@@ -107,15 +107,15 @@ export const toolPages: SeoPage[] = [
       {
         heading: 'Install by URL',
         paragraphs: [
-          'Any registry item URL works with `add`. For example: `npx shadcn@latest add https://registry.watermelon.sh/r/hero-3.json`. This needs no configuration, which makes it the easiest way to try a component.',
+          'Any registry item URL works with `add`. For example: `npx shadcn@latest add https://melonui.pages.dev/r/hero-3.json`. This needs no configuration, which makes it the easiest way to try a component.',
         ],
       },
       {
         heading: 'Install by namespace',
         paragraphs: [
-          'Registries in the official shadcn directory, including `@watermelon`, work with no setup: the CLI looks the namespace up and configures it. To pin a registry yourself (or use one that is not listed), add it to the `registries` field in `components.json`, using `{name}` as the placeholder for the item name:',
-          '`"registries": { "@watermelon": "https://registry.watermelon.sh/r/{name}.json" }`',
-          'Then install with `npx shadcn@latest add @watermelon/hero-3`, or search with `npx shadcn@latest search @watermelon --query hero`. Private registries can add auth headers in the same config, with tokens read from environment variables.',
+          'Registries in the official shadcn directory, including `@melonui`, work with no setup: the CLI looks the namespace up and configures it. To pin a registry yourself (or use one that is not listed), add it to the `registries` field in `components.json`, using `{name}` as the placeholder for the item name:',
+          '`"registries": { "@melonui": "https://melonui.pages.dev/r/{name}.json" }`',
+          'Then install with `npx shadcn@latest add @melonui/hero-3`, or search with `npx shadcn@latest search @melonui --query hero`. Private registries can add auth headers in the same config, with tokens read from environment variables.',
         ],
       },
       {
@@ -129,7 +129,7 @@ export const toolPages: SeoPage[] = [
         table: {
           columns: ['Registry', 'Namespace', 'Best for'],
           rows: [
-            ['Watermelon UI', '`@watermelon`', 'Free blocks, dashboards, and 130+ animated components'],
+            ['MelonUI', '`@melonui`', 'Free blocks, dashboards, and 130+ animated components'],
             ['Magic UI', '`@magicui`', 'Animated landing page components'],
             ['Aceternity UI', '`@aceternity`', 'Animated visual effects'],
             ['Kibo UI', '`@kibo-ui`', 'Advanced app components'],
@@ -144,9 +144,9 @@ export const toolPages: SeoPage[] = [
     ],
     faqs: [
       {
-        question: 'What is the Watermelon UI registry URL?',
+        question: 'What is the MelonUI registry URL?',
         answer:
-          'Items live at `https://registry.watermelon.sh/r/<name>.json`, and the full catalog is at `https://registry.watermelon.sh/r/registry.json`.',
+          'Items live at `https://melonui.pages.dev/r/<name>.json`, and the full catalog is at `https://melonui.pages.dev/r/registry.json`.',
       },
       {
         question: 'Can my AI agent use a registry?',
@@ -162,7 +162,7 @@ export const toolPages: SeoPage[] = [
     slug: 'shadcn-mcp-server',
     title: 'shadcn MCP Server for Claude Code and Cursor: Setup Guide',
     description:
-      'Set up the official shadcn MCP server in Claude Code or Cursor, add registries it can search, and when to use a hosted catalog MCP like Watermelon alongside it.',
+      'Set up the official shadcn MCP server in Claude Code or Cursor, add registries it can search, and when to use a hosted catalog MCP like MelonUI alongside it.',
     h1: 'shadcn MCP Server for Claude Code and Cursor',
     primaryKeyword: 'shadcn mcp claude code',
     secondaryKeywords: ['shadcn mcp', 'shadcn mcp server', 'shadcn mcp cursor', 'shadcn mcp github'],
@@ -187,31 +187,31 @@ export const toolPages: SeoPage[] = [
       {
         heading: 'Give it more components to work with',
         paragraphs: [
-          'The shadcn MCP server searches whatever registries your project has configured. Add Watermelon to `components.json` so your agent can find its blocks, dashboards, and animated components too:',
-          '`"registries": { "@watermelon": "https://registry.watermelon.sh/r/{name}.json" }`',
-          'Then ask your agent for something like "add a pricing section from @watermelon". More on this in the [shadcn registry guide](/guides/shadcn-registry).',
+          'The shadcn MCP server searches whatever registries your project has configured. Add MelonUI to `components.json` so your agent can find its blocks, dashboards, and animated components too:',
+          '`"registries": { "@melonui": "https://melonui.pages.dev/r/{name}.json" }`',
+          'Then ask your agent for something like "add a pricing section from @melonui". More on this in the [shadcn registry guide](/guides/shadcn-registry).',
         ],
       },
       {
-        heading: 'shadcn MCP vs Watermelon MCP',
+        heading: 'shadcn MCP vs MelonUI MCP',
         table: {
-          columns: ['', 'shadcn MCP', 'Watermelon MCP'],
+          columns: ['', 'shadcn MCP', 'MelonUI MCP'],
           rows: [
-            ['Runs', 'Locally, through the shadcn CLI', 'Hosted at `https://mcp.watermelon.sh/mcp`'],
-            ['Catalog', 'Registries in your components.json', 'The full Watermelon catalog, no setup'],
+            ['Runs', 'Locally, through the shadcn CLI', 'Hosted at `https://melonui.pages.dev`'],
+            ['Catalog', 'Registries in your components.json', 'The full MelonUI catalog, no setup'],
             ['Good at', 'Installing from any registry you configure', 'Searching and comparing options, composing multi-section pages'],
             ['Cost', 'Free', 'Free, no API key'],
           ],
         },
         paragraphs: [
-          'They work well together: use Watermelon MCP to find the right block, and the shadcn MCP server or CLI to install it.',
+          'They work well together: use MelonUI MCP to find the right block, and the shadcn MCP server or CLI to install it.',
         ],
       },
       {
-        heading: 'Add Watermelon MCP to Claude Code or Cursor',
+        heading: 'Add MelonUI MCP to Claude Code or Cursor',
         bullets: [
-          'Claude Code: `claude mcp add --transport http watermelon https://mcp.watermelon.sh/mcp` (add `--scope project` to share it through `.mcp.json`).',
-          'Cursor: add `"watermelon": { "url": "https://mcp.watermelon.sh/mcp" }` under `mcpServers` in `.cursor/mcp.json`.',
+          'Claude Code: `claude mcp add --transport http melonui https://melonui.pages.dev` (add `--scope project` to share it through `.mcp.json`).',
+          'Cursor: add `"melonui": { "url": "https://melonui.pages.dev" }` under `mcpServers` in `.cursor/mcp.json`.',
         ],
         paragraphs: ['Full details are in the [React component MCP server guide](/guides/react-component-mcp-server).'],
       },

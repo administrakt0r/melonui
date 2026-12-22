@@ -208,7 +208,7 @@ function FloatingCard({
 
 
 export default function Hero21({
-  brandName = 'Watermelon',
+  brandName = 'MelonUI',
   navLinks = navLinksDefault,
   headingLine1 = 'Where Nature',
   headingLine2 = 'Feels Like Home',
@@ -218,11 +218,11 @@ export default function Hero21({
   languageLabel = 'EN',
   loginLabel = 'Log In',
   loginHref = '#',
-  previewLabel = 'Watermelon Studio',
+  previewLabel = 'MelonUI Studio',
   trustLabelLine1 = 'Trusted by UK based',
   trustLabelLine2 = 'SMEs, Accountants',
-  backgroundImage = 'https://assets.watermelon.sh/hero-20-bg.avif',
-  previewImage = 'https://assets.watermelon.sh/hero-20-bg.avif',
+  backgroundImage = '/media/placeholder-preview.svg',
+  previewImage = '/media/placeholder-preview.svg',
 }: Hero21Props) {
   return (
     <section className="relative isolate min-h-screen overflow-hidden bg-stone-100 font-sans text-emerald-950 antialiased">

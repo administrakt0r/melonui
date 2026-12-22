@@ -1,13 +1,13 @@
 {
-  "name": "watermelon-ui",
+  "name": "melonui",
   "version": "1.0.0",
-  "description": "Search, compare, compose, and install free source-backed React UI from Watermelon.",
+  "description": "Search, compare, compose, and install free source-backed React UI from MelonUI.",
   "author": {
-    "name": "WatermelonCorp",
-    "url": "https://ui.watermelon.sh"
+    "name": "MelonUI",
+    "url": "https://melonui.pages.dev"
   },
-  "homepage": "https://ui.watermelon.sh/developers/mcp",
-  "repository": "https://github.com/WatermelonCorp/watermelon-platform",
+  "homepage": "https://melonui.pages.dev/developers/mcp",
+  "repository": "https://github.com/administrakt0r/melonui",
   "license": "MIT",
-  "keywords": ["watermelon-ui", "mcp", "react", "tailwind", "shadcn", "ui-components"]
+  "keywords": ["melonui", "mcp", "react", "tailwind", "shadcn", "ui-components"]
 }

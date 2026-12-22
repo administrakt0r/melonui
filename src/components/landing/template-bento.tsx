@@ -4,14 +4,14 @@ import Heading from "./heading";
 import Container from "./container";
 
 const IMAGES = [
-  "https://assets.watermelon.sh/lp-hero-01.avif",
-  "https://assets.watermelon.sh/lp-footer-01.avif",
-  "https://assets.watermelon.sh/lp-hero-02.avif",
-  "https://assets.watermelon.sh/lp-footer-02.avif",
-  "https://assets.watermelon.sh/lp-hero-03.avif",
-  "https://assets.watermelon.sh/lp-footer-03.avif",
-  "https://assets.watermelon.sh/lp-hero-05.avif",
-  "https://assets.watermelon.sh/lp-hero-04.avif"
+  "/media/placeholder-preview.svg",
+  "/media/placeholder-preview.svg",
+  "/media/placeholder-preview.svg",
+  "/media/placeholder-preview.svg",
+  "/media/placeholder-preview.svg",
+  "/media/placeholder-preview.svg",
+  "/media/placeholder-preview.svg",
+  "/media/placeholder-preview.svg"
 ];
 
 export default function TemplateBento() {
@@ -95,7 +95,7 @@ export default function TemplateBento() {
                 </div>
                 <div className="ml-2 md:ml-4 flex-1 flex justify-center min-w-0">
                    <div className="px-2 md:px-4 py-1 text-[10px] md:text-xs border border-white/10 text-white/50 font-mono w-full max-w-[280px] md:w-76 text-center tracking-widest uppercase truncate">
-                     {"[ WATERMELON-UI.COM/TEMPLATES ]"}
+                     {"[ melonui.COM/TEMPLATES ]"}
                    </div>
                 </div>
                 {/* Right side spacer to keep center aligned */}

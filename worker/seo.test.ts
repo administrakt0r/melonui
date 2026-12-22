@@ -18,20 +18,20 @@ import { distinctDescriptions, resolveRouteSeo } from './seo-html';
 import siteWorker from './site';
 
 const shell = `<!doctype html><html><head>
-<link rel="canonical" href="https://ui.watermelon.sh/" />
-<title>Watermelon UI — Premium React Components, Dashboards & Blocks</title>
+<link rel="canonical" href="https://melonui.pages.dev/" />
+<title>MelonUI — Premium React Components, Dashboards & Blocks</title>
 <meta name="description" content="Base description" />
 <meta property="og:type" content="website" />
-<meta property="og:url" content="https://ui.watermelon.sh/" />
+<meta property="og:url" content="https://melonui.pages.dev/" />
 <meta
   property="og:title"
   content="Base title"
 />
 <meta name="twitter:title" content="Base title" />
-<meta property="og:image" content="https://ui.watermelon.sh/og-image.avif" />
+<meta property="og:image" content="https://melonui.pages.dev/og-image.avif" />
 <meta
   name="twitter:image"
-  content="https://ui.watermelon.sh/og-image.avif"
+  content="https://melonui.pages.dev/og-image.avif"
 />
 </head><body><noscript><main class="agent-preload" id="agent-preload"><h1>Default</h1></main></noscript></body></html>`;
 
@@ -84,7 +84,7 @@ describe('programmatic SEO content', () => {
 
   it('keeps titles short enough to show in search results', () => {
     for (const page of seoPages) {
-      expect(`${page.title} | Watermelon UI`.length).toBeLessThanOrEqual(80);
+      expect(`${page.title} | MelonUI`.length).toBeLessThanOrEqual(80);
     }
   });
 
@@ -156,14 +156,14 @@ describe('share images', () => {
     const missing = knownRoutes.filter((route) => !cards.has(route));
     expect(missing).toEqual([]);
     for (const route of knownRoutes) {
-      const image = resolveRouteSeo(route)?.ogImage ?? `https://ui.watermelon.sh${ogImageForPath(route)}`;
-      expect({ route, image }).toEqual({ route, image: expect.stringMatching(/^https:\/\/ui\.watermelon\.sh\/og\/[a-z0-9-]+\.png$/) });
-      expect(image).not.toBe('https://ui.watermelon.sh/og/default.png');
+      const image = resolveRouteSeo(route)?.ogImage ?? `https://melonui.pages.dev${ogImageForPath(route)}`;
+      expect({ route, image }).toEqual({ route, image: expect.stringMatching(/^https:\/\/ui\.melonui\.sh\/og\/[a-z0-9-]+\.png$/) });
+      expect(image).not.toBe('https://melonui.pages.dev/og/default.png');
     }
   });
 
   it('never uses AVIF, which social networks do not show', () => {
-    expect(socialImageFor('/template/landing-01', 'https://assets.watermelon.sh/templates/landing-01.avif')).toBe('/og/template-landing-01.png');
+    expect(socialImageFor('/template/landing-01', '/media/placeholder-preview.svg')).toBe('/og/template-landing-01.png');
     expect(socialImageFor('/no-such-page', 'https://example.com/x.avif')).toBe('/og/default.png');
     for (const route of knownRoutes) {
       expect(resolveRouteSeo(route)?.ogImage ?? '').not.toMatch(/\.avif/);
@@ -206,41 +206,41 @@ describe('route SEO in the Worker', () => {
 
   it('serves SEO pages with their own title, canonical, JSON-LD, and body', async () => {
     const response = await siteWorker.fetch(
-      new Request('https://ui.watermelon.sh/alternatives/shadcn-ui'),
+      new Request('https://melonui.pages.dev/alternatives/shadcn-ui'),
       mockEnv,
     );
     expect(response.status).toBe(200);
     const html = await response.text();
     const page = seoPagesByPath['/alternatives/shadcn-ui'];
     expect(html).toContain(`<title>${withSiteSuffix(page.title)}</title>`);
-    expect(html).toContain('<link rel="canonical" href="https://ui.watermelon.sh/alternatives/shadcn-ui" />');
-    expect(html).toContain('<meta property="og:url" content="https://ui.watermelon.sh/alternatives/shadcn-ui" />');
+    expect(html).toContain('<link rel="canonical" href="https://melonui.pages.dev/alternatives/shadcn-ui" />');
+    expect(html).toContain('<meta property="og:url" content="https://melonui.pages.dev/alternatives/shadcn-ui" />');
     expect(html).toContain('<meta property="og:type" content="article" />');
     expect(html).not.toContain('content="Base title"');
     expect(html).toContain('application/ld+json');
     expect(html).toContain(`<h1>${page.h1}</h1>`);
     expect(html).toContain('href="/free/react-components"');
-    expect(html).toContain('content="https://ui.watermelon.sh/og/alternatives-shadcn-ui.png"');
+    expect(html).toContain('content="https://melonui.pages.dev/og/alternatives-shadcn-ui.png"');
     expect(html).not.toContain('og-image.avif');
   });
 
   it('uses its own PNG card and a specific title on block pages', async () => {
-    const response = await siteWorker.fetch(new Request('https://ui.watermelon.sh/block/hero-3'), mockEnv);
+    const response = await siteWorker.fetch(new Request('https://melonui.pages.dev/block/hero-3'), mockEnv);
     const html = await response.text();
-    expect(html).toContain('<title>Hero Section 3: Free React Tailwind Block | Watermelon UI</title>');
+    expect(html).toContain('<title>Hero Section 3: Free React Tailwind Block | MelonUI</title>');
     expect(html).not.toContain('Widgets are modular');
-    expect(html).toContain('property="og:image" content="https://ui.watermelon.sh/og/block-hero-3.png"');
+    expect(html).toContain('property="og:image" content="https://melonui.pages.dev/og/block-hero-3.png"');
   });
 
   it('fixes the canonical on existing catalog pages', async () => {
     const response = await siteWorker.fetch(
-      new Request('https://ui.watermelon.sh/components/accordion'),
+      new Request('https://melonui.pages.dev/components/accordion'),
       mockEnv,
     );
     const html = await response.text();
-    expect(html).toContain('<link rel="canonical" href="https://ui.watermelon.sh/components/accordion" />');
-    expect(html).toContain('<title>React Accordion Component for shadcn | Watermelon UI</title>');
-    expect(html).not.toContain('href="https://ui.watermelon.sh/" />');
+    expect(html).toContain('<link rel="canonical" href="https://melonui.pages.dev/components/accordion" />');
+    expect(html).toContain('<title>React Accordion Component for shadcn | MelonUI</title>');
+    expect(html).not.toContain('href="https://melonui.pages.dev/" />');
   });
 
   it('rewrites the real index.html shell, including data-seo marked tags', async () => {
@@ -248,32 +248,32 @@ describe('route SEO in the Worker', () => {
     const realEnv = {
       ASSETS: { fetch: () => Promise.resolve(new Response(realShell, { headers: { 'Content-Type': 'text/html' } })) },
     };
-    const html = await (await siteWorker.fetch(new Request('https://ui.watermelon.sh/components/tabs'), realEnv)).text();
+    const html = await (await siteWorker.fetch(new Request('https://melonui.pages.dev/components/tabs'), realEnv)).text();
     const seo = resolveRouteSeo('/components/tabs')!;
-    expect(html).toContain('<link rel="canonical" href="https://ui.watermelon.sh/components/tabs" data-seo />');
-    expect(html).toContain('<meta property="og:url" content="https://ui.watermelon.sh/components/tabs" data-seo />');
+    expect(html).toContain('<link rel="canonical" href="https://melonui.pages.dev/components/tabs" data-seo />');
+    expect(html).toContain('<meta property="og:url" content="https://melonui.pages.dev/components/tabs" data-seo />');
     expect(html).toContain(`<title data-seo>${seo.title}</title>`);
     expect(html).toContain(`content="${fitDescription(seo.description)}" data-seo />`);
     expect(html).not.toContain('Premium React Components, Dashboards');
     // Social cards: X and others read these from the raw HTML.
     expect(html).toMatch(/name="twitter:card"\s+content="summary_large_image"/);
-    expect(html).toMatch(/name="twitter:site"\s+content="@watermelonui"/);
-    expect(html).toMatch(/name="twitter:image"\s+content="https:\/\/ui\.watermelon\.sh\/og\/components-tabs\.png"/);
-    expect(html).toMatch(/property="og:image"\s+content="https:\/\/ui\.watermelon\.sh\/og\/components-tabs\.png"/);
+    expect(html).toMatch(/name="twitter:site"\s+content="@melonui"/);
+    expect(html).toMatch(/name="twitter:image"\s+content="https:\/\/ui\.melonui\.sh\/og\/components-tabs\.png"/);
+    expect(html).toMatch(/property="og:image"\s+content="https:\/\/ui\.melonui\.sh\/og\/components-tabs\.png"/);
     expect(html).toMatch(new RegExp(`name="twitter:title"\\s+content="${seo.title.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}"`));
-    expect(html).not.toContain('href="https://ui.watermelon.sh/" data-seo');
+    expect(html).not.toContain('href="https://melonui.pages.dev/" data-seo');
   });
 
   it('keeps hand-written agent pages but gives them their own canonical', async () => {
-    const response = await siteWorker.fetch(new Request('https://ui.watermelon.sh/about'), mockEnv);
+    const response = await siteWorker.fetch(new Request('https://melonui.pages.dev/about'), mockEnv);
     const html = await response.text();
-    expect(html).toContain('<title>About the Open-Source React UI Library | Watermelon UI</title>');
-    expect(html).toContain('<link rel="canonical" href="https://ui.watermelon.sh/about" />');
+    expect(html).toContain('<title>About the Open-Source React UI Library | MelonUI</title>');
+    expect(html).toContain('<link rel="canonical" href="https://melonui.pages.dev/about" />');
   });
 
   it('serves the SEO hub pages', async () => {
     for (const index of seoIndexPages) {
-      const response = await siteWorker.fetch(new Request(`https://ui.watermelon.sh${index.path}`), mockEnv);
+      const response = await siteWorker.fetch(new Request(`https://melonui.pages.dev${index.path}`), mockEnv);
       expect(response.status).toBe(200);
       expect(await response.text()).toContain(`<h1>${index.h1}</h1>`);
     }
@@ -291,13 +291,13 @@ describe('pages with their own crawlable copy', () => {
       expect(seo.bodyHtml!.match(/<h1>/g)).toHaveLength(1);
     }
     expect(resolveRouteSeo('/home')!.bodyHtml).toContain('href="/animated-components"');
-    expect(resolveRouteSeo('/installation')!.bodyHtml).toContain('registry.watermelon.sh/r/');
+    expect(resolveRouteSeo('/installation')!.bodyHtml).toContain('melonui.pages.dev/r/');
     expect(resolveRouteSeo('/framework-support')!.bodyHtml).toContain('Next.js');
   });
 
   it('serves them through the worker', async () => {
-    const response = await siteWorker.fetch(new Request('https://ui.watermelon.sh/installation'), mockEnv);
-    expect(await response.text()).toContain('<h2>Add a Watermelon component</h2>');
+    const response = await siteWorker.fetch(new Request('https://melonui.pages.dev/installation'), mockEnv);
+    expect(await response.text()).toContain('<h2>Add a MelonUI component</h2>');
   });
 });
 
@@ -324,7 +324,7 @@ describe('list descriptions', () => {
 
 describe('titles', () => {
   it('drops the brand suffix rather than exceed 60 characters', () => {
-    expect(withSiteSuffix('Short title')).toBe('Short title | Watermelon UI');
+    expect(withSiteSuffix('Short title')).toBe('Short title | MelonUI');
     const long = 'Free React Pricing Table Blocks with Annual Toggle';
     expect(withSiteSuffix(long)).toBe(long);
   });
@@ -332,7 +332,7 @@ describe('titles', () => {
   it('keeps worker titles within the limit unless the bare title is already longer', () => {
     for (const path of knownRoutes) {
       const seo = resolveRouteSeo(path);
-      if (!seo || seo.title.includes('Watermelon UI') === false) continue;
+      if (!seo || seo.title.includes('MelonUI') === false) continue;
       expect(seo.title.length).toBeLessThanOrEqual(TITLE_MAX);
     }
   });
@@ -340,9 +340,9 @@ describe('titles', () => {
 
 describe('http requests', () => {
   it('redirects plain http to https permanently', async () => {
-    const response = await siteWorker.fetch(new Request('http://ui.watermelon.sh/components?x=1'), mockEnv);
+    const response = await siteWorker.fetch(new Request('https://melonui.pages.dev/components?x=1'), mockEnv);
     expect(response.status).toBe(301);
-    expect(response.headers.get('Location')).toBe('https://ui.watermelon.sh/components?x=1');
+    expect(response.headers.get('Location')).toBe('https://melonui.pages.dev/components?x=1');
   });
 });
 
@@ -356,9 +356,9 @@ describe('moved URLs', () => {
       ['/showcase/saas-launch-stack', '/templates'],
     ];
     for (const [from, to] of cases) {
-      const response = await siteWorker.fetch(new Request(`https://ui.watermelon.sh${from}?ref=x`), mockEnv);
+      const response = await siteWorker.fetch(new Request(`https://melonui.pages.dev${from}?ref=x`), mockEnv);
       expect(response.status).toBe(301);
-      expect(response.headers.get('Location')).toBe(`https://ui.watermelon.sh${to}?ref=x`);
+      expect(response.headers.get('Location')).toBe(`https://melonui.pages.dev${to}?ref=x`);
     }
   });
 

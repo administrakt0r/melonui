@@ -22,19 +22,19 @@ const dashboardActions = [
   {
     title: 'Create a Demostack',
     description: 'Record an example Demostack in under 2 minutes',
-    image: 'https://assets.watermelon.sh/components/bg-element-wave.webp',
+    image: '/media/placeholder-preview.svg',
     icon: DashboardFolderPlusIcon,
   },
   {
     title: 'Interactive Tutorial',
     description: 'Get a high-level platform overview in a few clicks',
-    image: 'https://assets.watermelon.sh/components/bg-element-neon.webp',
+    image: '/media/placeholder-preview.svg',
     icon: DashboardVideoIcon,
   },
   {
     title: 'Explore Gallery',
     description: 'Get inspired with examples and use cases',
-    image: 'https://assets.watermelon.sh/components/bg-element-sky.webp',
+    image: '/media/placeholder-preview.svg',
     icon: DashboardImagesIcon,
   },
 ] as const;
@@ -43,22 +43,22 @@ const dashboardTips = [
   {
     title: 'Use case tips from the CEO',
     description: 'Our high-level recommendation',
-    image: 'https://assets.watermelon.sh/components/demostack-tip-1.webp',
+    image: '/media/placeholder-preview.svg',
   },
   {
     title: 'Personalized outbound',
     description: 'Use variables to send personalized demos at scale',
-    image: 'https://assets.watermelon.sh/components/demostack-tip-2.webp',
+    image: '/media/placeholder-preview.svg',
   },
   {
     title: 'Tradeshow and expo demos',
     description: 'Include in email sequences or follow-ups',
-    image: 'https://assets.watermelon.sh/components/demostack-tip-3.webp',
+    image: '/media/placeholder-preview.svg',
   },
   {
     title: 'Modular onboarding emails',
     description: 'Include in email sequences or follow-ups',
-    image: 'https://assets.watermelon.sh/components/demostack-tip-4.webp',
+    image: '/media/placeholder-preview.svg',
   },
 ] as const;
 

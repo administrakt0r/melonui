@@ -10,7 +10,7 @@
  */
 
 export interface CategorySeo {
-  /** Title without the " | Watermelon UI" suffix. */
+  /** Title without the " | MelonUI" suffix. */
   title: string;
   description: string;
   /** Visible page heading. */

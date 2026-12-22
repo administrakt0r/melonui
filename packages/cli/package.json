@@ -1,10 +1,10 @@
 {
-  "name": "@watermelon-ui/cli",
+  "name": "@melonui/cli",
   "version": "0.2.0",
-  "description": "Connect AI clients to Watermelon MCP and install Watermelon UI components.",
+  "description": "Connect AI clients to MelonUI MCP and install MelonUI components.",
   "type": "module",
   "bin": {
-    "watermelon-ui": "./bin/watermelon-ui.mjs"
+    "melonui": "./bin/melonui.mjs"
   },
   "files": [
     "bin",
@@ -12,8 +12,8 @@
     "LICENSE"
   ],
   "keywords": [
-    "watermelon",
-    "watermelon-ui",
+    "melonui",
+    "melonui",
     "shadcn",
     "react",
     "tailwind"
@@ -21,13 +21,13 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/WatermelonCorp/watermelon-platform.git",
+    "url": "git+https://github.com/administrakt0r/melonui.git",
     "directory": "packages/cli"
   },
   "bugs": {
-    "url": "https://github.com/WatermelonCorp/watermelon-platform/issues"
+    "url": "https://github.com/administrakt0r/melonui"
   },
-  "homepage": "https://ui.watermelon.sh/installation",
+  "homepage": "https://melonui.pages.dev/installation",
   "publishConfig": {
     "access": "public"
   },

@@ -13,7 +13,7 @@ type Profile = {
 
 const profile: Profile = {
   name: 'Olivia',
-  avatar: 'https://assets.watermelon.sh/wm_olivia.png',
+  avatar: '/media/avatar-olivia.svg',
   count: 12,
 };
 

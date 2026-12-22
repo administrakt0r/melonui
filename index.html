@@ -2,14 +2,11 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <link rel="shortcut icon" href="/favicon.ico" />
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
-    <meta name="apple-mobile-web-app-title" content="watermelon ui" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+    <meta name="apple-mobile-web-app-title" content="MelonUI" />
     <link rel="manifest" href="/site.webmanifest" />
     <link rel="preconnect" href="https://images.unsplash.com" crossorigin />
-    <link rel="preconnect" href="https://assets.watermelon.sh" crossorigin />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" data-seo />
     <style>
       .agent-preload {
@@ -39,69 +36,60 @@
         display: block;
       }
     </style>
-    <!-- Google tag (gtag.js) -->
-    <script
-      async
-      src="https://www.googletagmanager.com/gtag/js?id=G-S58LTWMLE9"
-    ></script>
-    <!-- gtag setup and Microsoft Clarity (same-origin file, see public/analytics.js) -->
-    <script src="/analytics.js" defer></script>
-    <link rel="canonical" href="https://ui.watermelon.sh/" data-seo />
-    <title data-seo>Watermelon UI — Premium React Components, Dashboards & Blocks</title>
+    <link rel="canonical" href="https://melonui.pages.dev/" data-seo />
+    <title data-seo>MelonUI — React Components, Dashboards & Blocks</title>
     <meta
       name="description"
-      content="A collection of high-quality React components, dashboards, and UI blocks. Copy and paste production-ready UI with ease." data-seo />
+      content="An open-source collection of React components, animated UI, dashboards, and blocks. Install cleanly via shadcn CLI under MelonUI." data-seo />
     <meta name="robots" content="index, follow" data-seo />
-    <meta name="theme-color" content="#000000" data-seo />
-    <meta name="author" content="Watermelon UI" />
+    <meta name="theme-color" content="#0a0a0a" data-seo />
+    <meta name="author" content="MelonUI" />
     <meta
       name="keywords"
-      content="react components, ui library, dashboards, blocks, tailwindcss, shadcn, copy paste ui, frontend, design system" data-seo />
+      content="melonui, react components, ui library, dashboards, blocks, tailwindcss, shadcn, copy paste ui, frontend, design system" data-seo />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" data-seo />
-    <meta property="og:url" content="https://ui.watermelon.sh/" data-seo />
+    <meta property="og:url" content="https://melonui.pages.dev/" data-seo />
     <meta
       property="og:title"
-      content="Watermelon UI — Premium React Components, Dashboards & Blocks" data-seo />
+      content="MelonUI — React Components, Dashboards & Blocks" data-seo />
     <meta
       property="og:description"
-      content="A collection of high-quality React components, dashboards, and UI blocks. Copy and paste production-ready UI with ease." data-seo />
-    <meta property="og:image" content="https://ui.watermelon.sh/og/default.png" data-seo />
+      content="An open-source collection of React components, animated UI, dashboards, and blocks. Install cleanly via shadcn CLI under MelonUI." data-seo />
+    <meta property="og:image" content="https://melonui.pages.dev/og/default.png" data-seo />
     <meta property="og:image:width" content="1200" data-seo />
     <meta property="og:image:height" content="630" data-seo />
     <meta property="og:image:type" content="image/png" data-seo />
-    <meta property="og:image:alt" content="Watermelon UI" data-seo />
-    <meta property="og:site_name" content="Watermelon UI" data-seo />
+    <meta property="og:image:alt" content="MelonUI" data-seo />
+    <meta property="og:site_name" content="MelonUI" data-seo />
     <meta property="og:locale" content="en_US" data-seo />
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image" data-seo />
-    <meta name="twitter:site" content="@watermelonui" data-seo />
-    <meta name="twitter:creator" content="@watermelonui" data-seo />
     <meta
       name="twitter:title"
-      content="Watermelon UI — Premium React Components, Dashboards & Blocks" data-seo />
+      content="MelonUI — React Components, Dashboards & Blocks" data-seo />
     <meta
       name="twitter:description"
-      content="A collection of high-quality React components, dashboards, and UI blocks. Copy and paste production-ready UI with ease." data-seo />
+      content="An open-source collection of React components, animated UI, dashboards, and blocks. Install cleanly via shadcn CLI under MelonUI." data-seo />
     <meta
       name="twitter:image"
-      content="https://ui.watermelon.sh/og/default.png" data-seo />
-    <meta name="twitter:image:alt" content="Watermelon UI" data-seo />
+      content="https://melonui.pages.dev/og/default.png" data-seo />
+    <meta name="twitter:image:alt" content="MelonUI" data-seo />
 
     <!-- Structured Data -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "WebSite",
-        "@id": "https://ui.watermelon.sh/#website",
-        "name": "Watermelon UI",
-        "url": "https://ui.watermelon.sh",
-        "description": "A collection of high-quality React components, dashboards, and UI blocks.",
+        "@id": "https://melonui.pages.dev/#website",
+        "name": "MelonUI",
+        "url": "https://melonui.pages.dev",
+        "description": "An open-source collection of React components, animated UI, dashboards, and blocks.",
         "potentialAction": {
           "@type": "SearchAction",
-          "target": "https://ui.watermelon.sh/components?q={search_term_string}",
+          "target": "https://melonui.pages.dev/components?q={search_term_string}",
           "query-input": "required name=search_term_string"
         }
       }
@@ -110,26 +98,15 @@
       {
         "@context": "https://schema.org",
         "@type": "Organization",
-        "@id": "https://ui.watermelon.sh/#organization",
-        "name": "Watermelon UI",
-        "alternateName": ["WatermelonUI", "watermelonui", "Watermelon UI components"],
-        "url": "https://ui.watermelon.sh",
-        "logo": "https://ui.watermelon.sh/logo.png",
-        "description": "Open-source React components, blocks, dashboards, and templates built for the community.",
+        "@id": "https://melonui.pages.dev/#organization",
+        "name": "MelonUI",
+        "alternateName": ["melonui", "MelonUI components"],
+        "url": "https://melonui.pages.dev",
+        "logo": "https://melonui.pages.dev/logo.svg",
+        "description": "Open-source React components, blocks, dashboards, and templates.",
         "sameAs": [
-          "https://github.com/WatermelonCorp",
-          "https://github.com/WatermelonCorp/watermelon-platform",
-          "https://x.com/watermelonui"
-        ],
-        "contactPoint": {
-          "@type": "ContactPoint",
-          "contactType": "support",
-          "email": "watermeloncorpui@gmail.com"
-        },
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "US"
-        }
+          "https://github.com/administrakt0r/melonui"
+        ]
       }
     </script>
   </head>
@@ -137,40 +114,28 @@
   <body>
     <noscript>
       <main class="agent-preload" id="agent-preload">
-        <h1>Watermelon UI</h1>
+        <h1>MelonUI</h1>
         <p>
-          Watermelon UI is an open-source React UI platform for developers who
-          want high-quality components, reusable blocks, dashboards, and
-          templates with a clear path from inspiration to
-          implementation. The project is free for the community and pairs visual
-          previews with source-backed examples, contribution workflows, and
-          machine-readable developer entry points.
+          MelonUI is an open-source React UI library featuring animated
+          components, reusable blocks, dashboards, and templates installable
+          directly through the shadcn CLI from melonui.pages.dev.
         </p>
-        <h2>When to use Watermelon</h2>
-        <ul>
-          <li>Use Watermelon for production-style React UI references.</li>
-          <li>Use blocks and templates for realistic page sections.</li>
-          <li>Use developer resources for API, sitemap, llms, and MCP entry points.</li>
-        </ul>
         <h2>Main links</h2>
         <ul>
           <li><a href="/home">Docs home</a></li>
           <li><a href="/animated-components">Animated components</a></li>
           <li><a href="/blocks">Blocks</a></li>
-          <li><a href="/developers">Developers</a></li>
-          <li><a href="/about">About</a></li>
-          <li><a href="/contact">Contact</a></li>
-          <li><a href="/privacy">Privacy</a></li>
+          <li><a href="/dashboards">Dashboards</a></li>
+          <li><a href="/templates">Templates</a></li>
+          <li><a href="/installation">Installation</a></li>
           <li><a href="/llms.txt">llms.txt</a></li>
-          <li><a href="/openapi.json">OpenAPI</a></li>
-          <li><a href="/api/docs">Public API docs</a></li>
           <li><a href="/sitemap.xml">Sitemap</a></li>
         </ul>
       </main>
     </noscript>
     <div id="root"></div>
     <section
-      aria-label="Watermelon UI site summary"
+      aria-label="MelonUI site summary"
       style="
         position: absolute;
         width: 1px;
@@ -183,44 +148,23 @@
         border-width: 0;
       "
     >
-      <h2>Open-source UI platform for developers</h2>
+      <h2>Open-source React UI library</h2>
       <p>
-        Watermelon UI is an open-source platform for browsing React components,
-        animated interactions, dashboards, templates, and reusable page
-        sections. The project is built for the community and helps developers
-        move from inspiration to implementation faster by pairing visual
-        previews with source-backed examples and documentation. The platform
-        also includes full templates so people can see how individual blocks
-        work together as realistic product pages instead of only as isolated
-        snippets.
-      </p>
-      <p>
-        Important public pages include the main docs home, animated components,
-        blocks, dashboards, templates, developer docs, about,
-        contact, privacy, terms, copyright, llms.txt, and the sitemap. The
-        repositories under WatermelonCorp are the source of truth for
-        contributions, and the platform repository includes local MCP tooling
-        for structured agent access to the catalog.
+        MelonUI provides React components, animated interactions, dashboards,
+        templates, and reusable page blocks installable with the shadcn CLI
+        under components/melonui.
       </p>
       <ul>
-        <li><a href="/home">Watermelon UI docs home</a></li>
+        <li><a href="/home">MelonUI docs home</a></li>
         <li><a href="/blocks">Browse all UI blocks</a></li>
         <li><a href="/dashboards">Browse all dashboard templates</a></li>
         <li><a href="/templates">Browse all page templates</a></li>
-        <li><a href="/free">Free components hub</a></li>
         <li><a href="/installation">Installation guide</a></li>
         <li><a href="/framework-support">Framework support</a></li>
-        <li><a href="/changelog">Watermelon UI changelog</a></li>
-        <li><a href="/developers">Developer resources</a></li>
-        <li><a href="/about">About Watermelon UI</a></li>
-        <li><a href="/contact">Contact the Watermelon UI team</a></li>
-        <li><a href="/privacy">Privacy policy</a></li>
-        <li><a href="/privacy#subprocessors">Sub-processors list</a></li>
-        <li><a href="/terms">Terms of use</a></li>
-        <li><a href="/copyright">Copyright and attribution policy</a></li>
+        <li><a href="/changelog">MelonUI changelog</a></li>
         <li><a href="/llms.txt">Site guide for AI (llms.txt)</a></li>
         <li><a href="/sitemap.xml">XML sitemap</a></li>
-        <li><a href="/openapi.json">OpenAPI specification</a></li>
+        <li><a href="/registry.json">Registry manifest</a></li>
       </ul>
     </section>
     <script type="module" src="/src/main.tsx"></script>

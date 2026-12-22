@@ -27,7 +27,7 @@ const defaultNavItems: Hero11NavItem[] = [
   { label: 'Contact', href: '#' },
 ];
 
-const defaultBackground = 'https://assets.watermelon.sh/hero-11-bg.avif';
+const defaultBackground = '/media/placeholder-preview.svg';
 
 const headerVariants: Variants = {
   hidden: { opacity: 0, y: -16, filter: 'blur(8px)' },
@@ -80,7 +80,7 @@ function MenuIcon() {
 }
 
 export function Hero11({
-  brandName = 'Watermelon',
+  brandName = 'MelonUI',
   navItems = defaultNavItems,
   ctaText = 'Shop Now',
   ctaHref = '#',

@@ -11,32 +11,32 @@ import { opsMetadata } from '@/data/ops.generated';
 const platformChecks = [
   {
     label: 'Website',
-    href: 'https://ui.watermelon.sh/home',
+    href: 'https://melonui.pages.dev/home',
     value: 'Public docs and catalog UI',
   },
   {
     label: 'Developers',
-    href: 'https://ui.watermelon.sh/developers',
+    href: 'https://melonui.pages.dev/developers',
     value: 'Developer entry point',
   },
   {
     label: 'API status',
-    href: 'https://ui.watermelon.sh/api/v1/status',
+    href: 'https://melonui.pages.dev/api/v1/status',
     value: 'Machine-readable platform metadata',
   },
   {
     label: 'OpenAPI',
-    href: 'https://ui.watermelon.sh/openapi.json',
+    href: 'https://melonui.pages.dev/openapi.json',
     value: 'HTTP contract',
   },
   {
     label: 'llms.txt',
-    href: 'https://ui.watermelon.sh/llms.txt',
+    href: 'https://melonui.pages.dev/llms.txt',
     value: 'Agent overview',
   },
   {
     label: 'Sitemap',
-    href: 'https://ui.watermelon.sh/sitemap.xml',
+    href: 'https://melonui.pages.dev/sitemap.xml',
     value: 'Public URL inventory',
   },
 ];
@@ -44,22 +44,22 @@ const platformChecks = [
 const mcpChecks = [
   {
     label: 'Discovery root',
-    href: 'https://mcp.watermelon.sh/',
+    href: 'https://melonui.pages.dev',
     value: 'Remote MCP metadata',
   },
   {
     label: 'Health',
-    href: 'https://mcp.watermelon.sh/health',
+    href: 'https://melonui.pages.dev',
     value: 'Read-only MCP health signal',
   },
   {
     label: 'llms.txt',
-    href: 'https://mcp.watermelon.sh/llms.txt',
+    href: 'https://melonui.pages.dev',
     value: 'Short MCP overview',
   },
   {
     label: 'MCP endpoint',
-    href: 'https://mcp.watermelon.sh/mcp',
+    href: 'https://melonui.pages.dev',
     value: 'Streamable HTTP transport',
   },
 ];
@@ -69,20 +69,20 @@ export default function DevelopersStatusPage() {
     <>
       <SEOHead
         title="Status, Endpoints and Integrations"
-        description="Operational overview for Watermelon UI and Watermelon MCP, including version metadata, public endpoints, and ChatGPT/Claude connection guidance."
-        keywords="watermelon ui status, watermelon ui mcp, chatgpt mcp, claude mcp, watermelon api status"
+        description="Operational overview for MelonUI and MelonUI MCP, including version metadata, public endpoints, and ChatGPT/Claude connection guidance."
+        keywords="MelonUI status, MelonUI mcp, chatgpt mcp, claude mcp, melonui api status"
       />
 
       <DocPage>
         <DocHeader
-          title="Watermelon UI Status & Integrations"
+          title="MelonUI Status & Integrations"
           description="A small ops surface for the public platform and hosted MCP endpoints."
         />
 
         <DocSection title="Current Build">
           <DocCard className="space-y-3">
             <DocText className="max-w-none">
-              <strong>Product:</strong> Watermelon UI
+              <strong>Product:</strong> MelonUI
               <br />
               <strong>Package version:</strong> {opsMetadata.packageVersion}
               <br />
@@ -107,10 +107,10 @@ export default function DevelopersStatusPage() {
               </a>
               . For MCP runtime health, use{' '}
               <a
-                href="https://mcp.watermelon.sh/health"
+                href="https://melonui.pages.dev"
                 className="bg-muted rounded-sm px-2 py-px text-black dark:text-white"
               >
-                mcp.watermelon.sh/health
+                melonui.pages.dev/health
               </a>
               .
             </DocText>
@@ -152,7 +152,7 @@ export default function DevelopersStatusPage() {
         <DocSection title="Connect From ChatGPT Or Claude">
           <DocText>
             If your ChatGPT or Claude client supports remote MCP, add a new MCP
-            server and use <code>https://mcp.watermelon.sh/mcp</code> as the
+            server and use <code>https://melonui.pages.dev</code> as the
             server URL. Once connected, ask the model to call{' '}
             <code>catalog_summary</code>, <code>list_catalog_entries</code>, or{' '}
             <code>get_catalog_entry</code> instead of scraping the site
@@ -161,10 +161,10 @@ export default function DevelopersStatusPage() {
           <DocText>
             If your client only supports local MCP servers, clone{' '}
             <a
-              href="https://github.com/WatermelonCorp/watermelon-platform"
+              href="https://github.com/administrakt0r/melonui"
               className="bg-muted rounded-sm px-2 py-px text-black dark:text-white"
             >
-              watermelon-platform
+              melonui
             </a>{' '}
             and run <code>bun run mcp</code> from the repository root. That
             local mode is better when you want source-aware development

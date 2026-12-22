@@ -1,7 +1,7 @@
 {
   "mcpServers": {
-    "watermelon": {
-      "url": "https://mcp.watermelon.sh/mcp"
+    "melonui": {
+      "url": "https://melonui.pages.dev"
     }
   }
 }

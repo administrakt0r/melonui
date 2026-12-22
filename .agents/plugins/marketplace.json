@@ -1,11 +1,11 @@
 {
-  "name": "watermelon-ui",
+  "name": "melonui",
   "interface": {
-    "displayName": "Watermelon UI"
+    "displayName": "MelonUI"
   },
   "plugins": [
     {
-      "name": "watermelon-ui",
+      "name": "melonui",
       "source": {
         "source": "local",
         "path": "./"

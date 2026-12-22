@@ -49,7 +49,7 @@ export default function Footer19({
   newsletterHeading = "The latest news,\narticles, and resources,\nin your inbox weekly.",
   newsletterPlaceholder = "Enter your email",
   newsletterButtonText = "Stay Updated",
-  brandName = "Watermelon",
+  brandName = "MelonUI",
   brandLogo = <HugeiconsIcon icon={SparklesIcon} size={24} className="text-violet-500 fill-violet-500/20" />,
   navColumns = [
     {
@@ -80,7 +80,7 @@ export default function Footer19({
       ],
     },
   ],
-  copyright = "Copyright© Watermelon Studio",
+  copyright = "Copyright© MelonUI Studio",
   location = "Brooklyn, NY",
   time = "07:23:14 AM",
   socialLinks = [

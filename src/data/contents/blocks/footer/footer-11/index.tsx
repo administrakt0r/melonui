@@ -36,15 +36,15 @@ export function Footer11({
   badgeText = 'Loved by Creators',
   heading = 'Want to collaborate with us, explore our tools or just curious to know more?',
   contactLabel = 'Reach out at:',
-  contactEmail = 'hello@watermelon.sh',
-  contactEmailHref = 'mailto:hello@watermelon.sh',
+  contactEmail = 'hello@melonui.pages.dev',
+  contactEmailHref = 'mailto:hello@melonui.pages.dev',
   navLinks = [
     { label: 'Products', href: '#' },
     { label: 'Company', href: '#' },
     { label: 'Pricing', href: '#' },
     { label: 'Contact', href: '#' },
   ],
-  brandName = 'watermelon.io',
+  brandName = 'melonui.pages.dev',
   brandLogo,
   onScrollToTop,
 }: Footer11Props) {

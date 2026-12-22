@@ -39,7 +39,7 @@ export interface SeoPage {
   slug: string;
   /** Optional top-level URL (e.g. /cli) instead of /<kind base>/<slug>. */
   path?: string;
-  /** Title without the " | Watermelon UI" suffix. Must be unique. */
+  /** Title without the " | MelonUI" suffix. Must be unique. */
   title: string;
   /** 120 to 160 characters, unique, contains the primary keyword. */
   description: string;

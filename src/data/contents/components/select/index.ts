@@ -82,7 +82,7 @@ export const variants: UiVariant[] = [
     title: 'Select 1',
     description: "Native HTML select with a label and rounded border for picking an account role.",
     component: Select1,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/select-1.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/select-1.json',
     code: code1,
   },
   {
@@ -90,7 +90,7 @@ export const variants: UiVariant[] = [
     title: 'Select 2',
     description: "Native select that opens on a disabled placeholder option until a choice is made.",
     component: Select2,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/select-2.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/select-2.json',
     code: code2,
   },
   {
@@ -98,7 +98,7 @@ export const variants: UiVariant[] = [
     title: 'Select 3',
     description: "Native select with a database icon placed inside the field on the left.",
     component: Select3,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/select-3.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/select-3.json',
     code: code3,
   },
   {
@@ -106,7 +106,7 @@ export const variants: UiVariant[] = [
     title: 'Select 4',
     description: "Native select with a muted helper text line below explaining the choice.",
     component: Select4,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/select-4.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/select-4.json',
     code: code4,
   },
   {
@@ -114,7 +114,7 @@ export const variants: UiVariant[] = [
     title: 'Select 5',
     description: "Native select in an invalid state with a red border and red error message.",
     component: Select5,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/select-5.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/select-5.json',
     code: code5,
   },
   {
@@ -122,7 +122,7 @@ export const variants: UiVariant[] = [
     title: 'Select 6',
     description: "Required native select with a red asterisk next to its label.",
     component: Select6,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/select-6.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/select-6.json',
     code: code6,
   },
   {
@@ -130,7 +130,7 @@ export const variants: UiVariant[] = [
     title: 'Select 7',
     description: "Native select with options split into labelled optgroup sections.",
     component: Select7,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/select-7.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/select-7.json',
     code: code7,
   },
   {
@@ -138,7 +138,7 @@ export const variants: UiVariant[] = [
     title: 'Select 8',
     description: "Native select with a floating label that sits on the top border and darkens on focus.",
     component: Select8,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/select-8.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/select-8.json',
     code: code8,
   },
   {
@@ -146,7 +146,7 @@ export const variants: UiVariant[] = [
     title: 'Select 9',
     description: "Native select inside a bordered box with a small uppercase label above the value.",
     component: Select9,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/select-9.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/select-9.json',
     code: code9,
   },
   {
@@ -154,7 +154,7 @@ export const variants: UiVariant[] = [
     title: 'Select 10',
     description: "Custom dropdown select with a preselected value and a labelled group heading in the menu.",
     component: Select10,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/select-10.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/select-10.json',
     code: code10,
   },
   {
@@ -162,7 +162,7 @@ export const variants: UiVariant[] = [
     title: 'Select 11',
     description: "Custom dropdown that shows placeholder text until a grouped option is picked.",
     component: Select11,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/select-11.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/select-11.json',
     code: code11,
   },
   {
@@ -170,7 +170,7 @@ export const variants: UiVariant[] = [
     title: 'Select 12',
     description: "Custom dropdown with a desktop icon shown before the selected value in the trigger.",
     component: Select12,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/select-12.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/select-12.json',
     code: code12,
   },
   {
@@ -178,7 +178,7 @@ export const variants: UiVariant[] = [
     title: 'Select 13',
     description: "Custom dropdown select with a muted description line underneath the field.",
     component: Select13,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/select-13.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/select-13.json',
     code: code13,
   },
   {
@@ -186,7 +186,7 @@ export const variants: UiVariant[] = [
     title: 'Select 14',
     description: "Custom dropdown in an amber warning state with a matching border and alert message.",
     component: Select14,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/select-14.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/select-14.json',
     code: code14,
   },
   {
@@ -194,7 +194,7 @@ export const variants: UiVariant[] = [
     title: 'Select 15',
     description: "Three stacked dropdowns showing small, default and large trigger sizes.",
     component: Select15,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/select-15.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/select-15.json',
     code: code15,
   },
   {
@@ -202,7 +202,7 @@ export const variants: UiVariant[] = [
     title: 'Select 16',
     description: "Custom dropdown for picking a P1 to P4 priority level with a soft focus ring.",
     component: Select16,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/select-16.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/select-16.json',
     code: code16,
   },
   {
@@ -210,7 +210,7 @@ export const variants: UiVariant[] = [
     title: 'Select 17',
     description: "Filled dropdown with a light gray background and no shadow instead of a white field.",
     component: Select17,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/select-17.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/select-17.json',
     code: code17,
   },
   {
@@ -218,7 +218,7 @@ export const variants: UiVariant[] = [
     title: 'Select 18',
     description: "Borderless ghost dropdown with a transparent trigger that only tints on hover.",
     component: Select18,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/select-18.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/select-18.json',
     code: code18,
   },
   {
@@ -226,7 +226,7 @@ export const variants: UiVariant[] = [
     title: 'Select 19',
     description: "Disabled dropdown that is faded and locked to its preselected value.",
     component: Select19,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/select-19.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/select-19.json',
     code: code19,
   },
   {
@@ -234,7 +234,7 @@ export const variants: UiVariant[] = [
     title: 'Select 20',
     description: "Dropdown where some options are disabled and greyed out as full or offline.",
     component: Select20,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/select-20.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/select-20.json',
     code: code20,
   },
   {
@@ -242,7 +242,7 @@ export const variants: UiVariant[] = [
     title: 'Select 21',
     description: "Required custom dropdown with a red asterisk beside the label.",
     component: Select21,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/select-21.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/select-21.json',
     code: code21,
   },
   {
@@ -250,7 +250,7 @@ export const variants: UiVariant[] = [
     title: 'Select 22',
     description: "Dropdown menu with options organised under two labelled groups.",
     component: Select22,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/select-22.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/select-22.json',
     code: code22,
   },
   {
@@ -258,7 +258,7 @@ export const variants: UiVariant[] = [
     title: 'Select 23',
     description: "Grouped dropdown menu with a divider line separating the two option groups.",
     component: Select23,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/select-23.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/select-23.json',
     code: code23,
   },
   {
@@ -266,7 +266,7 @@ export const variants: UiVariant[] = [
     title: 'Select 24',
     description: "Custom dropdown with a floating label resting on the top border of the trigger.",
     component: Select24,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/select-24.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/select-24.json',
     code: code24,
   },
   {
@@ -274,7 +274,7 @@ export const variants: UiVariant[] = [
     title: 'Select 25',
     description: "Dropdown nested in a bordered card with an uppercase label and borderless trigger.",
     component: Select25,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/select-25.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/select-25.json',
     code: code25,
   },
   {
@@ -282,7 +282,7 @@ export const variants: UiVariant[] = [
     title: 'Select 26',
     description: "Dropdown with read and write permission groups for choosing an API access scope.",
     component: Select26,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/select-26.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/select-26.json',
     code: code26,
   },
   {
@@ -290,7 +290,7 @@ export const variants: UiVariant[] = [
     title: 'Select 27',
     description: "Dropdown where each option shows a small icon before its label.",
     component: Select27,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/select-27.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/select-27.json',
     code: code27,
   },
   {
@@ -298,7 +298,7 @@ export const variants: UiVariant[] = [
     title: 'Select 28',
     description: "Dropdown whose trigger shows a fixed prefix label before the selected value.",
     component: Select28,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/select-28.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/select-28.json',
     code: code28,
   },
   {
@@ -306,7 +306,7 @@ export const variants: UiVariant[] = [
     title: 'Select 29',
     description: "Dropdown with colored status dots for draft, live, archived and legacy states.",
     component: Select29,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/select-29.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/select-29.json',
     code: code29,
   },
   {
@@ -314,7 +314,7 @@ export const variants: UiVariant[] = [
     title: 'Select 30',
     description: "Dropdown listing regions with country flag images beside each option.",
     component: Select30,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/select-30.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/select-30.json',
     code: code30,
   },
   {
@@ -322,7 +322,7 @@ export const variants: UiVariant[] = [
     title: 'Select 31',
     description: "Dropdown for assigning a team member with an avatar beside each name.",
     component: Select31,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/select-31.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/select-31.json',
     code: code31,
   },
   {
@@ -330,7 +330,7 @@ export const variants: UiVariant[] = [
     title: 'Select 32',
     description: "Multi-select popover with checkmarks that shows a count once several items are chosen.",
     component: Select32,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/select-32.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/select-32.json',
     code: code32,
   },
   {
@@ -338,7 +338,7 @@ export const variants: UiVariant[] = [
     title: 'Select 33',
     description: "Multi-select popover for notification channels with a helper note under the field.",
     component: Select33,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/select-33.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/select-33.json',
     code: code33,
   },
   {
@@ -346,7 +346,7 @@ export const variants: UiVariant[] = [
     title: 'Select 34',
     description: "Native multiple select showing all options in a tall list box with a Cmd or Ctrl hint.",
     component: Select34,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/select-34.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/select-34.json',
     code: code34,
   },
   {
@@ -354,7 +354,7 @@ export const variants: UiVariant[] = [
     title: 'Select 35',
     description: "Always-visible single-select list box with a description under each option and a disabled item.",
     component: Select35,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/select-35.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/select-35.json',
     code: code35,
   },
   {
@@ -362,7 +362,7 @@ export const variants: UiVariant[] = [
     title: 'Select 36',
     description: "Always-visible multi-select list box with two headed sections, a divider and checkmarks.",
     component: Select36,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/select-36.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/select-36.json',
     code: code36,
   },
 ];

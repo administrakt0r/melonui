@@ -40,7 +40,7 @@ export function DashboardSidebar() {
             >
               <a href="#">
                 <LogoIcon className="text-primary size-8" />
-                <span className="text-lg font-medium">Watermelon</span>
+                <span className="text-lg font-medium">MelonUI</span>
               </a>
             </SidebarMenuButton>
             <SidebarTrigger className=" " />
@@ -113,7 +113,7 @@ export function DashboardSidebar() {
                 >
                   <Avatar className="size-6 shrink-0">
                     <AvatarImage
-                      src={'https://assets.watermelon.sh/wm_ben.png'}
+                      src={'/media/avatar-ben.svg'}
                       className=""
                     />
 

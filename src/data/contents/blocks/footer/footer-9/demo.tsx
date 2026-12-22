@@ -32,9 +32,9 @@ export default function Footer9Demo() {
     <div className="flex w-full items-center justify-center bg-transparent">
       <Footer9
         heading={'Ready to Build\nSomething Great?'}
-        email="hello@watermelon.studio"
-        emailHref="mailto:hello@watermelon.studio"
-        backgroundImage="https://assets.watermelon.sh/footer-9-bg.avif"
+        email="hello@melonui.studio"
+        emailHref="mailto:hello@melonui.studio"
+        backgroundImage="/media/placeholder-preview.svg"
         socialLinks={socialLinks}
         brandLogo={
           <a
@@ -42,11 +42,11 @@ export default function Footer9Demo() {
             className="text-primary-foreground inline-flex items-center gap-2"
           >
           <LogoIcon className="size-8" />
-            <span className="text-2xl font-medium">Watermelon</span>
+            <span className="text-2xl font-medium">MelonUI</span>
           </a>
         }
         navLinks={navLinks}
-        copyright="© 2026 watermelon. All rights reserved"
+        copyright="© 2026 melonui. All rights reserved"
         legalLinks={legalLinks}
       />
     </div>

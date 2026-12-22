@@ -24,7 +24,7 @@ export const variants: UiVariant[] = [
     title: 'Sheet 1',
     description: "Preferences side sheet with appearance, language and display name fields in shaded cards.",
     component: Sheet1,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/sheet-1.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/sheet-1.json',
     code: code1,
   },
   {
@@ -32,7 +32,7 @@ export const variants: UiVariant[] = [
     title: 'Sheet 2',
     description: "Four icon buttons that open the same profile sheet from the top, right, bottom or left.",
     component: Sheet2,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/sheet-2.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/sheet-2.json',
     code: code2,
   },
   {
@@ -40,7 +40,7 @@ export const variants: UiVariant[] = [
     title: 'Sheet 3',
     description: "Wide documentation sheet with a scrollable list of module cards and Export and Close buttons.",
     component: Sheet3,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/sheet-3.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/sheet-3.json',
     code: code3,
   },
   {
@@ -48,7 +48,7 @@ export const variants: UiVariant[] = [
     title: 'Sheet 4',
     description: "Left navigation sheet with a nested menu where categories expand to reveal their pages.",
     component: Sheet4,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/sheet-4.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/sheet-4.json',
     code: code4,
   },
   {
@@ -56,7 +56,7 @@ export const variants: UiVariant[] = [
     title: 'Sheet 5',
     description: "Non-modal sheet with a create workspace form for name, URL and owner email.",
     component: Sheet5,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/sheet-5.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/sheet-5.json',
     code: code5,
   },
   {
@@ -64,7 +64,7 @@ export const variants: UiVariant[] = [
     title: 'Sheet 6',
     description: "Sign-up sheet with name, email, digits-only phone and password fields and an error toast if any are empty.",
     component: Sheet6,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/sheet-6.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/sheet-6.json',
     code: code6,
   },
   {
@@ -72,7 +72,7 @@ export const variants: UiVariant[] = [
     title: 'Sheet 7',
     description: "Searchable user list with a New User sheet that adds a user with role and status selects.",
     component: Sheet7,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/sheet-7.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/sheet-7.json',
     code: code7,
   },
 ];

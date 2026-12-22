@@ -164,7 +164,7 @@ const heroBrandVariant: Variants = {
 
 export function Footer14({
   logoIcon,
-  brandName = 'Watermelon',
+  brandName = 'MelonUI',
   columns = defaultColumns,
   socialLinks = defaultSocials,
   emailPlaceholder = 'Enter your email',
@@ -174,7 +174,7 @@ export function Footer14({
   statusLabel = 'System status :',
   statusValue = 'Moderate',
   copyright = '© 2026 Melon , Inc. All rights reserved.',
-  heroBrandName = 'Watermelon',
+  heroBrandName = 'MelonUI',
 }: Footer14Props) {
   function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();

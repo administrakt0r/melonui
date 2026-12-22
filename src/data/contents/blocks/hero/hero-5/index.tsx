@@ -87,7 +87,7 @@ export function Hero5({
   primaryCtaHref = '#',
   secondaryCtaText = 'Begin Now',
   secondaryCtaHref = '#',
-  backgroundImage = 'https://assets.watermelon.sh/hero-5-bg.avif',
+  backgroundImage = '/media/placeholder-preview.svg',
   trustedTitle = 'Trusted By Leading Brands',
   trustedBrands = [
     { name: 'Google' },

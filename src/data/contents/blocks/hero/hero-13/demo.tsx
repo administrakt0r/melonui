@@ -12,20 +12,20 @@ export default function Hero13Demo() {
   return (
     <div className="bg-background flex min-h-screen w-full flex-col justify-center">
       <Hero4
-        brandName="Watermelon"
+        brandName="MelonUI"
         navLinks={customNavLinks}
         loginLabel="Sign in"
         loginHref="#"
         badgeText="✦  Trusted by industry leaders"
         headingLine1="Scale Without"
         headingLine2="The Overhead."
-        description="Watermelon empowers modern development teams to build, deploy, and scale serverless infrastructure with premium UI registry components."
+        description="MelonUI empowers modern development teams to build, deploy, and scale serverless infrastructure with premium UI registry components."
         primaryCtaLabel="Get Started"
         primaryCtaHref="#"
         secondaryCtaLabel="Watch Demo"
         secondaryCtaHref="#"
         achievementText="We've completed over 100+ landmark projects"
-        backgroundImage="https://assets.watermelon.sh/hero-5.avif"
+        backgroundImage="/media/placeholder-preview.svg"
       />
     </div>
   );

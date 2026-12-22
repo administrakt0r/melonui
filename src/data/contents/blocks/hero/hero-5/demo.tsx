@@ -4,7 +4,7 @@ export default function Hero5Demo() {
   return (
     <div className="flex  w-full flex-col justify-center bg-black">
       <Hero5
-        logoText="Watermelon"
+        logoText="MelonUI"
         navItems={[
           { label: 'Services', href: '#', hasDropdown: true },
           { label: 'Plans', href: '#', hasDropdown: true },
@@ -21,7 +21,7 @@ export default function Hero5Demo() {
         primaryCtaHref="#"
         secondaryCtaText="Begin Now"
         secondaryCtaHref="#"
-        backgroundImage="https://assets.watermelon.sh/hero-5-bg.avif"
+        backgroundImage="/media/placeholder-preview.svg"
         trustedTitle="Trusted By Leading Brands"
         trustedBrands={[
           { name: 'Google' },

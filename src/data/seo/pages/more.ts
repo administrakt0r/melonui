@@ -117,7 +117,7 @@ export const moreComparePages: SeoPage[] = [
       {
         heading: 'Tailwind components vs building your own',
         paragraphs: [
-          'With Tailwind alone you write every component yourself. shadcn/ui gives you the common ones, and libraries like Watermelon UI add finished [blocks](/free/tailwind-blocks), [animated components](/free/animated-react-components), and [dashboards](/free/react-dashboard-templates) on top, all in the same Tailwind style.',
+          'With Tailwind alone you write every component yourself. shadcn/ui gives you the common ones, and libraries like MelonUI add finished [blocks](/free/tailwind-blocks), [animated components](/free/animated-react-components), and [dashboards](/free/react-dashboard-templates) on top, all in the same Tailwind style.',
         ],
       },
     ],
@@ -166,13 +166,13 @@ export const moreGuidePages: SeoPage[] = [
       {
         heading: 'Laravel',
         paragraphs: [
-          'You do not need a port for Laravel. The official Laravel starter kits already use shadcn/ui for React, shadcn-vue for Vue, and shadcn-svelte for Svelte, through Inertia. The Livewire kit uses Flux UI instead. With the React kit, Watermelon components install with the same shadcn CLI.',
+          'You do not need a port for Laravel. The official Laravel starter kits already use shadcn/ui for React, shadcn-vue for Vue, and shadcn-svelte for Svelte, through Inertia. The Livewire kit uses Flux UI instead. With the React kit, MelonUI components install with the same shadcn CLI.',
         ],
       },
       {
         heading: 'React projects',
         paragraphs: [
-          'If you are on React, use shadcn/ui directly and add [free React components](/free/react-components), [blocks](/free/tailwind-blocks), and [dashboards](/free/react-dashboard-templates) from Watermelon UI.',
+          'If you are on React, use shadcn/ui directly and add [free React components](/free/react-components), [blocks](/free/tailwind-blocks), and [dashboards](/free/react-dashboard-templates) from MelonUI.',
         ],
       },
     ],
@@ -210,7 +210,7 @@ export const moreGuidePages: SeoPage[] = [
             ['shadcn/ui', 'Free, MIT', 'Components and CLI'],
             ['Tailwind CSS', 'Free, MIT', 'The styling layer shadcn/ui uses'],
             ['v0 by Vercel', 'Free plan plus paid plans', 'AI tool that generates shadcn/ui code'],
-            ['Watermelon UI', 'Free, MIT', 'Blocks, dashboards, and animated components for shadcn projects'],
+            ['MelonUI', 'Free, MIT', 'Blocks, dashboards, and animated components for shadcn projects'],
             ['Premium kits', 'Paid', 'For example Tailwind Plus, or Pro tiers of other libraries'],
           ],
         },
@@ -218,7 +218,7 @@ export const moreGuidePages: SeoPage[] = [
       {
         heading: 'Getting more for free',
         paragraphs: [
-          'shadcn/ui focuses on core components. For full page sections, dashboards, and motion without paying, add a free registry like Watermelon UI: [Tailwind blocks](/free/tailwind-blocks), [dashboard templates](/free/react-dashboard-templates), and [animated components](/free/animated-react-components).',
+          'shadcn/ui focuses on core components. For full page sections, dashboards, and motion without paying, add a free registry like MelonUI: [Tailwind blocks](/free/tailwind-blocks), [dashboard templates](/free/react-dashboard-templates), and [animated components](/free/animated-react-components).',
         ],
       },
     ],
@@ -269,7 +269,7 @@ export const moreGuidePages: SeoPage[] = [
       {
         heading: 'A common pattern',
         paragraphs: [
-          'Many apps render a Sheet on desktop and a Drawer on mobile for the same content, switching on a media query. See Watermelon [sheet components](/components/sheet) and [dialog components](/components/dialog) for ready-made variants.',
+          'Many apps render a Sheet on desktop and a Drawer on mobile for the same content, switching on a media query. See MelonUI [sheet components](/components/sheet) and [dialog components](/components/dialog) for ready-made variants.',
         ],
       },
     ],
@@ -361,7 +361,7 @@ export const moreGuidePages: SeoPage[] = [
       {
         heading: 'Styled, ready to copy',
         paragraphs: [
-          'Watermelon UI has [dialog components](/components/dialog) and animated [dialog interactions](/animated-components/category/dialog) you can install with the shadcn CLI.',
+          'MelonUI has [dialog components](/components/dialog) and animated [dialog interactions](/animated-components/category/dialog) you can install with the shadcn CLI.',
         ],
       },
     ],

@@ -14,10 +14,10 @@ export default function Footer11Demo() {
         badgeText="Loved by Creators"
         heading="Want to collaborate with us, explore our tools or just curious to know more?"
         contactLabel="Reach out at:"
-        contactEmail="hello@watermelon.sh"
-        contactEmailHref="mailto:hello@watermelon.sh"
+        contactEmail="hello@melonui.pages.dev"
+        contactEmailHref="mailto:hello@melonui.pages.dev"
         navLinks={navLinks}
-        brandName="Watermelon"
+        brandName="MelonUI"
       />
     </div>
   );

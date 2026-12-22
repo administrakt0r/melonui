@@ -68,16 +68,16 @@ export default function Footer6Demo() {
     <div className="bg-background flex w-full items-center justify-center py-12">
       <Footer6
         logo={<LogoIcon className="size-8" />}
-        brandName="Watermelon"
-        tagLine="WATERMELON CORP"
+        brandName="MelonUI"
+        tagLine="MELONUI CORP"
         headline="Building the foundation for modular web architectures."
-        description="Watermelon is the open-source block ecosystem for modern web applications. Engineered for exceptional performance, absolute type-safety, and seamless dark and light mode adaptiveness."
+        description="MelonUI is the open-source block ecosystem for modern web applications. Engineered for exceptional performance, absolute type-safety, and seamless dark and light mode adaptiveness."
         inputPlaceholder="Enter your email"
         buttonText="Stay Updated"
-        statusText="ENGINE POWERED BY WATERMELON PROTOCOL."
-        statusTag="WATERMELON CORP"
+        statusText="ENGINE POWERED BY MELONUI PROTOCOL."
+        statusTag="MELONUI CORP"
         brandSubtitle="The architectural layer for high-end React UI blocks. Fast, customizable, and enterprise-grade."
-        copyright="© 2026 Watermelon Labs, Inc. All rights reserved."
+        copyright="© 2026 MelonUI Labs, Inc. All rights reserved."
         linkGroups={linkGroups}
         legalLinks={legalLinks}
         socialLinks={socialLinks}

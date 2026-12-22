@@ -31,9 +31,9 @@ export default function Footer18Demo() {
   ];
 
   const customSocialLinks = [
-    { label: "LINKEDIN", href: "https://linkedin.com/company/watermelon" },
-    { label: "TWITTER", href: "https://twitter.com/watermelon" },
-    { label: "GITHUB", href: "https://github.com/watermelon" },
+    { label: "LINKEDIN", href: "https://linkedin.com/company/melonui" },
+    { label: "TWITTER", href: "https://twitter.com/melonui" },
+    { label: "GITHUB", href: "https://github.com/melonui" },
   ];
 
   return (
@@ -41,7 +41,7 @@ export default function Footer18Demo() {
       <Footer18
         newsletterHeading={"Subscribe to our\nnewsletter"}
         newsletterPlaceholder="Email address"
-        brandName="Watermelon"
+        brandName="MelonUI"
         features={customFeatures}
         recites={customRecites}
         pricing={customPricing}

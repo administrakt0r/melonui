@@ -19,7 +19,7 @@ export const freePages: SeoPage[] = [
       'react saas dashboard template',
     ],
     intro: [
-      'Watermelon UI has a set of free React dashboard templates you can preview live, read the full source for, and copy into your own project. Every dashboard is built with React, TypeScript, and Tailwind CSS, uses shadcn-style components, and is MIT licensed, so you can use it in client and commercial work.',
+      'MelonUI has a set of free React dashboard templates you can preview live, read the full source for, and copy into your own project. Every dashboard is built with React, TypeScript, and Tailwind CSS, uses shadcn-style components, and is MIT licensed, so you can use it in client and commercial work.',
       'Each template is a complete working screen, not a screenshot. You get the layout, sidebar, charts, tables, and cards together, which is the slow part of starting a dashboard from scratch.',
     ],
     sections: [
@@ -57,7 +57,7 @@ export const freePages: SeoPage[] = [
       {
         question: 'Are these React dashboard templates really free?',
         answer:
-          'Yes. Every dashboard on Watermelon UI is free and MIT licensed, including for commercial projects. There is no paid tier and no sign up.',
+          'Yes. Every dashboard on MelonUI is free and MIT licensed, including for commercial projects. There is no paid tier and no sign up.',
       },
       {
         question: 'Do the templates work with Next.js?',
@@ -94,7 +94,7 @@ export const freePages: SeoPage[] = [
       'react micro interactions',
     ],
     intro: [
-      'Watermelon UI has 130+ free animated React components built with Motion (formerly Framer Motion) and Tailwind CSS. Each one has a live demo, the full source, and a one-line shadcn CLI install, and they are all MIT licensed.',
+      'MelonUI has 130+ free animated React components built with Motion (formerly Framer Motion) and Tailwind CSS. Each one has a live demo, the full source, and a one-line shadcn CLI install, and they are all MIT licensed.',
       'The collection leans toward real product interactions, like a swipeable card, a dock, a continuous tab indicator, or a copy button that confirms. These are the details that make an interface feel finished.',
     ],
     sections: [
@@ -128,7 +128,7 @@ export const freePages: SeoPage[] = [
       },
       {
         question: 'Can I use them in commercial projects?',
-        answer: 'Yes. Watermelon UI is MIT licensed and free for personal and commercial use.',
+        answer: 'Yes. MelonUI is MIT licensed and free for personal and commercial use.',
       },
     ],
     related: [
@@ -156,7 +156,7 @@ export const freePages: SeoPage[] = [
       'free react ui components',
     ],
     intro: [
-      'Watermelon UI is a free, open source library of React components for Tailwind CSS. It has more than 500 component variants across 30 categories, from buttons and dialogs to data tables and date pickers. You can install each one with the shadcn CLI or copy and paste the code, and everything is MIT licensed.',
+      'MelonUI is a free, open source library of React components for Tailwind CSS. It has more than 500 component variants across 30 categories, from buttons and dialogs to data tables and date pickers. You can install each one with the shadcn CLI or copy and paste the code, and everything is MIT licensed.',
       'Because the code is copied into your project, you own it. You can edit the markup, restyle it, or delete what you do not need without waiting on a library release.',
     ],
     sections: [
@@ -182,7 +182,7 @@ export const freePages: SeoPage[] = [
     ],
     faqs: [
       {
-        question: 'Is Watermelon UI free?',
+        question: 'Is MelonUI free?',
         answer:
           'Yes. All components, blocks, dashboards, and templates are free and MIT licensed. There is no pro tier.',
       },
@@ -221,7 +221,7 @@ export const freePages: SeoPage[] = [
       'tailwind ui blocks free',
     ],
     intro: [
-      'Watermelon UI has 180+ free Tailwind CSS blocks for React. They are complete page sections like hero sections, pricing tables, footers, navbars, and login pages, ready to copy into a landing page or app. They are open source, MIT licensed, and each one installs with a single shadcn CLI command.',
+      'MelonUI has 180+ free Tailwind CSS blocks for React. They are complete page sections like hero sections, pricing tables, footers, navbars, and login pages, ready to copy into a landing page or app. They are open source, MIT licensed, and each one installs with a single shadcn CLI command.',
       'Blocks save the most time when you are building a marketing site. Instead of assembling a pricing section from buttons and cards, you start from a finished section and change the copy.',
     ],
     sections: [
@@ -249,7 +249,7 @@ export const freePages: SeoPage[] = [
       {
         heading: 'A free alternative to paid block libraries',
         paragraphs: [
-          'Paid kits like Tailwind Plus (formerly Tailwind UI) are excellent, but they require a license. If you want free blocks with full React source, Watermelon is a good place to start. See the [Tailwind UI alternative](/alternatives/tailwind-ui) page for an honest comparison.',
+          'Paid kits like Tailwind Plus (formerly Tailwind UI) are excellent, but they require a license. If you want free blocks with full React source, MelonUI is a good place to start. See the [Tailwind UI alternative](/alternatives/tailwind-ui) page for an honest comparison.',
         ],
       },
     ],
@@ -288,7 +288,7 @@ export const freePages: SeoPage[] = [
       'tailwind landing page',
     ],
     intro: [
-      'You can build a complete React landing page for free by stacking Watermelon UI blocks: a hero, a features section, pricing, testimonials, an FAQ, a call to action, and a footer. Every section is written in React with Tailwind CSS, is MIT licensed, and works in Next.js or Vite.',
+      'You can build a complete React landing page for free by stacking MelonUI blocks: a hero, a features section, pricing, testimonials, an FAQ, a call to action, and a footer. Every section is written in React with Tailwind CSS, is MIT licensed, and works in Next.js or Vite.',
       'If you want to start from a finished page, open a [template](/templates), which is a full landing page composed from these same blocks.',
     ],
     sections: [
@@ -322,7 +322,7 @@ export const freePages: SeoPage[] = [
       {
         question: 'Is there a free shadcn landing page template?',
         answer:
-          'Yes. The templates on Watermelon UI use shadcn conventions and are free under the MIT license.',
+          'Yes. The templates on MelonUI use shadcn conventions and are free under the MIT license.',
       },
     ],
     related: [

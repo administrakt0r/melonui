@@ -72,7 +72,7 @@ export default function Footer5Demo() {
         contactCta={contactCta}
         linkGroups={linkGroups}
         brandWatermark="Melon"
-        copyright="© 2026 Watermelon. All rights reserved."
+        copyright="© 2026 MelonUI. All rights reserved."
         legalLinks={legalLinks}
       />
     </div>

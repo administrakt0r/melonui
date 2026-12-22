@@ -17,16 +17,16 @@ export default function Footer20Demo() {
       { label: "Help Center", href: "#" },
     ],
     cool: [
-      { label: "GitHub", href: "https://github.com/watermelon" },
-      { label: "LinkedIn", href: "https://linkedin.com/company/watermelon" },
+      { label: "GitHub", href: "https://github.com/melonui" },
+      { label: "LinkedIn", href: "https://linkedin.com/company/melonui" },
       {
         label: "Facebook",
-        href: "https://facebook.com/watermelon",
+        href: "https://facebook.com/melonui",
         icon: <HugeiconsIcon icon={Facebook02Icon} size={20} />,
       },
       {
         label: "Twitter",
-        href: "https://twitter.com/watermelon",
+        href: "https://twitter.com/melonui",
         icon: <HugeiconsIcon icon={NewTwitterIcon} size={20} />,
       },
     ],
@@ -35,9 +35,9 @@ export default function Footer20Demo() {
   return (
     <div className="flex w-full items-end bg-[#f4f4f2] dark:bg-[#0a0a0a]">
       <Footer20
-        brandName="Watermelon"
+        brandName="MelonUI"
         description="Premium UI components and building blocks that accelerate developers' workflows and elevate user experiences."
-        email="hello@watermelon.sh"
+        email="hello@melonui.pages.dev"
         links={customLinks}
       />
     </div>

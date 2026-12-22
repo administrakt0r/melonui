@@ -37,15 +37,15 @@ export default function Footer7Demo() {
     <div className="bg-background flex w-full items-center justify-center">
       <Footer7
         logo={<LogoIcon className="size-8" />}
-        brandName="Watermelon"
+        brandName="MelonUI"
         badgeText="Loved by Creators"
         headline="Fresh insights, tutorials, and updates delivered to your inbox."
         inputPlaceholder="Enter your email"
         buttonText="Stay Updated"
         buttonIcon={<FaArrowRight />}
-        backgroundImage="https://assets.watermelon.sh/footer-7-bg.avif"
+        backgroundImage="/media/placeholder-preview.svg"
         linkGroups={linkGroups}
-        brandWatermark="Watermelon."
+        brandWatermark="MelonUI."
       />
     </div>
   );

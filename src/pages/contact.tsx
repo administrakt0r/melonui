@@ -6,19 +6,19 @@ export default function ContactPage() {
     <>
       <SEOHead
         title="Contact Us for Support and Partnerships"
-        description="How to contact the Watermelon UI team for support, partnerships, sponsorship, security reports, and contributor questions, and what details to include."
-        keywords="contact watermelon ui, support, sponsorship, security"
+        description="How to contact the MelonUI team for support, partnerships, sponsorship, security reports, and contributor questions, and what details to include."
+        keywords="contact MelonUI, support, sponsorship, security"
       />
 
       <DocPage>
         <DocHeader
           title="Contact"
-          description="The best ways to reach Watermelon UI depending on what you need."
+          description="The best ways to reach MelonUI depending on what you need."
         />
 
         <DocSection title="General Contact">
           <DocText>
-            For general questions, contributor coordination, feedback about the site, or partnership inquiries, email <a href="mailto:watermeloncorpui@gmail.com" className="rounded-sm bg-muted px-2 py-px text-black dark:text-white">watermeloncorpui@gmail.com</a>. That is the primary contact path we expose publicly for the project today. If you are reaching out about a specific repository or page, include the relevant URL and a short explanation of the change, bug, or idea so we can triage it faster.
+            For general questions, contributor coordination, feedback about the site, or partnership inquiries, email <a href="mailto:hello@melonui.pages.dev" className="rounded-sm bg-muted px-2 py-px text-black dark:text-white">hello@melonui.pages.dev</a>. That is the primary contact path we expose publicly for the project today. If you are reaching out about a specific repository or page, include the relevant URL and a short explanation of the change, bug, or idea so we can triage it faster.
           </DocText>
         </DocSection>
 
@@ -32,7 +32,7 @@ export default function ContactPage() {
 
         <DocSection title="Community and Sponsorship">
           <DocText>
-            Watermelon is built for the wider builder community, and we want support conversations to stay straightforward. If you want to sponsor the work, collaborate on ecosystem improvements, or help us shape public contribution paths such as blocks and registries, mention that explicitly in your email. We use those conversations to prioritize work that keeps more of the ecosystem free, usable, and well-maintained for everyone.
+            MelonUI is built for the wider builder community, and we want support conversations to stay straightforward. If you want to sponsor the work, collaborate on ecosystem improvements, or help us shape public contribution paths such as blocks and registries, mention that explicitly in your email. We use those conversations to prioritize work that keeps more of the ecosystem free, usable, and well-maintained for everyone.
           </DocText>
         </DocSection>
       </DocPage>

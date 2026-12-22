@@ -3,7 +3,7 @@ import { mkdtemp, readFile, rm } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
 
-const cli = path.join(import.meta.dir, 'bin', 'watermelon-ui.mjs');
+const cli = path.join(import.meta.dir, 'bin', 'melonui.mjs');
 const directories: string[] = [];
 
 afterEach(async () => {
@@ -13,7 +13,7 @@ afterEach(async () => {
 });
 
 async function runInit(client: string) {
-  const directory = await mkdtemp(path.join(os.tmpdir(), 'watermelon-cli-'));
+  const directory = await mkdtemp(path.join(os.tmpdir(), 'melonui-cli-'));
   directories.push(directory);
   const process = Bun.spawn(
     ['node', cli, 'init', '--client', client, '--cwd', directory],
@@ -23,13 +23,13 @@ async function runInit(client: string) {
   return { directory, exitCode, stderr: await new Response(process.stderr).text() };
 }
 
-describe('Watermelon UI CLI init', () => {
+describe('MelonUI CLI init', () => {
   it('writes a project-scoped Codex HTTP MCP config', async () => {
     const { directory, exitCode } = await runInit('codex');
     expect(exitCode).toBe(0);
     const config = await readFile(path.join(directory, '.codex/config.toml'), 'utf8');
-    expect(config).toContain('[mcp_servers.watermelon]');
-    expect(config).toContain('url = "https://mcp.watermelon.sh/mcp"');
+    expect(config).toContain('[mcp_servers.melonui]');
+    expect(config).toContain('url = "https://melonui.pages.dev"');
   });
 
   it('writes Claude and Cursor configs', async () => {
@@ -40,7 +40,7 @@ describe('Watermelon UI CLI init', () => {
       const { directory, exitCode } = await runInit(client);
       expect(exitCode).toBe(0);
       const config = JSON.parse(await readFile(path.join(directory, relativePath), 'utf8'));
-      expect(config.mcpServers.watermelon.url).toBe('https://mcp.watermelon.sh/mcp');
+      expect(config.mcpServers.melonui.url).toBe('https://melonui.pages.dev');
     }
   });
 

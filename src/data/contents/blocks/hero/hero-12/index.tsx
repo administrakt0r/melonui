@@ -31,7 +31,7 @@ interface Hero3Props {
 }
 
 export default function Hero3({
-    brandName = 'Watermelon',
+    brandName = 'MelonUI',
     navLinks = [
         { label: 'Pricing', href: '#' },
         { label: 'Products', href: '#' },
@@ -68,7 +68,7 @@ export default function Hero3({
                 transition={{ duration: 2.8, ease: [0.25, 0.1, 0.25, 1] }}
             >
                 <img
-                    src="https://assets.watermelon.sh/hero-3.avif"
+                    src="/media/placeholder-preview.svg"
                     alt="Hero background"
                     className="absolute inset-0 h-full w-full object-cover object-center"
                 />

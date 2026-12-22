@@ -76,7 +76,7 @@ export function SEOHead({
       <meta property="og:image:height" content="630" />
       <meta property="og:image:type" content="image/png" />
       <meta property="og:image:alt" content={ogImageAlt || fullTitle} />
-      <meta property="og:site_name" content="Watermelon UI" />
+      <meta property="og:site_name" content="MelonUI" />
       <meta property="og:locale" content="en_US" />
 
       {/* Twitter Card */}
@@ -85,8 +85,8 @@ export function SEOHead({
       <meta name="twitter:description" content={description} />
       <meta name="twitter:image" content={absoluteImage} />
       <meta name="twitter:image:alt" content={ogImageAlt || fullTitle} />
-      <meta name="twitter:site" content="@watermelonui" />
-      <meta name="twitter:creator" content="@watermelonui" />
+      <meta name="twitter:site" content="@melonui" />
+      <meta name="twitter:creator" content="@melonui" />
 
       {/* Schema.org JSON-LD */}
       {schema && (

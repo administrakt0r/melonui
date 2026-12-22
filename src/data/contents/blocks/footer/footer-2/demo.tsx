@@ -7,7 +7,7 @@ export default function Footer2Demo() {
     <div className="w-full">
       <Footer2
         logo={<LogoIcon className="size-8" />}
-        brandName="Watermelon"
+        brandName="MelonUI"
         tagline="Elevating teamwork to unprecedented heights."
         socialText="Connect with us"
         socialLinks={[
@@ -54,10 +54,10 @@ export default function Footer2Demo() {
           },
         ]}
         newsletterSubtitle="The future of work is here."
-        newsletterTitle="Join the Watermelon platform."
+        newsletterTitle="Join the MelonUI platform."
         newsletterPlaceholder="Enter email address"
         newsletterButtonText="Subscribe"
-        copyright="© 2026 Watermelon Inc. All rights reserved."
+        copyright="© 2026 MelonUI Inc. All rights reserved."
         floatingIcon={<LogoIcon className="h-full w-full fill-current" />}
       />
     </div>

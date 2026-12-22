@@ -162,11 +162,11 @@ export default {
     if (url.pathname === '/health' || url.pathname === '/mcp/health') {
       return json({
         ok: true,
-        service: 'watermelon-mcp',
+        service: 'melonui',
         endpoint: '/mcp',
         transport: 'streamable-http',
-        docs: 'https://ui.watermelon.sh/developers/mcp',
-        status: 'https://ui.watermelon.sh/developers/status',
+        docs: 'https://melonui.pages.dev/developers/mcp',
+        status: 'https://melonui.pages.dev/developers/status',
         analytics: {
           enabled: Boolean(env.MCP_ANALYTICS),
           privacy: 'Aggregate event counts only. No IP addresses, session IDs, prompts, or tool arguments are stored.',
@@ -180,9 +180,9 @@ export default {
     if (url.pathname === '/llms.txt') {
       return text(
         [
-          '# Watermelon MCP',
+          '# MelonUI MCP',
           '',
-          'Watermelon MCP exposes the public Watermelon catalog to AI clients over Streamable HTTP.',
+          'MelonUI MCP exposes the public MelonUI catalog to AI clients over Streamable HTTP.',
           'Use the /mcp endpoint to connect.',
           '',
           'Preferred tools:',
@@ -198,23 +198,23 @@ export default {
           '- get_catalog_entry',
           '',
           'Related properties:',
-          '- Website: https://ui.watermelon.sh',
-          '- Developers: https://ui.watermelon.sh/developers',
-          '- Source: https://github.com/WatermelonCorp/watermelon-platform',
+          '- Website: https://melonui.pages.dev',
+          '- Developers: https://melonui.pages.dev/developers',
+          '- Source: https://github.com/administrakt0r/melonui',
         ].join('\n'),
       );
     }
 
     if (url.pathname === '/' || url.pathname === '') {
       return json({
-        name: 'watermelon-mcp',
-        description: 'Hosted MCP endpoint for discovering, comparing, composing, and installing source-backed Watermelon UI.',
+        name: 'melonui',
+        description: 'Hosted MCP endpoint for discovering, comparing, composing, and installing source-backed MelonUI.',
         transport: 'streamable-http',
         endpoint: '/mcp',
-        website: 'https://ui.watermelon.sh',
-        developers: 'https://ui.watermelon.sh/developers',
-        status: 'https://ui.watermelon.sh/developers/status',
-        source: 'https://github.com/WatermelonCorp/watermelon-platform',
+        website: 'https://melonui.pages.dev',
+        developers: 'https://melonui.pages.dev/developers',
+        status: 'https://melonui.pages.dev/developers/status',
+        source: 'https://github.com/administrakt0r/melonui',
         build: getRuntimeMetadata(),
         tools: [...knownToolNames],
         ...getCatalogStats(),

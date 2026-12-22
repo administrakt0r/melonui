@@ -171,7 +171,7 @@ function AndroidIcon({ className }: { className?: string }) {
 }
 
 export default function Hero26({
-  brandName = 'Watermelon',
+  brandName = 'MelonUI',
   navLinks = navLinksDefault,
   starCount = 5,
   socialProofLabel = 'Over 3k+ Creators',
@@ -184,7 +184,7 @@ export default function Hero26({
   bookDemoLabel = 'Book a demo',
   bookDemoHref = '#',
   features = featuresDefault,
-  backgroundImage = 'https://assets.watermelon.sh/hero-26-bg.avif',
+  backgroundImage = '/media/placeholder-preview.svg',
 }: Hero26Props) {
   return (
     <section className="relative isolate min-h-screen overflow-hidden bg-slate-900 font-sans text-white antialiased">

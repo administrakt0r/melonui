@@ -24,7 +24,7 @@ import { execFileSync } from 'child_process';
 import matter from 'gray-matter';
 import { seoIndexPages, seoPagePath, seoPages } from '../src/data/seo';
 
-const BASE_URL = 'https://ui.watermelon.sh';
+const BASE_URL = 'https://melonui.pages.dev';
 const PUBLIC_DIR = path.resolve(process.cwd(), 'public');
 const CONTENTS_DIR = path.resolve(process.cwd(), 'src/data/contents');
 const WORKER_DIR = path.resolve(process.cwd(), 'worker');

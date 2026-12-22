@@ -12,38 +12,38 @@ export default function DevelopersMcpPage() {
     <>
       <SEOHead
         title="MCP Server Setup for AI Coding Agents"
-        description="How to connect to the hosted Watermelon MCP server, inspect the catalog, and use it from ChatGPT- or Claude-compatible MCP clients."
-        keywords="watermelon ui mcp docs, watermelon mcp, chatgpt mcp, claude mcp"
+        description="How to connect to the hosted MelonUI MCP server, inspect the catalog, and use it from ChatGPT- or Claude-compatible MCP clients."
+        keywords="MelonUI mcp docs, melonui mcp, chatgpt mcp, claude mcp"
       />
 
       <DocPage>
         <DocHeader
-          title="Watermelon UI MCP Docs"
-          description="Connection details and usage guidance for the hosted and local Watermelon MCP servers."
+          title="MelonUI MCP Docs"
+          description="Connection details and usage guidance for the hosted and local MelonUI MCP servers."
         />
 
         <DocSection title="Hosted Endpoint">
           <DocCard>
             <DocText>
-              The hosted Watermelon MCP endpoint is{' '}
-              <code>https://mcp.watermelon.sh/mcp</code>. Discovery metadata is
+              The hosted MelonUI MCP endpoint is{' '}
+              <code>https://melonui.pages.dev</code>. Discovery metadata is
               available at{' '}
               <a
-                href="https://mcp.watermelon.sh/"
+                href="https://melonui.pages.dev"
                 className="bg-muted rounded-sm px-2 py-px text-black dark:text-white"
               >
-                mcp.watermelon.sh
+                melonui.pages.dev
               </a>
               , health information is available at{' '}
               <a
-                href="https://mcp.watermelon.sh/health"
+                href="https://melonui.pages.dev"
                 className="bg-muted rounded-sm px-2 py-px text-black dark:text-white"
               >
                 /health
               </a>
               , and a short machine-readable overview is published at{' '}
               <a
-                href="https://mcp.watermelon.sh/llms.txt"
+                href="https://melonui.pages.dev"
                 className="bg-muted rounded-sm px-2 py-px text-black dark:text-white"
               >
                 /llms.txt
@@ -67,24 +67,24 @@ export default function DevelopersMcpPage() {
 
         <DocSection title="One-Command Setup">
           <DocText>
-            Connect the free hosted server with one command. No Watermelon
+            Connect the free hosted server with one command. No MelonUI
             account or API key is required.
           </DocText>
           <DocCard>
             <pre className="overflow-x-auto text-sm leading-7">
               <code>{`# Claude Code
-claude mcp add --transport http watermelon https://mcp.watermelon.sh/mcp
+claude mcp add --transport http melonui https://melonui.pages.dev
 
 # Codex
-codex mcp add watermelon --url https://mcp.watermelon.sh/mcp`}</code>
+codex mcp add melonui --url https://melonui.pages.dev`}</code>
             </pre>
           </DocCard>
           <DocText>
-            For Cursor, add <code>{`"watermelon": { "url": "https://mcp.watermelon.sh/mcp" }`}</code>{' '}
+            For Cursor, add <code>{`"melonui": { "url": "https://melonui.pages.dev" }`}</code>{' '}
             under <code>mcpServers</code> in <code>.cursor/mcp.json</code>.
           </DocText>
           <DocText>
-            Restart the client after setup, then try: “Search Watermelon for an
+            Restart the client after setup, then try: “Search MelonUI for an
             animated pricing section and show me four options.” Follow with
             “Get the source and install command for the best match.”
           </DocText>
@@ -92,7 +92,7 @@ codex mcp add watermelon --url https://mcp.watermelon.sh/mcp`}</code>
 
         <DocSection title="Usage Analytics And Privacy">
           <DocText>
-            Watermelon records aggregate MCP handshake and tool-call counts to
+            MelonUI records aggregate MCP handshake and tool-call counts to
             understand service health and improve the public catalog. The
             telemetry does not store IP addresses, session IDs, prompts, tool
             arguments, or client-provided version strings. Client names are
@@ -103,7 +103,7 @@ codex mcp add watermelon --url https://mcp.watermelon.sh/mcp`}</code>
           <DocText>
             Check the{' '}
             <a
-              href="https://mcp.watermelon.sh/health"
+              href="https://melonui.pages.dev"
               className="bg-muted rounded-sm px-2 py-px text-black dark:text-white"
             >
               MCP health endpoint
@@ -114,28 +114,28 @@ codex mcp add watermelon --url https://mcp.watermelon.sh/mcp`}</code>
 
         <DocSection title="ChatGPT And Claude">
           <DocText>
-            Watermelon MCP is designed for MCP-compatible clients that support
+            MelonUI MCP is designed for MCP-compatible clients that support
             remote Streamable HTTP servers. That includes modern GPT- and
             Claude-oriented MCP workflows when the client supports remote MCP
             connections. The exact connection screen varies by app, but the
             value to enter is the hosted endpoint URL:{' '}
-            <code>https://mcp.watermelon.sh/mcp</code>.
+            <code>https://melonui.pages.dev</code>.
           </DocText>
           <DocText>
             For manual setup: open MCP or tools settings, create a Streamable
-            HTTP server named <code>watermelon</code>, paste{' '}
-            <code>https://mcp.watermelon.sh/mcp</code>, save, and restart the
+            HTTP server named <code>melonui</code>, paste{' '}
+            <code>https://melonui.pages.dev</code>, save, and restart the
             client. Codex users can also run{' '}
-            <code>codex mcp add watermelon --url https://mcp.watermelon.sh/mcp</code>.
+            <code>codex mcp add melonui --url https://melonui.pages.dev</code>.
           </DocText>
           <DocText>
             If your client only supports local MCP servers, use the
             repository-backed local server instead by cloning{' '}
             <a
-              href="https://github.com/WatermelonCorp/watermelon-platform"
+              href="https://github.com/administrakt0r/melonui"
               className="bg-muted rounded-sm px-2 py-px text-black dark:text-white"
             >
-              watermelon-platform
+              melonui
             </a>{' '}
             and running <code>bun run mcp</code> from the repository root.
           </DocText>
@@ -143,7 +143,7 @@ codex mcp add watermelon --url https://mcp.watermelon.sh/mcp`}</code>
 
         <DocSection title="When To Use MCP">
           <DocText>
-            Use the hosted MCP server when an agent needs structured Watermelon
+            Use the hosted MCP server when an agent needs structured MelonUI
             catalog access inside an MCP-native tool flow. Use the website when
             you want visual previews. Use{' '}
             <a

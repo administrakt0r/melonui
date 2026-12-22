@@ -20,9 +20,9 @@ import {
 import { Switch } from '@/components/base-ui/switch';
 
 const people = [
-  'https://assets.watermelon.sh/wm_alex.png',
-  'https://assets.watermelon.sh/wm_ben.png',
-  'https://assets.watermelon.sh/wm_josh.png',
+  '/media/avatar-alex.svg',
+  '/media/avatar-ben.svg',
+  '/media/placeholder-preview.svg',
 ];
 
 const sessions = [

@@ -17,21 +17,21 @@ import { HiCheck } from 'react-icons/hi';
 const workspaces = [
   {
     id: 1,
-    name: 'Watermelon UI',
+    name: 'MelonUI',
     plan: 'Pro Plan',
     members: 12,
     icon: 'WU',
   },
   {
     id: 2,
-    name: 'Watermelon Showcase',
+    name: 'MelonUI Showcase',
     plan: 'Free Plan',
     members: 5,
     icon: 'WS',
   },
   {
     id: 3,
-    name: 'Watermelon Studio',
+    name: 'MelonUI Studio',
     plan: 'Startup Plan',
     members: 8,
     icon: 'WS',

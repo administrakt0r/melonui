@@ -7,14 +7,14 @@ export const TITLE_MAX = 60;
 export const DESCRIPTION_MIN = 120;
 export const DESCRIPTION_MAX = 160;
 
-const SUFFIX = ' | Watermelon UI';
+const SUFFIX = ' | MelonUI';
 
 /**
  * Adds the brand suffix only while the full title still fits. A long title
  * keeps its query words visible instead of being truncated mid-phrase.
  */
 export function withSiteSuffix(title: string) {
-  if (title.includes('Watermelon UI')) return title;
+  if (title.includes('MelonUI')) return title;
   const suffixed = `${title}${SUFFIX}`;
   return suffixed.length <= TITLE_MAX ? suffixed : title;
 }
@@ -33,7 +33,7 @@ const fillers = [
   { key: 'tailwind', text: 'Built with React and Tailwind CSS.' },
   { key: 'open source', text: 'Free and open source under the MIT license.' },
   { key: 'shadcn cli', text: 'Copy the code or install it with the shadcn CLI.' },
-  { key: 'watermelon ui', text: 'Part of Watermelon UI.' },
+  { key: 'MelonUI', text: 'Part of MelonUI.' },
 ];
 
 /** Trims long descriptions at a sentence or word, and tops up short ones. */

@@ -77,7 +77,7 @@ export default function Auth8() {
       <div className="relative flex w-full flex-col justify-between overflow-hidden min-h-[40vh] lg:min-h-screen lg:w-1/2">
         {/* Background Image */}
         <img
-          src="https://assets.watermelon.sh/auth-8.avif"
+          src="/media/placeholder-preview.svg"
           alt="Vibrant abstract background"
           className="absolute inset-0 h-full w-full object-cover"
         />
@@ -118,7 +118,7 @@ export default function Auth8() {
             with our Web App
           </h1>
           <p className="max-w-lg text-lg text-white/90">
-            Watermelon empowers teams to build, scale, and transform with technology that drives real results.
+            MelonUI empowers teams to build, scale, and transform with technology that drives real results.
           </p>
         </div>
       </div>

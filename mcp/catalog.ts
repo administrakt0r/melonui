@@ -175,7 +175,7 @@ export function composePagePlan(catalog: CatalogData, prompt: string, requestedS
   });
 }
 
-// Every tool only reads the public Watermelon catalog (and our own registry).
+// Every tool only reads the public MelonUI catalog (and our own registry).
 // MCP directories (Claude, ChatGPT) require explicit hints on each tool.
 const readOnlyAnnotations = {
   readOnlyHint: true,
@@ -188,12 +188,12 @@ export function createCatalogServer(catalog: CatalogData, options: CatalogServer
   const fetchRegistry = options.fetchRegistry ?? fetch;
   const server = new McpServer(
     {
-      name: 'watermelon-mcp',
+      name: 'melonui',
       version: '2.0.0',
-      description: 'Watermelon UI discovery and installation tools for source-backed UI.',
+      description: 'MelonUI discovery and installation tools for source-backed UI.',
     },
     {
-      instructions: 'Search Watermelon before writing UI from scratch. Use search or get_inspiration to compare source-backed options, then get_component for installable source and dependencies. Use compose_page for multi-section pages. All tools are read-only and require no API key.',
+      instructions: 'Search MelonUI before writing UI from scratch. Use search or get_inspiration to compare source-backed options, then get_component for installable source and dependencies. Use compose_page for multi-section pages. All tools are read-only and require no API key.',
     },
   );
 
@@ -202,7 +202,7 @@ export function createCatalogServer(catalog: CatalogData, options: CatalogServer
     {
       title: 'Search UI Catalog',
       annotations: readOnlyAnnotations,
-      description: 'Search the complete Watermelon UI catalog across components, animated components, blocks, dashboards, and templates.',
+      description: 'Search the complete MelonUI catalog across components, animated components, blocks, dashboards, and templates.',
       inputSchema: z.object({
         query: z.string().min(1).describe('Natural-language UI need, such as "animated pricing card".'),
         kinds: z.array(z.enum(catalogKinds)).optional(),
@@ -215,7 +215,7 @@ export function createCatalogServer(catalog: CatalogData, options: CatalogServer
       return textResult(
         entries.length
           ? entries.map((entry) => `- ${entry.title}: ${entry.previewUrl}`).join('\n')
-          : 'No Watermelon entries matched. Try a broader design or category term.',
+          : 'No MelonUI entries matched. Try a broader design or category term.',
         { query, count: entries.length, entries: entries.map(compactEntry) },
       );
     },
@@ -226,7 +226,7 @@ export function createCatalogServer(catalog: CatalogData, options: CatalogServer
     {
       title: 'Get Component Source',
       annotations: readOnlyAnnotations,
-      description: 'Get a Watermelon entry with preview, dependencies, install command, and source files when an installable registry item is available.',
+      description: 'Get a MelonUI entry with preview, dependencies, install command, and source files when an installable registry item is available.',
       inputSchema: z.object({
         slug: z.string().min(1),
         kind: z.enum(catalogKinds).optional(),
@@ -235,7 +235,7 @@ export function createCatalogServer(catalog: CatalogData, options: CatalogServer
     async ({ slug, kind }) => {
       const entry = findCatalogEntry(catalog, slug, kind);
       if (!entry) {
-        return textResult(`No Watermelon entry found for slug "${slug}".`, { found: false, slug, kind });
+        return textResult(`No MelonUI entry found for slug "${slug}".`, { found: false, slug, kind });
       }
 
       let registryItem: RegistryItem | null = null;
@@ -277,7 +277,7 @@ export function createCatalogServer(catalog: CatalogData, options: CatalogServer
     {
       title: 'Get UI Inspiration',
       annotations: readOnlyAnnotations,
-      description: 'Return 3-6 visually relevant Watermelon UI options for a design goal before choosing an implementation.',
+      description: 'Return 3-6 visually relevant MelonUI options for a design goal before choosing an implementation.',
       inputSchema: z.object({
         prompt: z.string().min(1),
         kinds: z.array(z.enum(catalogKinds)).optional(),
@@ -300,7 +300,7 @@ export function createCatalogServer(catalog: CatalogData, options: CatalogServer
     {
       title: 'Compose Page Plan',
       annotations: readOnlyAnnotations,
-      description: 'Create a source-backed page plan by selecting compatible Watermelon blocks for each requested section.',
+      description: 'Create a source-backed page plan by selecting compatible MelonUI blocks for each requested section.',
       inputSchema: z.object({
         prompt: z.string().min(1),
         sections: z.array(z.string().min(1)).max(8).optional(),
@@ -322,7 +322,7 @@ export function createCatalogServer(catalog: CatalogData, options: CatalogServer
     {
       title: 'List Categories',
       annotations: readOnlyAnnotations,
-      description: 'List Watermelon UI categories and accurate entry counts, optionally for one catalog kind.',
+      description: 'List MelonUI categories and accurate entry counts, optionally for one catalog kind.',
       inputSchema: z.object({ kind: z.enum(catalogKinds).optional() }),
     },
     async ({ kind }) => {
@@ -340,7 +340,7 @@ export function createCatalogServer(catalog: CatalogData, options: CatalogServer
     {
       title: 'Catalog Summary',
       annotations: readOnlyAnnotations,
-      description: 'Return top-level Watermelon catalog counts across content types.',
+      description: 'Return top-level MelonUI catalog counts across content types.',
       inputSchema: z.object({}),
     },
     async () => {
@@ -357,7 +357,7 @@ export function createCatalogServer(catalog: CatalogData, options: CatalogServer
     {
       title: 'List Catalog Entries',
       annotations: readOnlyAnnotations,
-      description: 'Compatibility alias for listing Watermelon entries by kind.',
+      description: 'Compatibility alias for listing MelonUI entries by kind.',
       inputSchema: z.object({
         kind: z.enum(catalogKinds),
         category: z.string().optional(),
@@ -379,7 +379,7 @@ export function createCatalogServer(catalog: CatalogData, options: CatalogServer
     {
       title: 'Get Catalog Entry',
       annotations: readOnlyAnnotations,
-      description: 'Compatibility alias for getting one Watermelon entry by kind and slug.',
+      description: 'Compatibility alias for getting one MelonUI entry by kind and slug.',
       inputSchema: z.object({ kind: z.enum(catalogKinds), slug: z.string().min(1) }),
     },
     async ({ kind, slug }) => {

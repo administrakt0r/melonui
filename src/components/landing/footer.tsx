@@ -25,14 +25,14 @@ export default function Footer() {
           {/* Left Side: Brand & Newsletter (span 5) */}
           <div className="flex flex-col items-start pr-0 lg:col-span-5 lg:pr-8">
             <div className="text-primary mb-6 flex items-center gap-2 font-mono text-xs tracking-widest">
-              <span className="opacity-70">{'//'}</span> WATERMELON UI
+              <span className="opacity-70">{'//'}</span> MelonUI
             </div>
             <h3 className="mb-6 font-sans text-3xl tracking-tight text-balance md:text-5xl">
               Building the future <br className="hidden lg:block" /> of
               interfaces
             </h3>
             <p className="mb-8 max-w-md text-sm leading-relaxed text-pretty text-white/50">
-              Watermelon UI is the foundational layer for modern web
+              MelonUI is the foundational layer for modern web
               applications—beautifully designed, perfectly animated, and deeply
               technical
             </p>
@@ -98,22 +98,22 @@ export default function Footer() {
                 Developers
               </a>
               <a
-                href="https://github.com/WatermelonCorp"
-                className="text-sm text-white/50 transition-colors hover:text-white"
-              >
-                GitHub Org
-              </a>
-              <a
-                href="https://github.com/WatermelonCorp/watermelon-platform"
+                href="https://github.com/administrakt0r/melonui"
                 className="text-sm text-white/50 transition-colors hover:text-white"
               >
                 GitHub
               </a>
               <a
-                href="https://x.com/watermelonui"
+                href="https://github.com/administrakt0r/melonui/issues"
                 className="text-sm text-white/50 transition-colors hover:text-white"
               >
-                X (Twitter)
+                Issues
+              </a>
+              <a
+                href="/registry.json"
+                className="text-sm text-white/50 transition-colors hover:text-white"
+              >
+                Registry JSON
               </a>
             </div>
             {/* Link Column 4 */}
@@ -183,7 +183,7 @@ export default function Footer() {
             </div>
 
             <div className="text-primary font-mono text-xs tracking-widest">
-              {'[ WATERMELON UI ]'}
+              {'[ MelonUI ]'}
             </div>
           </div>
         </div>
@@ -197,7 +197,7 @@ export default function Footer() {
                 <LogoIcon className="text-primary h-full w-full" />
               </div>
               <span className="font-sans text-lg font-bold tracking-tight text-white/90">
-                Watermelon UI
+                MelonUI
               </span>
             </div>
 
@@ -213,7 +213,7 @@ export default function Footer() {
 
           <div className="flex w-full flex-col items-start justify-between gap-4 text-xs tracking-widest text-white/40 uppercase md:flex-row md:items-center md:gap-16 xl:w-auto xl:justify-end">
             <div className="flex flex-col gap-1">
-              <span>&copy; 2026 Watermelon UI.</span>
+              <span>&copy; 2026 MelonUI.</span>
               <span>All rights reserved.</span>
             </div>
             <div className="flex gap-4 md:gap-6">
@@ -232,13 +232,13 @@ export default function Footer() {
             </div>
             <div className="flex items-center gap-4">
               <a
-                href="https://x.com/watermelonui"
+                href="https://github.com/administrakt0r/melonui"
                 className="flex h-8 w-8 items-center justify-center border border-white/10 bg-white/2 text-white/50 transition-all hover:border-white/30 hover:text-white"
               >
                 <NewTwitterIcon className="h-4 w-4" />
               </a>
               <a
-                href="https://github.com/WatermelonCorp/watermelon-platform"
+                href="https://github.com/administrakt0r/melonui"
                 className="flex h-8 w-8 items-center justify-center border border-white/10 bg-white/2 text-white/50 transition-all hover:border-white/30 hover:text-white"
               >
                 <GithubIcon className="h-4 w-4" />

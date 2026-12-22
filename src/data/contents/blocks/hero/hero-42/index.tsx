@@ -127,7 +127,7 @@ export default function Hero42() {
           className="pointer-events-none absolute inset-0 z-0 will-change-transform select-none"
         >
           <img
-            src="https://assets.watermelon.sh/bg-hero-42.avif"
+            src="/media/placeholder-preview.svg"
             alt="Person gazing up at a dramatic orange glowing orb"
             className="h-full w-full object-cover object-right"
           />
@@ -166,7 +166,7 @@ export default function Hero42() {
             <div className="flex items-center gap-2.5">
               <LogoIcon className="h-6 w-6 shrink-0 text-white" />
               <span className="text-lg font-semibold tracking-[-0.01em] text-white">
-                Watermelon
+                MelonUI
               </span>
             </div>
 

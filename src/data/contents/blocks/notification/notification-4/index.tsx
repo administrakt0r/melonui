@@ -50,7 +50,7 @@ const defaultGroups: NotificationGroup[] = [
         source: {
           name: 'Ava Patel',
           initials: 'AP',
-          avatar: 'https://assets.watermelon.sh/wm_mia.png',
+          avatar: '/media/avatar-mia.svg',
         },
         title: 'Ava approved the launch checklist',
         subtitle: 'Mobile onboarding release',
@@ -62,7 +62,7 @@ const defaultGroups: NotificationGroup[] = [
         source: {
           name: 'Mateo Cruz',
           initials: 'MC',
-          avatar: 'https://assets.watermelon.sh/wm_alex.png',
+          avatar: '/media/avatar-alex.svg',
         },
         title: 'Mateo assigned a priority review',
         subtitle: 'Security handoff notes',
@@ -102,7 +102,7 @@ const defaultGroups: NotificationGroup[] = [
         source: {
           name: 'Iris Chen',
           initials: 'IC',
-          avatar: 'https://assets.watermelon.sh/wm_emma.png',
+          avatar: '/media/avatar-emma.svg',
         },
         title: 'Iris moved the audit task forward',
         subtitle: 'Compliance queue',

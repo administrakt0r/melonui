@@ -58,7 +58,7 @@ export default function Cta5() {
           <header className="relative z-50 flex h-20 items-center justify-between border-b border-white/10 px-6 sm:px-8 lg:px-12">
             <div className="flex items-center gap-3">
               <LogoIcon className="size-8"/>
-              <span className="text-xl font-medium tracking-tight">Watermelon</span>
+              <span className="text-xl font-medium tracking-tight">MelonUI</span>
             </div>
 
             <nav className="hidden items-center gap-8 md:flex">
@@ -175,7 +175,7 @@ export default function Cta5() {
                   </div>
                   <div>
                     <p className="text-sm text-zinc-400">E-mail</p>
-                    <p className="text-base font-medium text-white">connect@watermelon.com</p>
+                    <p className="text-base font-medium text-white">hello@melonui.pages.dev</p>
                   </div>
                 </motion.div>
 

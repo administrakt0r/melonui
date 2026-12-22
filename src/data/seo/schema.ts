@@ -5,7 +5,7 @@ import { socialImageFor } from './og';
 const publisher = {
   '@type': 'Organization',
   '@id': `${SITE_URL}/#organization`,
-  name: 'Watermelon UI',
+  name: 'MelonUI',
   url: SITE_URL,
   logo: `${SITE_URL}/logo.png`,
 };

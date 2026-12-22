@@ -7,8 +7,8 @@ const REPO_ROOT = path.resolve(import.meta.dirname, '..');
 const CONTENTS_DIR = path.join(REPO_ROOT, 'src', 'data', 'contents');
 const COMPONENTS_DIR = path.join(CONTENTS_DIR, 'components');
 const OUTPUT_PATH = path.join(REPO_ROOT, 'mcp', 'catalog.generated.ts');
-const SITE_URL = 'https://ui.watermelon.sh';
-const REGISTRY_URL = 'https://registry.watermelon.sh/r';
+const SITE_URL = 'https://melonui.pages.dev';
+const REGISTRY_URL = 'https://melonui.pages.dev/r';
 
 const kindDirectories: Record<Exclude<CatalogKind, 'components'>, string> = {
   'animated-components': 'registry',
@@ -68,7 +68,7 @@ function buildMdxEntries(
       const install = Array.isArray(frontmatter.install) && typeof frontmatter.install[0] === 'string'
         ? frontmatter.install[0]
         : undefined;
-      const registryUrl = install?.match(/https:\/\/registry\.watermelon\.sh\/r\/[^\s]+\.json/)?.[0]
+      const registryUrl = install?.match(/https:\/\/registry\.melonui\.sh\/r\/[^\s]+\.json/)?.[0]
         ?? (kind === 'animated-components' ? `${REGISTRY_URL}/${slug}.json` : undefined);
 
       return {
@@ -112,7 +112,7 @@ function buildComponentEntries(): CatalogEntry[] {
         const [, id, fields, installCommand] = match;
         const title = quotedValue(fields, 'title') ?? id;
         const variantDescription = fields.match(/description:\s*"((?:[^"\\]|\\.)*)"/)?.[1];
-        const registryUrl = installCommand.match(/https:\/\/registry\.watermelon\.sh\/r\/([^\s]+\.json)/)?.[0];
+        const registryUrl = installCommand.match(/https:\/\/registry\.melonui\.sh\/r\/([^\s]+\.json)/)?.[0];
         const registrySlug = registryUrl?.split('/').at(-1)?.replace(/\.json$/, '') ?? id;
         const variantNumber = Number(id.match(/(\d+)$/)?.[1]);
         const sourcePath = path.join(categoryDir, `variant-${variantNumber}.tsx`);

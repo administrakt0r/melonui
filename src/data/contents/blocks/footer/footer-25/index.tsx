@@ -8,7 +8,7 @@ export default function Footer25() {
       {/* Background Image & Overlay */}
       <div className="absolute inset-0 z-0">
         <img
-          src="https://assets.watermelon.sh/footer-24.avif"
+          src="/media/placeholder-preview.svg"
           alt="Vibrant Gradient Background"
           className="absolute inset-0 h-full w-full object-cover object-bottom"
         />

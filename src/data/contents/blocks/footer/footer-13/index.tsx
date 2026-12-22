@@ -147,16 +147,16 @@ const linkItem: Variants = {
 
 
 export function Footer13({
-  heroSrc = 'https://assets.watermelon.sh/footer-13-bg.avif',
+  heroSrc = '/media/placeholder-preview.svg',
   heroAlt = 'A serene mountain landscape at dusk with pine silhouettes',
   logoIcon,
-  brandName = 'Watermelon',
+  brandName = 'MelonUI',
   columns = defaultColumns,
   emailPlaceholder = 'Enter your email',
   subscribeLabel = 'Subscribe',
   subscribeTagline = 'Receive calm nature wrapped\nin moonlight silence.',
   onSubscribe,
-  copyright = '© 2026 Watermelon Inc. All rights reserved.',
+  copyright = '© 2026 MelonUI Inc. All rights reserved.',
   socialLinks = defaultSocials,
   bottomLinks = defaultBottomLinks,
 }: Footer13Props) {

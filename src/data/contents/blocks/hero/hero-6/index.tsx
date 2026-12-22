@@ -91,7 +91,7 @@ function DottedButton({
 
 export function Hero6({
   logo,
-  logoText = "Watermelon",
+  logoText = "MelonUI",
   navItems = navItemsDefault,
   headerCtaText = "Learn More",
   headerCtaHref = "#",
@@ -102,7 +102,7 @@ export function Hero6({
   primaryCtaHref = "#",
   secondaryCtaText = "Learn More",
   secondaryCtaHref = "#",
-  backgroundImage = "https://assets.watermelon.sh/hero-6-bg.avif",
+  backgroundImage = "/media/placeholder-preview.svg",
   trustedTitle = "Trusted by seekers of calm",
   trustedBrands = trustedBrandsDefault,
 }: Hero6Props) {

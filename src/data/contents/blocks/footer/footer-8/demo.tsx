@@ -23,16 +23,16 @@ export default function Footer8Demo() {
     <div className="bg-background flex w-full items-center justify-center">
       <Footer8
         tagline="Let's build something great"
-        email="contact@watermelon.sh"
-        emailHref="mailto:contact@watermelon.io"
-        backgroundImage="https://assets.watermelon.sh/footer-8-bg.avif"
+        email="hello@melonui.pages.dev"
+        emailHref="mailto:hello@melonui.pages.dev"
+        backgroundImage="/media/placeholder-preview.svg"
         personInfo={{
           name: 'Elena Vasquez',
           role: 'Creative Director',
           location: 'Brooklyn, NY',
         }}
         linkColumns={linkColumns}
-        copyright="© 2026 Watermelon"
+        copyright="© 2026 MelonUI"
       />
     </div>
   );

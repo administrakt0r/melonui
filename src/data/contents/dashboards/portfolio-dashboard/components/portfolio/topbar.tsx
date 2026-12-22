@@ -89,7 +89,7 @@ export function DashboardTopbar() {
               className="shadow-border h-10 gap-2 rounded-md border-0 bg-white"
             >
               <Avatar className="shadow-border size-6 border-0">
-                <AvatarImage src="https://assets.watermelon.sh/wm_ben.png" />
+                <AvatarImage src="/media/avatar-ben.svg" />
                 <AvatarFallback>VP</AvatarFallback>
               </Avatar>
               <span className="hidden sm:inline">Vansh Patel</span>

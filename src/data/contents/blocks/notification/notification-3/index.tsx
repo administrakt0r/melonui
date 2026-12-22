@@ -106,7 +106,7 @@ const defaultItems: ActivityItem[] = [
     actor: {
       name: 'Nadia Osei',
       initials: 'NO',
-      avatar: 'https://assets.watermelon.sh/wm_emma.png',
+      avatar: '/media/avatar-emma.svg',
     },
     workspace: 'Design System',
     summary: 'Requested your review on the updated component token schema.',
@@ -125,7 +125,7 @@ const defaultItems: ActivityItem[] = [
     actor: {
       name: 'Ravi Menon',
       initials: 'RM',
-      avatar: 'https://assets.watermelon.sh/wm_alex.png',
+      avatar: '/media/avatar-alex.svg',
     },
     workspace: 'Atlas Platform',
     summary: 'PR #389 — Unified auth middleware merged into main.',
@@ -141,7 +141,7 @@ const defaultItems: ActivityItem[] = [
     actor: {
       name: 'Sara Lin',
       initials: 'SL',
-      avatar: 'https://assets.watermelon.sh/wm_mia.png',
+      avatar: '/media/avatar-mia.svg',
     },
     workspace: 'Content Hub',
     summary: '"Looks great — the new skeleton loader feels much snappier! 🚀"',

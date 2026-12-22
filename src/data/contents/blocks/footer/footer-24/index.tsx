@@ -59,7 +59,7 @@ export default function Footer24() {
           transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
           className="mb-8 flex flex-col items-start justify-between gap-6 sm:flex-row sm:items-center"
         >
-          <span className="text-2xl font-semibold tracking-wide">WATERMELON</span>
+          <span className="text-2xl font-semibold tracking-wide">MELONUI</span>
           
           <div className="flex items-center gap-2">
             {[Facebook01Icon, NewTwitterIcon, InstagramIcon, Linkedin01Icon].map((Icon, i) => (
@@ -152,7 +152,7 @@ export default function Footer24() {
           </div>
           
           <div className="text-left md:text-right">
-            <p className="text-base">© 2026 Watermelon Inc.</p>
+            <p className="text-base">© 2026 MelonUI Inc.</p>
             <p className="text-base">All rights reserved.</p>
           </div>
         </motion.div>

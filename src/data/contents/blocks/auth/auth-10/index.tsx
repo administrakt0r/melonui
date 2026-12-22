@@ -68,14 +68,14 @@ export default function Auth10() {
       <div className="relative flex w-full flex-col justify-between overflow-hidden p-8 md:p-12 lg:w-1/2 min-h-[50vh] lg:min-h-screen">
         {/* Background Image */}
         <img
-          src="https://assets.watermelon.sh/auth-10.avif"
+          src="/media/placeholder-preview.svg"
           alt="Abstract gradient background"
           className="absolute inset-0 h-full w-full object-cover"
         />
 
         {/* Top Header */}
         <div className="relative z-10 flex w-full items-center justify-center pt-4">
-          <span className="text-2xl md:text-3xl lg:text-4xl font-serif tracking-tight text-black">Watermelon</span>
+          <span className="text-2xl md:text-3xl lg:text-4xl font-serif tracking-tight text-black">MelonUI</span>
         </div>
 
         {/* Bottom Content */}

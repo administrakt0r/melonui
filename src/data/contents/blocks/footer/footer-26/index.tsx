@@ -51,7 +51,7 @@ export default function Footer26() {
       <div className="relative flex-1 flex flex-col justify-end w-full">
         <div className="relative w-full">
           <img
-            src="https://assets.watermelon.sh/footer-25.avif"
+            src="/media/placeholder-preview.svg"
             alt="Sunset over the ocean"
             className="h-auto w-full object-cover"
           />
@@ -177,7 +177,7 @@ export default function Footer26() {
             </div>
 
             <p className="text-center">
-              © 2026 Watermelon Inc. All rights reserved.
+              © 2026 MelonUI Inc. All rights reserved.
             </p>
 
             <div className="flex items-center gap-4">

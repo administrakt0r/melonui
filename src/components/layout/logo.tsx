@@ -17,7 +17,7 @@ const Logo = () => {
         /> */}
         <LogoSVG className="h-6.5 w-6.5 text-white" />
       </div>
-      <span className="font-medium hidden md:block text-sm">Watermelon UI</span>
+      <span className="font-medium hidden md:block text-sm">MelonUI</span>
     </Link>
   )
 }
@@ -37,7 +37,7 @@ const LogoIcon = () => {
           className="h-6 w-6"
         />
       </div>
-      <span className="font-medium hidden md:block text-sm">Watermelon UI</span>
+      <span className="font-medium hidden md:block text-sm">MelonUI</span>
     </Link>
   )
 }

@@ -4,23 +4,23 @@ import { spawn } from 'node:child_process';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 
-const MCP_URL = 'https://mcp.watermelon.sh/mcp';
-const REGISTRY_URL = 'https://registry.watermelon.sh/r';
+const MCP_URL = 'https://melonui.pages.dev';
+const REGISTRY_URL = 'https://melonui.pages.dev/r';
 const slugPattern = /^[a-z0-9]+(?:[a-z0-9-]*[a-z0-9])?$/;
 
 function usage() {
-  console.log(`Watermelon UI CLI
+  console.log(`MelonUI CLI
 
 Usage:
-  npx @watermelon-ui/cli init --client <codex|claude|cursor>
-  npx @watermelon-ui/cli add <component>
-  npx @watermelon-ui/cli add <component> --base
+  npx @melonui/cli init --client <codex|claude|cursor>
+  npx @melonui/cli add <component>
+  npx @melonui/cli add <component> --base
 
 Examples:
-  npx @watermelon-ui/cli init --client codex
-  npx @watermelon-ui/cli init --client claude
-  npx @watermelon-ui/cli init --client cursor
-  npx @watermelon-ui/cli add card-split-accordian`);
+  npx @melonui/cli init --client codex
+  npx @melonui/cli init --client claude
+  npx @melonui/cli init --client cursor
+  npx @melonui/cli add card-split-accordian`);
 }
 
 function flagValue(args, flag) {
@@ -40,14 +40,14 @@ async function readOptional(filePath) {
 async function updateJson(filePath, server) {
   const source = await readOptional(filePath);
   const config = source.trim() ? JSON.parse(source) : {};
-  config.mcpServers = { ...(config.mcpServers ?? {}), watermelon: server };
+  config.mcpServers = { ...(config.mcpServers ?? {}), melonui: server };
   await mkdir(path.dirname(filePath), { recursive: true });
   await writeFile(filePath, `${JSON.stringify(config, null, 2)}\n`);
 }
 
 function upsertTomlSection(source) {
   const lines = source.split(/\r?\n/);
-  const start = lines.findIndex((line) => line.trim() === '[mcp_servers.watermelon]');
+  const start = lines.findIndex((line) => line.trim() === '[mcp_servers.melonui]');
   if (start >= 0) {
     let end = start + 1;
     while (end < lines.length && !lines[end].trim().startsWith('[')) end += 1;
@@ -55,7 +55,7 @@ function upsertTomlSection(source) {
   }
 
   const trimmed = lines.join('\n').trimEnd();
-  return `${trimmed ? `${trimmed}\n\n` : ''}[mcp_servers.watermelon]\nurl = "${MCP_URL}"\n`;
+  return `${trimmed ? `${trimmed}\n\n` : ''}[mcp_servers.melonui]\nurl = "${MCP_URL}"\n`;
 }
 
 async function initClient(client, cwd) {
@@ -95,7 +95,7 @@ if (command === 'init') {
 
   try {
     const filePath = await initClient(client, cwd);
-    console.log(`Connected Watermelon MCP for ${client} in ${path.relative(cwd, filePath)}.`);
+    console.log(`Connected MelonUI MCP for ${client} in ${path.relative(cwd, filePath)}.`);
     console.log(`Endpoint: ${MCP_URL}`);
   } catch (error) {
     console.error(error.message);
@@ -107,7 +107,7 @@ if (command === 'init') {
 if (command === 'add') {
   const component = args[1];
   if (!component || !slugPattern.test(component)) {
-    console.error('Use `watermelon-ui add <component>` with a lowercase component slug.');
+    console.error('Use `melonui add <component>` with a lowercase component slug.');
     process.exit(1);
   }
 

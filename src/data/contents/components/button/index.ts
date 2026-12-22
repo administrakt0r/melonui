@@ -86,7 +86,7 @@ export const variants: UiVariant[] = [
     title: 'Button 1',
     description: "Plain solid button using the default shadcn variant with no icon or extra styling.",
     component: Button1,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/button-1.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/button-1.json',
     code: code1,
   },
   {
@@ -94,7 +94,7 @@ export const variants: UiVariant[] = [
     title: 'Button 2',
     description: "Pair of outline Prev and Next buttons with left and right arrow icons for pagination.",
     component: Button2,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/button-2.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/button-2.json',
     code: code2,
   },
   {
@@ -102,7 +102,7 @@ export const variants: UiVariant[] = [
     title: 'Button 3',
     description: "Secondary Discard button beside a primary Save button for form action rows.",
     component: Button3,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/button-3.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/button-3.json',
     code: code3,
   },
   {
@@ -110,7 +110,7 @@ export const variants: UiVariant[] = [
     title: 'Button 4',
     description: "Solid Explore More button whose trailing arrow slides right and grows on hover.",
     component: Button4,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/button-4.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/button-4.json',
     code: code4,
   },
   {
@@ -118,7 +118,7 @@ export const variants: UiVariant[] = [
     title: 'Button 5',
     description: "Disabled solid button with a ban icon showing an unavailable action state.",
     component: Button5,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/button-5.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/button-5.json',
     code: code5,
   },
   {
@@ -126,7 +126,7 @@ export const variants: UiVariant[] = [
     title: 'Button 6',
     description: "Solid button rendered at the small size preset for compact layouts.",
     component: Button6,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/button-6.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/button-6.json',
     code: code6,
   },
   {
@@ -134,7 +134,7 @@ export const variants: UiVariant[] = [
     title: 'Button 7',
     description: "Solid button rendered at the large size preset for prominent calls to action.",
     component: Button7,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/button-7.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/button-7.json',
     code: code7,
   },
   {
@@ -142,7 +142,7 @@ export const variants: UiVariant[] = [
     title: 'Button 8',
     description: "Extra small solid button with a 24px height and tiny text for dense toolbars.",
     component: Button8,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/button-8.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/button-8.json',
     code: code8,
   },
   {
@@ -150,7 +150,7 @@ export const variants: UiVariant[] = [
     title: 'Button 9',
     description: "Disabled loading button with three bouncing dots animated after the Loading label.",
     component: Button9,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/button-9.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/button-9.json',
     code: code9,
   },
   {
@@ -158,7 +158,7 @@ export const variants: UiVariant[] = [
     title: 'Button 10',
     description: "Sky blue gradient Upgrade button with a lightning icon whose gradient shifts on hover.",
     component: Button10,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/button-10.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/button-10.json',
     code: code10,
   },
   {
@@ -166,7 +166,7 @@ export const variants: UiVariant[] = [
     title: 'Button 11',
     description: "Destructive Delete button with a red border, tinted red background and trash icon.",
     component: Button11,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/button-11.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/button-11.json',
     code: code11,
   },
   {
@@ -174,7 +174,7 @@ export const variants: UiVariant[] = [
     title: 'Button 12',
     description: "Fully rounded pill button with a star icon for a Favorite action.",
     component: Button12,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/button-12.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/button-12.json',
     code: code12,
   },
   {
@@ -182,7 +182,7 @@ export const variants: UiVariant[] = [
     title: 'Button 13',
     description: "Blue outlined Copy button with a light blue tint and copy icon.",
     component: Button13,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/button-13.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/button-13.json',
     code: code13,
   },
   {
@@ -190,7 +190,7 @@ export const variants: UiVariant[] = [
     title: 'Button 14',
     description: "Dashed border Download button with a primary tint and download icon.",
     component: Button14,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/button-14.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/button-14.json',
     code: code14,
   },
   {
@@ -198,7 +198,7 @@ export const variants: UiVariant[] = [
     title: 'Button 15',
     description: "Read-only URL field with a truncated link and an attached blue icon-only copy button.",
     component: Button15,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/button-15.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/button-15.json',
     code: code15,
   },
   {
@@ -206,7 +206,7 @@ export const variants: UiVariant[] = [
     title: 'Button 16',
     description: "Soft blue Save button with a tinted background, no border and a save icon.",
     component: Button16,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/button-16.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/button-16.json',
     code: code16,
   },
   {
@@ -214,7 +214,7 @@ export const variants: UiVariant[] = [
     title: 'Button 17',
     description: "Soft yellow Warning button with a tinted background and warning triangle icon.",
     component: Button17,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/button-17.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/button-17.json',
     code: code17,
   },
   {
@@ -222,7 +222,7 @@ export const variants: UiVariant[] = [
     title: 'Button 18',
     description: "Square-cornered Cancel and Confirm pair in soft red and green with trailing circle icons.",
     component: Button18,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/button-18.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/button-18.json',
     code: code18,
   },
   {
@@ -230,7 +230,7 @@ export const variants: UiVariant[] = [
     title: 'Button 19',
     description: "Ghost Back button whose left arrow nudges further left on hover.",
     component: Button19,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/button-19.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/button-19.json',
     code: code19,
   },
   {
@@ -238,7 +238,7 @@ export const variants: UiVariant[] = [
     title: 'Button 20',
     description: "Text link styled as a button with an underline that grows from the center on hover.",
     component: Button20,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/button-20.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/button-20.json',
     code: code20,
   },
   {
@@ -246,7 +246,7 @@ export const variants: UiVariant[] = [
     title: 'Button 21',
     description: "Row of outline icon-only social login buttons for Google, X, Facebook and GitHub.",
     component: Button21,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/button-21.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/button-21.json',
     code: code21,
   },
   {
@@ -254,7 +254,7 @@ export const variants: UiVariant[] = [
     title: 'Button 22',
     description: "Stacked full-width Continue with Google, X, Facebook and GitHub buttons in brand colors.",
     component: Button22,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/button-22.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/button-22.json',
     code: code22,
   },
   {
@@ -262,7 +262,7 @@ export const variants: UiVariant[] = [
     title: 'Button 23',
     description: "Outline Inbox button with a bell icon and a red count badge pinned to the corner.",
     component: Button23,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/button-23.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/button-23.json',
     code: code23,
   },
   {
@@ -270,7 +270,7 @@ export const variants: UiVariant[] = [
     title: 'Button 24',
     description: "Solid profile button with a small avatar image beside the username handle.",
     component: Button24,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/button-24.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/button-24.json',
     code: code24,
   },
   {
@@ -278,7 +278,7 @@ export const variants: UiVariant[] = [
     title: 'Button 25',
     description: "Link-style submit button that spins while loading, then shows a green or red result.",
     component: Button25,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/button-25.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/button-25.json',
     code: code25,
   },
   {
@@ -286,7 +286,7 @@ export const variants: UiVariant[] = [
     title: 'Button 26',
     description: "Icon-only theme toggle that swaps between a yellow sun and a blue moon on click.",
     component: Button26,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/button-26.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/button-26.json',
     code: code26,
   },
   {
@@ -294,7 +294,7 @@ export const variants: UiVariant[] = [
     title: 'Button 27',
     description: "Ghost icon-only menu toggle that switches between a hamburger and a close icon.",
     component: Button27,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/button-27.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/button-27.json',
     code: code27,
   },
   {
@@ -302,7 +302,7 @@ export const variants: UiVariant[] = [
     title: 'Button 28',
     description: "Round secondary plus icon button with a tooltip reading Add new item.",
     component: Button28,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/button-28.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/button-28.json',
     code: code28,
   },
   {
@@ -310,7 +310,7 @@ export const variants: UiVariant[] = [
     title: 'Button 29',
     description: "Outline icon-only bookmark toggle that fills the bookmark in blue when active.",
     component: Button29,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/button-29.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/button-29.json',
     code: code29,
   },
   {
@@ -318,7 +318,7 @@ export const variants: UiVariant[] = [
     title: 'Button 30',
     description: "Icon-only destructive gradient button with an alert triangle and hover gradient shift.",
     component: Button30,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/button-30.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/button-30.json',
     code: code30,
   },
   {
@@ -326,7 +326,7 @@ export const variants: UiVariant[] = [
     title: 'Button 31',
     description: "Get Started button with a primary color gradient that shifts position on hover.",
     component: Button31,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/button-31.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/button-31.json',
     code: code31,
   },
   {
@@ -334,7 +334,7 @@ export const variants: UiVariant[] = [
     title: 'Button 32',
     description: "Outline Post button with the share icon inside a filled square tile on the left.",
     component: Button32,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/button-32.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/button-32.json',
     code: code32,
   },
   {
@@ -342,7 +342,7 @@ export const variants: UiVariant[] = [
     title: 'Button 33',
     description: "Outline Inbox button with a mail icon and an inline 99+ destructive badge.",
     component: Button33,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/button-33.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/button-33.json',
     code: code33,
   },
   {
@@ -350,7 +350,7 @@ export const variants: UiVariant[] = [
     title: 'Button 34',
     description: "Outline copy-to-clipboard button that animates the icon to a green check and shows Copied.",
     component: Button34,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/button-34.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/button-34.json',
     code: code34,
   },
   {
@@ -358,7 +358,7 @@ export const variants: UiVariant[] = [
     title: 'Button 35',
     description: "Destructive gradient Delete button with a trash icon and a hover gradient shift.",
     component: Button35,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/button-35.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/button-35.json',
     code: code35,
   },
   {
@@ -366,7 +366,7 @@ export const variants: UiVariant[] = [
     title: 'Button 36',
     description: "Outline icon-only messages button with a primary count badge on its top corner.",
     component: Button36,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/button-36.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/button-36.json',
     code: code36,
   },
   {
@@ -374,7 +374,7 @@ export const variants: UiVariant[] = [
     title: 'Button 37',
     description: "Soft green icon-only button with a double checkmark for confirming or marking done.",
     component: Button37,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/button-37.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/button-37.json',
     code: code37,
   },
   {
@@ -382,7 +382,7 @@ export const variants: UiVariant[] = [
     title: 'Button 38',
     description: "Outline notification bell icon button with a small bouncing sky blue dot indicator.",
     component: Button38,
-    cli: 'npx shadcn@latest add https://registry.watermelon.sh/r/button-38.json',
+    cli: 'npx shadcn@latest add https://melonui.pages.dev/r/button-38.json',
     code: code38,
   },
 ];

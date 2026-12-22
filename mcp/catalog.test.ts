@@ -7,7 +7,7 @@ import {
   searchCatalog,
 } from './catalog';
 
-describe('Watermelon MCP catalog', () => {
+describe('MelonUI MCP catalog', () => {
   // Lower bounds, not exact counts, so adding components never breaks CI but a
   // generator regression that drops entries still fails.
   it('indexes the complete catalog', () => {
@@ -31,7 +31,7 @@ describe('Watermelon MCP catalog', () => {
 
     expect(entry?.kind).toBe('components');
     expect(entry?.registryUrl).toBe(
-      'https://registry.watermelon.sh/r/accordion-1.json',
+      'https://melonui.pages.dev/r/accordion-1.json',
     );
   });
 

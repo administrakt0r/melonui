@@ -93,17 +93,17 @@ export default function HomePage() {
   const organizationSchema = JSON.stringify({
     '@context': 'https://schema.org',
     '@type': 'Organization',
-    '@id': 'https://ui.watermelon.sh/#organization',
-    name: 'Watermelon UI',
-    url: 'https://ui.watermelon.sh',
-    logo: 'https://ui.watermelon.sh/logo.png',
+    '@id': 'https://melonui.pages.dev/#organization',
+    name: 'MelonUI',
+    url: 'https://melonui.pages.dev',
+    logo: 'https://melonui.pages.dev/logo.png',
     foundingDate: '2024-01-01',
     description:
       'A collection of high-quality React components for modern web applications.',
     contactPoint: {
       '@type': 'ContactPoint',
       contactType: 'support',
-      email: 'watermeloncorpui@gmail.com',
+      email: 'hello@melonui.pages.dev',
     },
     address: {
       '@type': 'PostalAddress',
@@ -121,7 +121,7 @@ export default function HomePage() {
       />
 
       <h1 className="sr-only">
-        Watermelon UI - High-Quality React Components Registry
+        MelonUI - High-Quality React Components Registry
       </h1>
 
       <div className="flex flex-1 flex-col gap-4 pt-4">

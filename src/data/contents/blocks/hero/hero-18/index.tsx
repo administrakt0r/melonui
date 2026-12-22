@@ -84,7 +84,7 @@ const formVariants: Variants = {
 };
 
 export default function Hero18({
-  brandName = 'Watermelon',
+  brandName = 'MelonUI',
   navLinks = navLinksDefault,
   headingPrefix = 'The best place to find',
   headingMiddle = 'your',
@@ -95,7 +95,7 @@ export default function Hero18({
   searchAction = '#',
   ctaLabel = 'Book a call',
   ctaHref = '#',
-  backgroundImage = 'https://assets.watermelon.sh/hero-18-bg.avif',
+  backgroundImage = '/media/placeholder-preview.svg',
 }: Hero18Props) {
   return (
     <section className="relative isolate min-h-screen overflow-hidden bg-black font-sans text-white antialiased">

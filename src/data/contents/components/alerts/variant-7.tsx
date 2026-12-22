@@ -30,7 +30,7 @@ const Alert7 = () => {
 
         <div className="flex min-w-0 flex-1 flex-col gap-4">
           <div className="flex flex-col gap-1">
-            <AlertTitle>Uploading your &apos;watermelon.png&apos;</AlertTitle>
+            <AlertTitle>Uploading your &apos;melonui.png&apos;</AlertTitle>
             <AlertDescription>
               Please wait While we upload your image.
             </AlertDescription>

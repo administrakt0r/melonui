@@ -133,7 +133,7 @@ function TrustedMark({ mark }: { mark: TrustedBrand['mark'] }) {
 }
 
 export default function Hero15({
-  brandName = 'Watermelon',
+  brandName = 'MelonUI',
   navLinks = navLinksDefault,
   headingLine1 = 'Where Color Meet',
   headingLine2 = 'Powerful Concepts',
@@ -146,7 +146,7 @@ export default function Hero15({
   signupHref = '#',
   trustedEyebrow = 'Trusted By Leading Brands',
   trustedBrands = trustedBrandsDefault,
-  backgroundImage = 'https://assets.watermelon.sh/hero-15-bg.avif',
+  backgroundImage = '/media/placeholder-preview.svg',
 }: Hero15Props) {
   return (
     <section className="relative isolate flex min-h-screen w-full overflow-hidden bg-neutral-950 px-1.5 py-1.5 text-white antialiased">

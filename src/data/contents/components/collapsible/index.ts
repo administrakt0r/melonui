@@ -25,7 +25,7 @@ export const variants: UiVariant[] = [
     title: "Collapsible 1",
     description: "Shared notes list showing one file, with a chevron button that reveals the remaining files.",
     component: Collapsible1,
-    cli: "npx shadcn@latest add https://registry.watermelon.sh/r/collapsible-1.json",
+    cli: "npx shadcn@latest add https://melonui.pages.dev/r/collapsible-1.json",
     code: code1,
   },
   {
@@ -33,7 +33,7 @@ export const variants: UiVariant[] = [
     title: "Collapsible 2",
     description: "Nested file tree where each folder expands and collapses with a rotating chevron and open folder icon.",
     component: Collapsible2,
-    cli: "npx shadcn@latest add https://registry.watermelon.sh/r/collapsible-2.json",
+    cli: "npx shadcn@latest add https://melonui.pages.dev/r/collapsible-2.json",
     code: code2,
   },
   {
@@ -41,7 +41,7 @@ export const variants: UiVariant[] = [
     title: "Collapsible 3",
     description: "Team progress list showing two members, with a Show more button that reveals the rest.",
     component: Collapsible3,
-    cli: "npx shadcn@latest add https://registry.watermelon.sh/r/collapsible-3.json",
+    cli: "npx shadcn@latest add https://melonui.pages.dev/r/collapsible-3.json",
     code: code3,
   },
   {
@@ -49,7 +49,7 @@ export const variants: UiVariant[] = [
     title: "Collapsible 4",
     description: "List of user rows that each expand to show a bio, follower and project counts and a Follow button.",
     component: Collapsible4,
-    cli: "npx shadcn@latest add https://registry.watermelon.sh/r/collapsible-4.json",
+    cli: "npx shadcn@latest add https://melonui.pages.dev/r/collapsible-4.json",
     code: code4,
   },
   {
@@ -57,7 +57,7 @@ export const variants: UiVariant[] = [
     title: "Collapsible 5",
     description: "Product filter panel with collapsible price, rating, brand and battery sections of inputs and checkboxes.",
     component: Collapsible5,
-    cli: "npx shadcn@latest add https://registry.watermelon.sh/r/collapsible-5.json",
+    cli: "npx shadcn@latest add https://melonui.pages.dev/r/collapsible-5.json",
     code: code5,
   },
   {
@@ -65,7 +65,7 @@ export const variants: UiVariant[] = [
     title: "Collapsible 6",
     description: "FAQ list with Show answer and Hide answer text toggles under each question, the first open by default.",
     component: Collapsible6,
-    cli: "npx shadcn@latest add https://registry.watermelon.sh/r/collapsible-6.json",
+    cli: "npx shadcn@latest add https://melonui.pages.dev/r/collapsible-6.json",
     code: code6,
   },
   {
@@ -73,7 +73,7 @@ export const variants: UiVariant[] = [
     title: "Collapsible 7",
     description: "Help card with a question and a Show button that reveals the answer and a full-width photo.",
     component: Collapsible7,
-    cli: "npx shadcn@latest add https://registry.watermelon.sh/r/collapsible-7.json",
+    cli: "npx shadcn@latest add https://melonui.pages.dev/r/collapsible-7.json",
     code: code7,
   },
   {
@@ -81,7 +81,7 @@ export const variants: UiVariant[] = [
     title: "Collapsible 8",
     description: "Dropdown menu with collapsible Settings and Workspace sections nested inside it and a Log out item.",
     component: Collapsible8,
-    cli: "npx shadcn@latest add https://registry.watermelon.sh/r/collapsible-8.json",
+    cli: "npx shadcn@latest add https://melonui.pages.dev/r/collapsible-8.json",
     code: code8,
   },
   {
@@ -89,7 +89,7 @@ export const variants: UiVariant[] = [
     title: "Collapsible 9",
     description: "Checkout panel with collapsible delivery address fields using floating labels and priced delivery options.",
     component: Collapsible9,
-    cli: "npx shadcn@latest add https://registry.watermelon.sh/r/collapsible-9.json",
+    cli: "npx shadcn@latest add https://melonui.pages.dev/r/collapsible-9.json",
     code: code9,
   },
 ];

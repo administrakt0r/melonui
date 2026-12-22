@@ -33,10 +33,10 @@ const Dialog7: React.FC = () => {
                 <div className="text-muted-foreground [&_strong]:text-foreground space-y-6 text-base [&_strong]:font-semibold">
                   <div className="space-y-2">
                     <p>
-                      <strong>Product Name:</strong> Watermelon UI Pro
+                      <strong>Product Name:</strong> MelonUI Pro
                     </p>
                     <p className="leading-relaxed">
-                      Watermelon UI Pro is a comprehensive, meticulously crafted
+                      MelonUI Pro is a comprehensive, meticulously crafted
                       component library designed to accelerate your development
                       workflow and bring modern aesthetics to your Next.js
                       applications instantly.
@@ -57,7 +57,7 @@ const Dialog7: React.FC = () => {
                   </div>
                   <div className="space-y-2">
                     <p>
-                      <strong>Why Choose Watermelon:</strong>
+                      <strong>Why Choose MelonUI:</strong>
                     </p>
                     <ul className="ml-6 list-disc space-y-1">
                       <li>
@@ -105,7 +105,7 @@ const Dialog7: React.FC = () => {
                         is just pristine.&rdquo; - Sarah L.
                       </blockquote>
                       <blockquote className="border-l-2 pl-4 italic">
-                        &rdquo;Watermelon UI is a total game-changer for modern
+                        &rdquo;MelonUI is a total game-changer for modern
                         web aesthetics. Worth every cent!&rdquo; - David W.
                       </blockquote>
                     </div>
@@ -116,7 +116,7 @@ const Dialog7: React.FC = () => {
                     </p>
                     <p className="leading-relaxed">
                       We offer a confident 14-day money-back guarantee. If
-                      Watermelon doesn&apos;t dramatically improve your
+                      MelonUI doesn&apos;t dramatically improve your
                       team&apos;s workflow, just let us know for a simple,
                       no-questions-asked refund.
                     </p>

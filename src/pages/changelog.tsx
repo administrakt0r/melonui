@@ -8,14 +8,14 @@ export default function ChangelogPage() {
     <>
       <SEOHead
         title="Changelog: Releases and Updates"
-        description="Stay updated with the latest changes and improvements to Watermelon UI: new React components, blocks, dashboards, templates, and fixes in each release."
-        keywords="changelog, updates, releases, watermelon ui"
+        description="Stay updated with the latest changes and improvements to MelonUI: new React components, blocks, dashboards, templates, and fixes in each release."
+        keywords="changelog, updates, releases, MelonUI"
       />
 
       <DocPage>
         <DocHeader
           title="Changelog"
-          description="Latest updates and announcements for Watermelon UI."
+          description="Latest updates and announcements for MelonUI."
         />
 
         <div className="mt-12 relative">

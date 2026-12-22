@@ -80,7 +80,7 @@ export default function Hero34() {
     <div className="relative min-h-screen w-full overflow-hidden font-sans antialiased selection:bg-green-200 selection:text-green-900">
       <div className="pointer-events-none absolute inset-0 z-0 overflow-hidden">
         <img
-          src="https://assets.watermelon.sh/hero-34-bg.avif"
+          src="/media/placeholder-preview.svg"
           alt="Nature landscape"
           className="h-full w-full object-cover"
         />
@@ -101,7 +101,7 @@ export default function Hero34() {
               <LogoIcon className="h-7 w-7" />
             </motion.div>
             <span className="text-xl font-normal tracking-tight">
-              Watermelon
+              MelonUI
             </span>
           </div>
 
@@ -145,10 +145,10 @@ export default function Hero34() {
             >
               <div className="flex -space-x-2.5">
                 {[
-                  'https://assets.watermelon.sh/wm_ben.png',
-                  'https://assets.watermelon.sh/wm_alex.png',
-                  'https://assets.watermelon.sh/wm_olivia.png',
-                  'https://assets.watermelon.sh/wm_mia.png',
+                  '/media/avatar-ben.svg',
+                  '/media/avatar-alex.svg',
+                  '/media/avatar-olivia.svg',
+                  '/media/avatar-mia.svg',
                 ].map((src, i) => (
                   <div
                     key={i}

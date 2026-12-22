@@ -54,7 +54,7 @@ export interface Auth6Props {
 
 export function Auth6({
   brandIcon,
-  heading = 'Get started with Watermelon',
+  heading = 'Get started with MelonUI',
   description = 'Launch your next project in seconds. Sign up or log in below.',
   socialProviders = [],
   dividerText = 'or',

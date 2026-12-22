@@ -9,7 +9,7 @@ export default function ComponentsPage() {
     <>
       <SEOHead
         title="Base React Components for Tailwind CSS"
-        description="Browse all Watermelon UI base components. Live-rendered, copy-paste ready React components for Tailwind CSS, installable with the shadcn CLI."
+        description="Browse all MelonUI base components. Live-rendered, copy-paste ready React components for Tailwind CSS, installable with the shadcn CLI."
         category="Components"
       />
 

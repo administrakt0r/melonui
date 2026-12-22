@@ -13,7 +13,7 @@ export default function Footer30Demo() {
         }
         columns={[
           {
-            title: 'WATERMELON',
+            title: 'MELONUI',
             links: [
               { label: 'TRANSFORM BUSINESS', href: '#' },
               { label: '442014, CASTELLARANO', href: '#' },
@@ -49,8 +49,8 @@ export default function Footer30Demo() {
             ],
           },
         ]}
-        bigText="watermelon"
-        copyright="Copyright© watermelon Studio"
+        bigText="melonui"
+        copyright="Copyright© melonui Studio"
         location="Brooklyn, NY"
         time="07:23:14 AM"
         bottomLinks={[

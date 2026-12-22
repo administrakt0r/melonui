@@ -9,15 +9,15 @@ export default function Hero2Demo() {
   ];
 
   const customSocialLinks = [
-    { label: "LinkedIn", href: "https://linkedin.com/company/watermelon" },
-    { label: "Twitter", href: "https://twitter.com/watermelon" },
-    { label: "GitHub", href: "https://github.com/watermelon" },
+    { label: "LinkedIn", href: "https://linkedin.com/company/melonui" },
+    { label: "Twitter", href: "https://twitter.com/melonui" },
+    { label: "GitHub", href: "https://github.com/melonui" },
   ];
 
   return (
     <div className="bg-background flex min-h-screen w-full flex-col justify-center">
       <Hero2
-        brand="Watermelon"
+        brand="MelonUI"
         navLinks={customNavLinks}
         headline={
           <>

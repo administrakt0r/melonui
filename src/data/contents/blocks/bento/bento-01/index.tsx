@@ -16,19 +16,19 @@ import { useState } from "react";
 
 const avatars = [
   {
-    src: 'https://assets.watermelon.sh/wm_ben.png',
+    src: '/media/avatar-ben.svg',
     name: 'Mark',
   },
   {
-    src: 'https://assets.watermelon.sh/wm_olivia.png',
+    src: '/media/avatar-olivia.svg',
     name: 'Olivia',
   },
   {
-    src: 'https://assets.watermelon.sh/wm_josh.png',
+    src: '/media/placeholder-preview.svg',
     name: 'Josh',
   },
   {
-    src: 'https://assets.watermelon.sh/wm_emma.png',
+    src: '/media/avatar-emma.svg',
     name: 'Emma',
   },
 ];

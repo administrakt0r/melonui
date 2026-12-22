@@ -1,12 +1,12 @@
-# Contributing to Watermelon Platform
+# Contributing to MelonUI Platform
 
-Thanks for helping improve the platform behind `ui.watermelon.sh`.
+Thanks for helping improve the platform behind `melonui.pages.dev`.
 
 ## Quick Start
 
 ```bash
-git clone https://github.com/WatermelonCorp/watermelon-platform.git
-cd watermelon-platform
+git clone https://github.com/administrakt0r/melonui.git
+cd melonui
 bun install
 bun run dev
 ```
@@ -60,7 +60,7 @@ For larger feature work, please open an issue or discussion first so effort does
 - Update `public/openapi.json` when public HTTP endpoints change.
 - Update `mcp/server.ts` when you add new source-backed content areas agents should query directly.
 - Run `bun run generate:mcp-catalog` when MCP catalog content changes.
-- Use `wrangler.mcp.toml` for the hosted Cloudflare Worker deployment at `https://mcp.watermelon.sh/mcp`.
+- Use `wrangler.mcp.toml` for the hosted Cloudflare Worker deployment at `https://melonui.pages.dev`.
 
 ## Pull Request Guidelines
 

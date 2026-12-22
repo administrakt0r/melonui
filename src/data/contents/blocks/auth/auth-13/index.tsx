@@ -60,7 +60,7 @@ export default function Auth13() {
       <div className="relative hidden w-full flex-col p-4 lg:flex lg:min-h-screen lg:w-1/2">
         <div className="relative h-full w-full overflow-hidden rounded-[24px] bg-neutral-100 shadow-xl">
           <img
-            src="https://assets.watermelon.sh/auth-13.avif"
+            src="/media/placeholder-preview.svg"
             alt="Abstract orange and green blurred streaks"
             className="absolute inset-0 h-full w-full object-cover"
           />

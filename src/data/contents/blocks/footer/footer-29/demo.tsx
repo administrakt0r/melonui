@@ -7,10 +7,10 @@ export default function Footer29Demo() {
     <div className="w-full">
       <Footer29
         logo={ <LogoIcon className="h-6 w-6 text-olive-600" />}
-        brandName="Watermelon"
+        brandName="MelonUI"
         newsletterPlaceholder="Enter Your Email"
         newsletterButtonText="Subscribe"
-        backgroundImage="https://assets.watermelon.sh/bg-footer-29.avif"
+        backgroundImage="/media/placeholder-preview.svg"
         linkGroups={[
           {
             title: 'SOLUTIONS',

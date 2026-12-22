@@ -64,7 +64,7 @@ function Logo() {
   return (
     <div className="flex items-center gap-3">
       <LogoIcon className="size-8 text-primary" />
-      <span className="text-xl font-semibold">Watermelon</span>
+      <span className="text-xl font-semibold">MelonUI</span>
     </div>
   );
 }

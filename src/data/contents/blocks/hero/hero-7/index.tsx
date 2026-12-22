@@ -94,7 +94,7 @@ function FlagIcon() {
 
 export function Hero7({
   logo,
-  logoText = "Watermelon",
+  logoText = "MelonUI",
   navItems = navItemsDefault,
   signupText = "Sign up",
   signupHref = "#",
@@ -107,7 +107,7 @@ export function Hero7({
   secondaryCtaText = "Start Journey",
   secondaryCtaHref = "#",
   scrollText = "Scroll to Discover",
-  backgroundImage = "https://assets.watermelon.sh/hero-7-bg.avif",
+  backgroundImage = "/media/placeholder-preview.svg",
 }: Hero7Props) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 

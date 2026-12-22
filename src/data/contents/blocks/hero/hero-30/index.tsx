@@ -29,14 +29,14 @@ export default function Hero30({
   subtitle = 'Designed to bring calm, clarity, and effortless\nelegance into your everyday digital experience.',
   customersText = '+20K Happy Customers',
   avatars = [
-    'https://assets.watermelon.sh/wm_ben.png',
-    'https://assets.watermelon.sh/wm_alex.png',
-    'https://assets.watermelon.sh/wm_olivia.png',
-    'https://assets.watermelon.sh/wm_mia.png',
+    '/media/avatar-ben.svg',
+    '/media/avatar-alex.svg',
+    '/media/avatar-olivia.svg',
+    '/media/avatar-mia.svg',
   ],
   primaryActionText = 'Discover More',
   secondaryActionText = 'Watch Demo',
-  backgroundImage = 'https://assets.watermelon.sh/footer-30.avif',
+  backgroundImage = '/media/placeholder-preview.svg',
 }: Hero30Props) {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const navItems = ['Journey', 'Our Story', 'What We Offer', 'Connect'];
@@ -60,7 +60,7 @@ export default function Hero30({
         {/* Logo */}
         <div className="flex items-center gap-2 text-[#1C201A]">
           <LogoIcon className="size-8 text-white" />
-          <span className="text-2xl font-bold tracking-tight">Watermelon</span>
+          <span className="text-2xl font-bold tracking-tight">MelonUI</span>
         </div>
 
         {/* Desktop Nav */}

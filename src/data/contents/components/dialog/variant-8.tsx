@@ -32,8 +32,8 @@ const Dialog8: React.FC = () => {
                 1. Introduction & Acceptance
               </h3>
               <p className="leading-relaxed">
-                Welcome to Watermelon. These Terms and Conditions strictly
-                govern your active use of the Watermelon platform, our
+                Welcome to MelonUI. These Terms and Conditions strictly
+                govern your active use of the MelonUI platform, our
                 development products, and all associated services. By accessing
                 or using our services, you definitively acknowledge that you
                 have read, fully understood, and agree to be bound by these
@@ -47,7 +47,7 @@ const Dialog8: React.FC = () => {
               </h3>
               <p className="leading-relaxed">
                 Subject to your absolute compliance with these strict Terms,
-                Watermelon grants you a limited, non-exclusive,
+                MelonUI grants you a limited, non-exclusive,
                 non-transferable, and highly revocable license to systematically
                 access and use the platform for your personal or internal
                 enterprise purposes. You may not blindly reproduce, blindly
@@ -86,7 +86,7 @@ const Dialog8: React.FC = () => {
                 4. System Reliability
               </h3>
               <p className="leading-relaxed">
-                Watermelon expressly shall not be aggressively liable for any
+                MelonUI expressly shall not be aggressively liable for any
                 indirect, incidental, special, highly consequential, or strict
                 punitive damages rapidly resulting from your absolute access to
                 or usage of, or sheer inability to consistently access or

@@ -6,14 +6,14 @@ export default function PrivacyPage() {
     <>
       <SEOHead
         title="Privacy Policy for Analytics and Usage Data"
-        description="How Watermelon UI handles analytics, basic usage data, and public contact requests, including which tools we use and how to reach us with privacy questions."
-        keywords="privacy policy, data, analytics, watermelon ui"
+        description="How MelonUI handles analytics, basic usage data, and public contact requests, including which tools we use and how to reach us with privacy questions."
+        keywords="privacy policy, data, analytics, MelonUI"
       />
 
       <DocPage>
         <DocHeader
           title="Privacy Policy"
-          description="How we handle analytics and basic usage data on Watermelon UI."
+          description="How we handle analytics and basic usage data on MelonUI."
         />
 
         <DocSection title="Information We Collect">
@@ -59,14 +59,14 @@ export default function PrivacyPage() {
             sensitive personal data through normal site usage.
           </DocText>
           <DocText>
-            Watermelon UI is a public browsing and discovery platform, not a personal account system with complex user data storage. That means our normal privacy posture is intentionally simple: gather only the technical and usage signals required to understand whether pages load correctly, whether documentation is helping, and where the product experience still has friction. If we introduce new flows that collect materially different data in the future, this page should be updated to reflect that clearly rather than hidden behind vague legal wording.
+            MelonUI is a public browsing and discovery platform, not a personal account system with complex user data storage. That means our normal privacy posture is intentionally simple: gather only the technical and usage signals required to understand whether pages load correctly, whether documentation is helping, and where the product experience still has friction. If we introduce new flows that collect materially different data in the future, this page should be updated to reflect that clearly rather than hidden behind vague legal wording.
           </DocText>
         </DocSection>
 
         <DocSection title="Contact">
           <DocText>
             For privacy-related requests, contact{" "}
-            <a href="mailto:watermeloncorpui@gmail.com" className="bg-muted px-2 py-px rounded-sm text-black dark:text-white">watermeloncorpui@gmail.com</a>.
+            <a href="mailto:hello@melonui.pages.dev" className="bg-muted px-2 py-px rounded-sm text-black dark:text-white">hello@melonui.pages.dev</a>.
           </DocText>
         </DocSection>
       </DocPage>

@@ -20,7 +20,7 @@ interface LoginFormProps {
 }
 
 export default function LoginPage({
-  brandName = 'Watermelon',
+  brandName = 'MelonUI',
   onGoogleLogin,
   onLogin,
   onForgotPassword,

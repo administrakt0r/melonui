@@ -158,14 +158,14 @@ const wordmarkSlam: Variants = {
 
 
 export default function Footer23({
-  brandName = 'Watermelon',
+  brandName = 'MelonUI',
   ctaHeading = 'Build your app in minutes',
   ctaSubtitle = 'Start building with our free tools and test models directly in your app.',
   getDemoLabel = 'GET A DEMO',
   getDemoHref = '#',
   signInLabel = 'SIGN IN FOR FREE',
   signInHref = '#',
-  heroImage = 'https://assets.watermelon.sh/footer-23-bg.avif',
+  heroImage = '/media/placeholder-preview.svg',
   heroAlt = 'Person standing in a sunlit flower field at golden hour',
   emailPlaceholder = 'Enter Your Email',
   subscribeLabel = 'Subscribe',

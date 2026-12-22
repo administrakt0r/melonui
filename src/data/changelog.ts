@@ -64,11 +64,11 @@ export const changelogData: ChangelogEntry[] = [
             tags: ['ai', 'openapi', 'sitemap', 'developers'],
           },
           {
-            text: 'Shipped structured catalog APIs and machine-readable JSON error responses so agents can inspect Watermelon content without scraping the interface.',
+            text: 'Shipped structured catalog APIs and machine-readable JSON error responses so agents can inspect MelonUI content without scraping the interface.',
             tags: ['api', 'json', 'catalog'],
           },
           {
-            text: 'Added Watermelon MCP support for local workflows and a Cloudflare Worker deployment path for hosted MCP.',
+            text: 'Added MelonUI MCP support for local workflows and a Cloudflare Worker deployment path for hosted MCP.',
             tags: ['mcp', 'cloudflare', 'workers'],
           },
         ],
@@ -275,10 +275,10 @@ export const changelogData: ChangelogEntry[] = [
         ],
       },
       {
-        title: 'Watermelon UI Landing Launch',
+        title: 'MelonUI Landing Launch',
         items: [
           {
-            text: 'Released the official Watermelon UI landing page, showcasing the component registry, dashboards, templates, and design system.',
+            text: 'Released the official MelonUI landing page, showcasing the component registry, dashboards, templates, and design system.',
           },
         ],
       },
@@ -582,7 +582,7 @@ export const changelogData: ChangelogEntry[] = [
         title: 'Launch',
         items: [
           {
-            text: 'Watermelon UI is now live with a comprehensive collection of React components.',
+            text: 'MelonUI is now live with a comprehensive collection of React components.',
           },
           {
             text: 'launched with 85+ components in the initial release.',
@@ -694,7 +694,7 @@ export const changelogData: ChangelogEntry[] = [
         title: 'Initial Launch',
         items: [
           {
-            text: 'Watermelon UI is now live with a comprehensive collection of React components, dashboards, and blocks.',
+            text: 'MelonUI is now live with a comprehensive collection of React components, dashboards, and blocks.',
           },
         ],
       },
