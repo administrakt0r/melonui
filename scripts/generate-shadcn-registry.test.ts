@@ -1,16 +1,21 @@
 import { afterAll, describe, expect, it } from 'bun:test';
-import { mkdir, readFile, rm } from 'node:fs/promises';
+import { mkdir, readFile, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
-import { fetchUpstreamRegistryItems, generateShadcnRegistry } from './generate-shadcn-registry';
+import {
+  generateShadcnRegistry,
+  loadVendoredRegistryItems,
+} from './generate-shadcn-registry';
 
 const testDirectory = path.join(import.meta.dir, '.registry-test-output');
+const vendorTestDirectory = path.join(import.meta.dir, '.vendor-test-fixture');
 
 afterAll(async () => {
   await rm(testDirectory, { recursive: true, force: true });
+  await rm(vendorTestDirectory, { recursive: true, force: true });
 });
 
 describe('generateShadcnRegistry', () => {
-  it('builds installable original and base variants from maintained components', async () => {
+  it('builds installable original and base variants under components/melonui', async () => {
     await mkdir(testDirectory, { recursive: true });
     const { items, manifest } = await generateShadcnRegistry(
       testDirectory,
@@ -18,7 +23,8 @@ describe('generateShadcnRegistry', () => {
     );
 
     expect(items).toHaveLength(778);
-    expect(manifest.name).toBe('watermelon');
+    expect(manifest.name).toBe('melonui');
+    expect(manifest.homepage).toBe('https://melonui.pages.dev');
 
     const item = JSON.parse(
       await readFile(
@@ -32,9 +38,7 @@ describe('generateShadcnRegistry', () => {
     expect(item.dependencies).toEqual(
       expect.arrayContaining(['lucide-react', 'motion', 'react-icons', 'react-use-measure']),
     );
-    expect(item.files[0].path).toBe(
-      'components/watermelon/card-split-accordian.tsx',
-    );
+    expect(item.files[0].path).toBe('components/melonui/card-split-accordian.tsx');
     expect(item.files[0].content).toContain('export const AccordionApp');
 
     const baseComponent = JSON.parse(
@@ -52,16 +56,14 @@ describe('generateShadcnRegistry', () => {
       path.join(testDirectory, 'registry-root.json'),
     );
 
-    // the shadcn CLI swaps `registry` into the registered `/r/{name}.json`
-    // url, so the catalog has to exist at that path and not only at the root
     const catalog = JSON.parse(
       await readFile(path.join(testDirectory, 'registry.json'), 'utf8'),
     );
 
-    expect(catalog.name).toBe('watermelon');
+    expect(catalog.name).toBe('melonui');
+    expect(catalog.homepage).toBe('https://melonui.pages.dev');
     expect(catalog.$schema).toBe('https://ui.shadcn.com/schema/registry.json');
     expect(catalog.items).toHaveLength(manifest.items.length);
-    // Registry directory rule: catalog files must not carry `content`.
     for (const item of catalog.items) {
       for (const file of item.files ?? []) expect(file).not.toHaveProperty('content');
     }
@@ -72,25 +74,44 @@ describe('generateShadcnRegistry', () => {
     expect(root).toEqual(catalog);
   });
 
-  it('publishes upstream dashboards and blocks without overriding local items', async () => {
-    const upstream: Record<string, object> = {
-      'registry.json': { items: [{ name: 'medesk-dashboard' }, { name: 'accordion-1' }] },
-      'medesk-dashboard.json': { name: 'medesk-dashboard', type: 'registry:block', files: [] },
-    };
-    const server = Bun.serve({
-      port: 0,
-      fetch(request) {
-        const file = upstream[new URL(request.url).pathname.slice(1)];
-        return file ? Response.json(file) : new Response('Not found', { status: 404 });
-      },
-    });
+  it('loads vendored dashboards and blocks offline without overriding local items', async () => {
+    await mkdir(vendorTestDirectory, { recursive: true });
+    await writeFile(
+      path.join(vendorTestDirectory, 'registry.json'),
+      JSON.stringify({ items: [{ name: 'medesk-dashboard' }] }),
+    );
+    await writeFile(
+      path.join(vendorTestDirectory, 'accordion-1.json'),
+      JSON.stringify({ name: 'accordion-1', type: 'registry:component', files: [] }),
+    );
+    await writeFile(
+      path.join(vendorTestDirectory, 'medesk-dashboard.json'),
+      JSON.stringify({
+        name: 'medesk-dashboard',
+        type: 'registry:block',
+        title: 'Watermelon UI Medesk',
+        registryDependencies: ['https://registry.watermelon.sh/r/shared.json'],
+        files: [
+          {
+            path: 'components/watermelon-ui/medesk.tsx',
+            type: 'registry:component',
+            content: 'export const Brand = "Watermelon UI";',
+          },
+        ],
+      }),
+    );
 
-    try {
-      const items = await fetchUpstreamRegistryItems(new Set(['accordion-1']), server.url.origin);
+    const items = await loadVendoredRegistryItems(
+      new Set(['accordion-1']),
+      vendorTestDirectory,
+    );
 
-      expect(items.map((item) => item.name)).toEqual(['medesk-dashboard']);
-    } finally {
-      server.stop();
-    }
+    expect(items.map((item) => item.name)).toEqual(['medesk-dashboard']);
+    expect(items[0].title).toBe('MelonUI Medesk');
+    expect(items[0].registryDependencies).toEqual([
+      'https://melonui.pages.dev/r/shared.json',
+    ]);
+    expect(items[0].files?.[0].path).toBe('components/melonui/medesk.tsx');
+    expect(items[0].files?.[0].content).toContain('"MelonUI"');
   });
 });

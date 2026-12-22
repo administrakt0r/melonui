@@ -1,6 +1,12 @@
 import { mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import matter from 'gray-matter';
+import {
+  BRAND_NAME,
+  REGISTRY_NAME,
+  SITE_URL,
+  transformRegistryItem,
+} from './melonui-transform';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const REGISTRY_CONTENT_DIRECTORY = path.join(
@@ -15,18 +21,17 @@ const BASE_COMPONENT_DIRECTORY = path.join(
   ROOT,
   'src/data/contents/components',
 );
+const VENDORED_REGISTRY_DIRECTORY = path.join(
+  ROOT,
+  'vendor/upstream-registry/r',
+);
 const OUTPUT_DIRECTORY = path.join(ROOT, 'public/r');
 const REGISTRY_MANIFEST_PATH = path.join(ROOT, 'public/registry.json');
 
-// Dashboards, blocks and templates are built in the watermellon-registry repo.
-// registry.watermelon.sh is served by this worker, so those items have to be
-// published here too or their install commands 404.
-const UPSTREAM_REGISTRY_URL =
-  process.env.WATERMELON_UPSTREAM_REGISTRY_URL ??
-  'https://raw.githubusercontent.com/WatermelonCorp/watermellon-registry/main/public/r';
-const UPSTREAM_FETCH_CONCURRENCY = 16;
-
-type UpstreamRegistryItem = { name: string } & Record<string, unknown>;
+type RawRegistryItem = {
+  name: string;
+  files?: Array<{ path: string; type: string; content?: string; target?: string }>;
+} & Record<string, unknown>;
 
 type RegistryItem = {
   $schema: string;
@@ -95,34 +100,45 @@ async function buildBaseComponentItems() {
   const directories = await readdir(BASE_COMPONENT_DIRECTORY, { withFileTypes: true });
   const items: RegistryItem[] = [];
 
-  for (const directory of directories.filter((entry) => entry.isDirectory()).sort((left, right) => left.name.localeCompare(right.name))) {
+  for (const directory of directories
+    .filter((entry) => entry.isDirectory())
+    .sort((left, right) => left.name.localeCompare(right.name))) {
     const componentDirectory = path.join(BASE_COMPONENT_DIRECTORY, directory.name);
     const indexSource = await readFile(path.join(componentDirectory, 'index.ts'), 'utf8');
     const configSource = await readFile(path.join(componentDirectory, 'config.ts'), 'utf8');
-    const categoryDescription = quotedValue(configSource, 'description') ?? `${directory.name} component variants.`;
-    const variantPattern = /id:\s*['"]([^'"]+)['"][\s\S]*?title:\s*['"]([^'"]+)['"][\s\S]*?cli:\s*['"]([^'"]+)['"]/g;
+    const categoryDescription =
+      quotedValue(configSource, 'description') ?? `${directory.name} component variants.`;
+    const variantPattern =
+      /id:\s*['"]([^'"]+)['"][\s\S]*?title:\s*['"]([^'"]+)['"][\s\S]*?cli:\s*['"]([^'"]+)['"]/g;
 
     for (const match of indexSource.matchAll(variantPattern)) {
       const [, id, title, installCommand] = match;
       const name = installCommand.match(/\/r\/([^\s]+)\.json/)?.[1] ?? id;
       const variantNumber = Number(id.match(/(\d+)$/)?.[1]);
-      const source = await readFile(path.join(componentDirectory, `variant-${variantNumber}.tsx`), 'utf8');
+      const source = await readFile(
+        path.join(componentDirectory, `variant-${variantNumber}.tsx`),
+        'utf8',
+      );
       const registryDependencies = registryDependenciesFromSource(source);
 
-      items.push({
-        $schema: 'https://ui.shadcn.com/schema/registry-item.json',
-        name,
-        type: 'registry:component',
-        title,
-        description: `${title}. ${categoryDescription}`,
-        dependencies: dependenciesFromSource(source),
-        ...(registryDependencies.length ? { registryDependencies } : {}),
-        files: [{
-          path: `components/watermelon/${name}.tsx`,
+      items.push(
+        transformRegistryItem({
+          $schema: 'https://ui.shadcn.com/schema/registry-item.json',
+          name,
           type: 'registry:component',
-          content: source,
-        }],
-      });
+          title,
+          description: `${title}. ${categoryDescription}`,
+          dependencies: dependenciesFromSource(source),
+          ...(registryDependencies.length ? { registryDependencies } : {}),
+          files: [
+            {
+              path: `components/melonui/${name}.tsx`,
+              type: 'registry:component',
+              content: source,
+            },
+          ],
+        }),
+      );
     }
   }
 
@@ -145,43 +161,48 @@ export async function buildRegistryItems() {
       const original = await readComponentVariant(slug, 'original');
       const base = await readComponentVariant(slug, 'base');
       const dependencies = dependenciesFromSource(`${original}\n${base}`);
-      const registryDependencies = original.includes("@/lib/utils") || base.includes("@/lib/utils")
-        ? ['utils']
-        : undefined;
+      const registryDependencies =
+        original.includes('@/lib/utils') || base.includes('@/lib/utils')
+          ? ['utils']
+          : undefined;
 
-      items.push({
-        $schema: 'https://ui.shadcn.com/schema/registry-item.json',
-        name: slug,
-        type: 'registry:component',
-        title: metadata.title ?? slug,
-        description: metadata.description ?? `Watermelon UI component: ${slug}.`,
-        dependencies,
-        ...(registryDependencies ? { registryDependencies } : {}),
-        files: [
-          {
-            path: `components/watermelon/${slug}.tsx`,
-            type: 'registry:component',
-            content: original,
-          },
-        ],
-      });
+      items.push(
+        transformRegistryItem({
+          $schema: 'https://ui.shadcn.com/schema/registry-item.json',
+          name: slug,
+          type: 'registry:component',
+          title: metadata.title ?? slug,
+          description: metadata.description ?? `${BRAND_NAME} component: ${slug}.`,
+          dependencies,
+          ...(registryDependencies ? { registryDependencies } : {}),
+          files: [
+            {
+              path: `components/melonui/${slug}.tsx`,
+              type: 'registry:component',
+              content: original,
+            },
+          ],
+        }),
+      );
 
-      items.push({
-        $schema: 'https://ui.shadcn.com/schema/registry-item.json',
-        name: `${slug}-base`,
-        type: 'registry:component',
-        title: `${metadata.title ?? slug} (base)`,
-        description: `Theme-ready base variant of ${metadata.description ?? slug}.`,
-        dependencies,
-        ...(registryDependencies ? { registryDependencies } : {}),
-        files: [
-          {
-            path: `components/watermelon/${slug}.tsx`,
-            type: 'registry:component',
-            content: base,
-          },
-        ],
-      });
+      items.push(
+        transformRegistryItem({
+          $schema: 'https://ui.shadcn.com/schema/registry-item.json',
+          name: `${slug}-base`,
+          type: 'registry:component',
+          title: `${metadata.title ?? slug} (base)`,
+          description: `Theme-ready base variant of ${metadata.description ?? slug}.`,
+          dependencies,
+          ...(registryDependencies ? { registryDependencies } : {}),
+          files: [
+            {
+              path: `components/melonui/${slug}.tsx`,
+              type: 'registry:component',
+              content: base,
+            },
+          ],
+        }),
+      );
     } catch (error) {
       if ((error as NodeJS.ErrnoException).code !== 'ENOENT') throw error;
     }
@@ -190,36 +211,37 @@ export async function buildRegistryItems() {
   return [...items, ...(await buildBaseComponentItems())];
 }
 
-async function fetchJson<T>(url: string): Promise<T> {
-  const response = await fetch(url);
-
-  if (!response.ok) {
-    throw new Error(`Failed to fetch ${url}: ${response.status} ${response.statusText}`);
+// Loads vendored dashboard, block, and template registry items from disk
+// so builds never depend on external GitHub or upstream hosts being online.
+export async function loadVendoredRegistryItems(
+  excludeNames: Set<string>,
+  vendorDirectory = VENDORED_REGISTRY_DIRECTORY,
+) {
+  let entries: string[];
+  try {
+    entries = await readdir(vendorDirectory);
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException).code === 'ENOENT') {
+      return [];
+    }
+    throw error;
   }
 
-  return response.json() as Promise<T>;
-}
+  const jsonFiles = entries
+    .filter((file) => file.endsWith('.json') && file !== 'registry.json')
+    .sort();
+  const items: RawRegistryItem[] = [];
 
-// Items maintained in this repo win over upstream items with the same name.
-export async function fetchUpstreamRegistryItems(
-  excludeNames: Set<string>,
-  baseUrl = UPSTREAM_REGISTRY_URL,
-) {
-  const catalog = await fetchJson<{ items: Array<{ name: string }> }>(
-    `${baseUrl}/registry.json`,
-  );
-  const names = catalog.items
-    .map((item) => item.name)
-    .filter((name) => !excludeNames.has(name));
-  const items: UpstreamRegistryItem[] = [];
+  for (const filename of jsonFiles) {
+    const raw = JSON.parse(
+      await readFile(path.join(vendorDirectory, filename), 'utf8'),
+    ) as RawRegistryItem;
 
-  for (let index = 0; index < names.length; index += UPSTREAM_FETCH_CONCURRENCY) {
-    const batch = names.slice(index, index + UPSTREAM_FETCH_CONCURRENCY);
-    items.push(
-      ...(await Promise.all(
-        batch.map((name) => fetchJson<UpstreamRegistryItem>(`${baseUrl}/${name}.json`)),
-      )),
-    );
+    if (!raw?.name || excludeNames.has(raw.name)) {
+      continue;
+    }
+
+    items.push(transformRegistryItem(raw));
   }
 
   return items;
@@ -228,13 +250,22 @@ export async function fetchUpstreamRegistryItems(
 export async function generateShadcnRegistry(
   outputDirectory = OUTPUT_DIRECTORY,
   manifestPath = REGISTRY_MANIFEST_PATH,
-  { includeUpstream = false }: { includeUpstream?: boolean } = {},
+  {
+    includeVendored = false,
+    vendorDirectory = VENDORED_REGISTRY_DIRECTORY,
+  }: { includeVendored?: boolean; vendorDirectory?: string } = {},
 ) {
   const localItems = await buildRegistryItems();
-  const upstreamItems = includeUpstream
-    ? await fetchUpstreamRegistryItems(new Set(localItems.map((item) => item.name)))
+  const vendoredItems = includeVendored
+    ? await loadVendoredRegistryItems(
+        new Set(localItems.map((item) => item.name)),
+        vendorDirectory,
+      )
     : [];
-  const items: Array<RegistryItem | UpstreamRegistryItem> = [...localItems, ...upstreamItems];
+  const items: Array<RegistryItem | RawRegistryItem> = [
+    ...localItems,
+    ...vendoredItems,
+  ];
 
   await rm(outputDirectory, { recursive: true, force: true });
   await mkdir(outputDirectory, { recursive: true });
@@ -248,14 +279,10 @@ export async function generateShadcnRegistry(
     ),
   );
 
-  // The catalog lists items without file contents: the shadcn registry
-  // directory requires that `files` in registry.json carry no `content`
-  // (https://ui.shadcn.com/docs/registry/registry-index). Each item's own
-  // <name>.json keeps its content, which is what `shadcn add` downloads.
   const manifest = {
     $schema: 'https://ui.shadcn.com/schema/registry.json',
-    name: 'watermelon',
-    homepage: 'https://ui.watermelon.sh',
+    name: REGISTRY_NAME,
+    homepage: SITE_URL,
     items: items.map((item) => ({
       ...item,
       files: item.files?.map(({ content: _content, ...file }) => file),
@@ -264,10 +291,6 @@ export async function generateShadcnRegistry(
 
   const serialisedManifest = `${JSON.stringify(manifest, null, 2)}\n`;
 
-  // The registry is published as `<origin>/r/{name}.json`, and the shadcn
-  // CLI resolves the catalog by substituting `registry` for `{name}`. The
-  // manifest therefore has to sit beside the items as well as at the root,
-  // or `/r/registry.json` 404s while every item resolves fine.
   await Promise.all([
     writeFile(manifestPath, serialisedManifest),
     writeFile(path.join(outputDirectory, 'registry.json'), serialisedManifest),
@@ -277,8 +300,12 @@ export async function generateShadcnRegistry(
 }
 
 if (import.meta.main) {
-  const { items } = await generateShadcnRegistry(OUTPUT_DIRECTORY, REGISTRY_MANIFEST_PATH, {
-    includeUpstream: process.env.WATERMELON_SKIP_UPSTREAM_REGISTRY !== '1',
-  });
-  console.log(`Generated ${items.length} Watermelon shadcn registry items.`);
+  const { items } = await generateShadcnRegistry(
+    OUTPUT_DIRECTORY,
+    REGISTRY_MANIFEST_PATH,
+    {
+      includeVendored: process.env.MELONUI_SKIP_VENDORED_REGISTRY !== '1',
+    },
+  );
+  console.log(`Generated ${items.length} ${BRAND_NAME} shadcn registry items.`);
 }
