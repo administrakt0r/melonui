@@ -29,14 +29,14 @@ export default function Hero30({
   subtitle = 'Designed to bring calm, clarity, and effortless\nelegance into your everyday digital experience.',
   customersText = '+20K Happy Customers',
   avatars = [
-    '/media/avatar-ben.svg',
-    '/media/avatar-alex.svg',
-    '/media/avatar-olivia.svg',
-    '/media/avatar-mia.svg',
+    '/media/assets/wm_ben.png',
+    '/media/assets/wm_alex.png',
+    '/media/assets/wm_olivia.png',
+    '/media/assets/wm_mia.png',
   ],
   primaryActionText = 'Discover More',
   secondaryActionText = 'Watch Demo',
-  backgroundImage = '/media/hero/hero-41.webp',
+  backgroundImage = '/media/assets/footer-30.avif',
 }: Hero30Props) {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const navItems = ['Journey', 'Our Story', 'What We Offer', 'Connect'];

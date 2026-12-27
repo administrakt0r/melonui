@@ -165,7 +165,7 @@ export default function Footer23({
   getDemoHref = '#',
   signInLabel = 'SIGN IN FOR FREE',
   signInHref = '#',
-  heroImage = '/media/placeholder-preview.svg',
+  heroImage = '/media/assets/footer-23-bg.avif',
   heroAlt = 'Person standing in a sunlit flower field at golden hour',
   emailPlaceholder = 'Enter Your Email',
   subscribeLabel = 'Subscribe',

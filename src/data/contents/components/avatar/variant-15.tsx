@@ -11,19 +11,19 @@ type Profile = {
 
 const avatars: readonly Profile[] = [
   {
-    src: '/media/avatar-ben.svg',
+    src: '/media/assets/wm_ben.png',
     name: 'Mark',
   },
   {
-    src: '/media/avatar-olivia.svg',
+    src: '/media/assets/wm_olivia.png',
     name: 'Olivia',
   },
   {
-    src: '/media/placeholder-preview.svg',
+    src: '/media/assets/wm_josh.png',
     name: 'Josh',
   },
   {
-    src: '/media/avatar-emma.svg',
+    src: '/media/assets/wm_emma.png',
     name: 'Emma',
   },
 ] as const;

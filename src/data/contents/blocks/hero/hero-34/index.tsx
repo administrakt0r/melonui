@@ -80,7 +80,7 @@ export default function Hero34() {
     <div className="relative min-h-screen w-full overflow-hidden font-sans antialiased selection:bg-green-200 selection:text-green-900">
       <div className="pointer-events-none absolute inset-0 z-0 overflow-hidden">
         <img
-          src="/media/hero/hero-34.webp"
+          src="/media/assets/hero-34-bg.avif"
           alt="Nature landscape"
           className="h-full w-full object-cover"
         />
@@ -145,10 +145,10 @@ export default function Hero34() {
             >
               <div className="flex -space-x-2.5">
                 {[
-                  '/media/avatar-ben.svg',
-                  '/media/avatar-alex.svg',
-                  '/media/avatar-olivia.svg',
-                  '/media/avatar-mia.svg',
+                  '/media/assets/wm_ben.png',
+                  '/media/assets/wm_alex.png',
+                  '/media/assets/wm_olivia.png',
+                  '/media/assets/wm_mia.png',
                 ].map((src, i) => (
                   <div
                     key={i}

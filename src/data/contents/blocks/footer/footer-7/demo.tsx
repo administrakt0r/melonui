@@ -43,7 +43,7 @@ export default function Footer7Demo() {
         inputPlaceholder="Enter your email"
         buttonText="Stay Updated"
         buttonIcon={<FaArrowRight />}
-        backgroundImage="/media/placeholder-preview.svg"
+        backgroundImage="/media/assets/footer-7-bg.avif"
         linkGroups={linkGroups}
         brandWatermark="MelonUI."
       />

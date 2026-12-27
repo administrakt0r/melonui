@@ -47,14 +47,14 @@ function BrowserMockup({ children, url }: { children: React.ReactNode; url: stri
 }
 
 const IMAGES = [
-  "/media/placeholder-preview.svg",
-  "/media/placeholder-preview.svg",
-  "/media/placeholder-preview.svg",
-  "/media/placeholder-preview.svg",
-  "/media/placeholder-preview.svg",
-  "/media/placeholder-preview.svg",
-  "/media/placeholder-preview.svg",
-  "/media/placeholder-preview.svg"
+  "/media/assets/lp-hero-01.avif",
+  "/media/assets/lp-footer-01.avif",
+  "/media/assets/lp-hero-02.avif",
+  "/media/assets/lp-footer-02.avif",
+  "/media/assets/lp-hero-03.avif",
+  "/media/assets/lp-footer-03.avif",
+  "/media/assets/lp-hero-05.avif",
+  "/media/assets/lp-hero-04.avif"
 ];
 
 export default function TemplateBento() {

@@ -34,7 +34,7 @@ export default function Footer9Demo() {
         heading={'Ready to Build\nSomething Great?'}
         email="hello@melonui.studio"
         emailHref="mailto:hello@melonui.studio"
-        backgroundImage="/media/placeholder-preview.svg"
+        backgroundImage="/media/assets/footer-9-bg.avif"
         socialLinks={socialLinks}
         brandLogo={
           <a

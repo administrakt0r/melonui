@@ -20,7 +20,7 @@ export default function Demo() {
           </>
         }
         primaryActionText="Book a demo"
-        backgroundImage="/media/hero/hero-32.webp"
+        backgroundImage="/media/assets/hero-32-bg.avif"
       />
     </div>
   );

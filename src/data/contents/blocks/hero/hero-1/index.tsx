@@ -164,7 +164,7 @@ export default function Hero1({
                 className="absolute bottom-0 left-0 w-full sm:w-[85%] md:w-[65%] h-[80%] md:h-[75%] pointer-events-none select-none z-0 overflow-hidden"
             >
                 <img
-                    src={"/media/hero/hero-31.webp"}
+                    src={"/media/assets/hero-1.avif"}
                     alt="Purple grid structure background"
                     className="absolute inset-0 h-full w-full object-cover object-bottom-left opacity-90"
                 />

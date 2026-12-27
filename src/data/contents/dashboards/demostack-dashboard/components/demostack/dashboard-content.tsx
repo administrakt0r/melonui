@@ -22,19 +22,19 @@ const dashboardActions = [
   {
     title: 'Create a Demostack',
     description: 'Record an example Demostack in under 2 minutes',
-    image: '/media/placeholder-preview.svg',
+    image: '/media/assets/components/bg-element-wave.webp',
     icon: DashboardFolderPlusIcon,
   },
   {
     title: 'Interactive Tutorial',
     description: 'Get a high-level platform overview in a few clicks',
-    image: '/media/placeholder-preview.svg',
+    image: '/media/assets/components/bg-element-neon.webp',
     icon: DashboardVideoIcon,
   },
   {
     title: 'Explore Gallery',
     description: 'Get inspired with examples and use cases',
-    image: '/media/placeholder-preview.svg',
+    image: '/media/assets/components/bg-element-sky.webp',
     icon: DashboardImagesIcon,
   },
 ] as const;
@@ -43,22 +43,22 @@ const dashboardTips = [
   {
     title: 'Use case tips from the CEO',
     description: 'Our high-level recommendation',
-    image: '/media/placeholder-preview.svg',
+    image: '/media/assets/components/demostack-tip-1.webp',
   },
   {
     title: 'Personalized outbound',
     description: 'Use variables to send personalized demos at scale',
-    image: '/media/placeholder-preview.svg',
+    image: '/media/assets/components/demostack-tip-2.webp',
   },
   {
     title: 'Tradeshow and expo demos',
     description: 'Include in email sequences or follow-ups',
-    image: '/media/placeholder-preview.svg',
+    image: '/media/assets/components/demostack-tip-3.webp',
   },
   {
     title: 'Modular onboarding emails',
     description: 'Include in email sequences or follow-ups',
-    image: '/media/placeholder-preview.svg',
+    image: '/media/assets/components/demostack-tip-4.webp',
   },
 ] as const;
 

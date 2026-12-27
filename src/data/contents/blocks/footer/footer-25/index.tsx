@@ -8,7 +8,7 @@ export default function Footer25() {
       {/* Background Image & Overlay */}
       <div className="absolute inset-0 z-0">
         <img
-          src="/media/placeholder-preview.svg"
+          src="/media/assets/footer-24.avif"
           alt="Vibrant Gradient Background"
           className="absolute inset-0 h-full w-full object-cover object-bottom"
         />

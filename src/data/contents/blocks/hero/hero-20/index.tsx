@@ -199,7 +199,7 @@ export default function Hero20({
   trustLabel = 'Trusted By Leading Brands',
   trustItems = trustItemsDefault,
   brandMarks = brandMarksDefault,
-  backgroundImage = '/media/hero/hero-31.webp',
+  backgroundImage = '/media/assets/hero-21-bg.avif',
 }: Hero20Props) {
   return (
     <section className="relative isolate min-h-screen overflow-hidden bg-sky-600 font-sans text-white antialiased">

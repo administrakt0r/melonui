@@ -86,7 +86,7 @@ export default function Hero16({
   secondaryCtaHref = '#',
   demoLabel = 'Book Demo',
   demoHref = '#',
-  backgroundImage = '/media/hero/scene-3.webp',
+  backgroundImage = '/media/assets/hero-16-bg.avif',
 }: Hero16Props) {
   return (
     <section className="relative isolate flex min-h-screen w-full overflow-hidden bg-slate-950 text-white antialiased">

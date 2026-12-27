@@ -50,7 +50,7 @@ export default function Hero4({
     secondaryCtaLabel = 'Watch Demo',
     secondaryCtaHref = '#',
     achievementText = "We've completed over 100+ landmark projects",
-    backgroundImage = '/media/hero/hero-43.webp',
+    backgroundImage = '/media/assets/hero-5.avif',
 }: Hero4Props) {
 
     const line1Words = headingLine1.split(' ');
@@ -307,7 +307,7 @@ export default function Hero4({
                             {["wm_alex.png", "wm_olivia.png", "wm_mia.png"].map((i) => (
                                 <div key={i} className="w-7 h-7 md:w-8 md:h-8 rounded-full border-2 border-[#0d0b0f] bg-white/5 backdrop-blur-md overflow-hidden relative">
                                     <img 
-                                        src={`/media/avatar-${['ben', 'alex', 'olivia', 'mia', 'emma'][(Number(i) || 0) % 5]}.svg`} 
+                                        src={`/media/assets/${i}`} 
                                         alt="User avatar" 
                                         className="absolute inset-0 h-full w-full object-cover opacity-80" 
                                     />

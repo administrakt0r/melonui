@@ -25,7 +25,7 @@ export default function Hero13Demo() {
         secondaryCtaLabel="Watch Demo"
         secondaryCtaHref="#"
         achievementText="We've completed over 100+ landmark projects"
-        backgroundImage="/media/hero/hero-43.webp"
+        backgroundImage="/media/assets/hero-5.avif"
       />
     </div>
   );

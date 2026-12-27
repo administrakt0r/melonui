@@ -10,7 +10,7 @@ export default function Footer29Demo() {
         brandName="MelonUI"
         newsletterPlaceholder="Enter Your Email"
         newsletterButtonText="Subscribe"
-        backgroundImage="/media/placeholder-preview.svg"
+        backgroundImage="/media/assets/bg-footer-29.avif"
         linkGroups={[
           {
             title: 'SOLUTIONS',

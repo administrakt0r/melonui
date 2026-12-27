@@ -51,7 +51,7 @@ export default function Footer26() {
       <div className="relative flex-1 flex flex-col justify-end w-full">
         <div className="relative w-full">
           <img
-            src="/media/placeholder-preview.svg"
+            src="/media/assets/footer-25.avif"
             alt="Sunset over the ocean"
             className="h-auto w-full object-cover"
           />

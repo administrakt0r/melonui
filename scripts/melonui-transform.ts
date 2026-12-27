@@ -1,9 +1,14 @@
+import { existsSync } from 'node:fs';
+import path from 'node:path';
+
 export const SITE_URL = 'https://melonui.pages.dev';
 export const REPO_URL = 'https://github.com/administrakt0r/melonui';
 export const BRAND_NAME = 'MelonUI';
 export const REGISTRY_NAME = 'melonui';
 export const REGISTRY_NAMESPACE = '@melonui';
 export const CONTACT_EMAIL = 'hello@melonui.pages.dev';
+
+const LOCAL_ASSETS_DIR = path.resolve(import.meta.dirname, '../public/media/assets');
 
 const AVATAR_ASSET_MAP: Record<string, string> = {
   'wm_ben.png': `${SITE_URL}/media/avatar-ben.svg`,
@@ -15,7 +20,24 @@ const AVATAR_ASSET_MAP: Record<string, string> = {
   'avatar-17.png': `${SITE_URL}/media/avatar-alex.svg`,
 };
 
+function hasLocalAsset(assetPath: string): boolean {
+  let decoded = assetPath;
+  try {
+    decoded = decodeURIComponent(assetPath);
+  } catch {
+    // keep raw path if malformed escape
+  }
+  const resolved = path.resolve(LOCAL_ASSETS_DIR, decoded);
+  if (!resolved.startsWith(LOCAL_ASSETS_DIR + path.sep)) {
+    return false;
+  }
+  return existsSync(resolved);
+}
+
 function rewriteAssetUrl(match: string, assetPath: string): string {
+  if (hasLocalAsset(assetPath)) {
+    return `${SITE_URL}/media/assets/${assetPath}`;
+  }
   const filename = assetPath.split('/').pop() ?? '';
   if (filename in AVATAR_ASSET_MAP) {
     return AVATAR_ASSET_MAP[filename];
@@ -36,7 +58,11 @@ function rewriteAssetUrl(match: string, assetPath: string): string {
 export function transformRegistryText(input: string): string {
   let out = input;
 
-  // 1. Dead asset CDN URLs -> local /media placeholders served from melonui.pages.dev
+  // 1. Upstream asset CDN URLs -> self-hosted /media/assets (with fallback placeholders for unvendored files)
+  out = out.replace(
+    /https?:\/\/assets\.watermelon\.sh\/(lp-hero-)?(?=\$\{)/gi,
+    (_m, prefix: string | undefined) => `${SITE_URL}/media/assets/${prefix ?? ''}`,
+  );
   out = out.replace(
     /https?:\/\/assets\.watermelon\.sh\/([a-zA-Z0-9._/%-]+)/gi,
     rewriteAssetUrl,

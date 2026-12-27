@@ -60,7 +60,7 @@ export default function Auth12() {
       <div className="relative hidden w-full flex-col p-4 lg:flex lg:min-h-screen lg:w-1/2">
         <div className="relative h-full w-full overflow-hidden rounded-[24px] bg-neutral-100 shadow-xl">
           <img
-            src="/media/placeholder-preview.svg"
+            src="/media/assets/auth-12.avif"
             alt="Abstract wavy gradient"
             className="absolute inset-0 h-full w-full object-cover"
           />

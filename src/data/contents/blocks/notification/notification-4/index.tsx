@@ -50,7 +50,7 @@ const defaultGroups: NotificationGroup[] = [
         source: {
           name: 'Ava Patel',
           initials: 'AP',
-          avatar: '/media/avatar-mia.svg',
+          avatar: '/media/assets/wm_mia.png',
         },
         title: 'Ava approved the launch checklist',
         subtitle: 'Mobile onboarding release',
@@ -62,7 +62,7 @@ const defaultGroups: NotificationGroup[] = [
         source: {
           name: 'Mateo Cruz',
           initials: 'MC',
-          avatar: '/media/avatar-alex.svg',
+          avatar: '/media/assets/wm_alex.png',
         },
         title: 'Mateo assigned a priority review',
         subtitle: 'Security handoff notes',
@@ -102,7 +102,7 @@ const defaultGroups: NotificationGroup[] = [
         source: {
           name: 'Iris Chen',
           initials: 'IC',
-          avatar: '/media/avatar-emma.svg',
+          avatar: '/media/assets/wm_emma.png',
         },
         title: 'Iris moved the audit task forward',
         subtitle: 'Compliance queue',

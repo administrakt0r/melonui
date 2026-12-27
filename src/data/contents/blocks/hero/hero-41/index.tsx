@@ -123,7 +123,7 @@ export default function Hero41() {
           style={{ height: "68%" }}
         >
           <img
-            src="/media/hero/hero-41.webp"
+            src="/media/assets/bg-hero-41.avif"
             alt="Peaceful winter landscape with snowy pine trees, mountains, and a cozy cabin"
             className="h-full w-full object-cover object-top"
           />

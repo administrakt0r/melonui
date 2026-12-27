@@ -20,9 +20,9 @@ import {
 import { Switch } from '@/components/base-ui/switch';
 
 const people = [
-  '/media/avatar-alex.svg',
-  '/media/avatar-ben.svg',
-  '/media/placeholder-preview.svg',
+  '/media/assets/wm_alex.png',
+  '/media/assets/wm_ben.png',
+  '/media/assets/wm_josh.png',
 ];
 
 const sessions = [

@@ -25,7 +25,7 @@ export default function Footer8Demo() {
         tagline="Let's build something great"
         email="hello@melonui.pages.dev"
         emailHref="mailto:hello@melonui.pages.dev"
-        backgroundImage="/media/placeholder-preview.svg"
+        backgroundImage="/media/assets/footer-8-bg.avif"
         personInfo={{
           name: 'Elena Vasquez',
           role: 'Creative Director',

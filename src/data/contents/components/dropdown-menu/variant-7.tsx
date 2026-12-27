@@ -20,28 +20,28 @@ import {
 
 const members = [
   {
-    src: '/media/avatar-alex.svg',
+    src: '/media/assets/wm_alex.png',
     fallback: 'AX',
     name: 'Alex',
     role: 'Frontend Engineer',
     status: 'online',
   },
   {
-    src: '/media/avatar-ben.svg',
+    src: '/media/assets/wm_ben.png',
     fallback: 'BN',
     name: 'Ben',
     role: 'Platform Lead',
     status: 'online',
   },
   {
-    src: '/media/placeholder-preview.svg',
+    src: '/media/assets/wm_josh.png',
     fallback: 'JS',
     name: 'Josh',
     role: 'Fullstack Dev',
     status: 'offline',
   },
   {
-    src: '/media/avatar-olivia.svg',
+    src: '/media/assets/wm_olivia.png',
     fallback: 'OL',
     name: 'Olivia',
     role: 'React Core',

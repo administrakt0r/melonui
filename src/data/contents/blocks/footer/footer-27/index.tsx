@@ -145,7 +145,7 @@ export default function Footer27() {
     >
       <div className="relative w-full">
         <motion.img
-          src="/media/placeholder-preview.svg"
+          src="/media/assets/footer-25.avif"
           alt="Dramatic golden-hour sunset over a mountain lake surrounded by pine trees"
           variants={imageReveal}
           initial="hidden"

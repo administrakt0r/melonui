@@ -40,20 +40,20 @@ const defaultNavItems: Hero9NavItem[] = [
 
 const defaultAvatars: Hero9Avatar[] = [
   {
-    src: '/media/avatar-ben.svg',
+    src: '/media/assets/wm_ben.png',
     alt: 'MistPeak user',
   },
   {
-    src: '/media/avatar-alex.svg',
+    src: '/media/assets/wm_alex.png',
     alt: 'MistPeak user',
   },
   {
-    src: '/media/avatar-olivia.svg',
+    src: '/media/assets/wm_olivia.png',
     alt: 'MistPeak user',
   },
 ];
 
-const defaultBackground = '/media/hero/hero-39.webp';
+const defaultBackground = '/media/assets/hero-9-bg.avif';
 
 const headerVariants: Variants = {
   hidden: { opacity: 0, y: -18, filter: 'blur(8px)' },

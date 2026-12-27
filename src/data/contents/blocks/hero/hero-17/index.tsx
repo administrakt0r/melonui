@@ -102,7 +102,7 @@ export default function Hero17({
   signupLabel = 'Sign Up',
   signupHref = '#',
   scrollLabel = 'Scroll for Depth',
-  backgroundImage = '/media/hero/scene-4.webp',
+  backgroundImage = '/media/assets/hero-17-bg.avif',
 }: Hero17Props) {
   return (
     <section className="relative isolate min-h-screen overflow-hidden font-sans text-neutral-950 antialiased">

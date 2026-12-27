@@ -76,7 +76,7 @@ const defaultSocials: Footer16Social[] = [
   { label: 'LinkedIn', href: '#', icon: 'linkedin' },
 ];
 
-const backgroundUrl = '/media/placeholder-preview.svg';
+const backgroundUrl = '/media/assets/footer-16-bg.avif';
 
 const sectionVariants: Variants = {
   hidden: { opacity: 0 },

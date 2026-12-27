@@ -14,7 +14,7 @@ type Profile = {
 
 const profile: Profile = {
   name: 'Emma',
-  avatar: '/media/avatar-emma.svg',
+  avatar: '/media/assets/wm_emma.png',
   actionLabel: 'Invite',
 };
 

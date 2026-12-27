@@ -82,7 +82,7 @@ export default function Hero36() {
         className="pointer-events-none absolute inset-0 z-0 will-change-transform select-none"
       >
         <img
-          src="/media/hero/hero-36.webp"
+          src="/media/assets/bg-hero-36.avif"
           alt="Wildflower meadow with colorful flowers"
           className="h-full w-full object-cover object-bottom outline -outline-offset-1 outline-black/[0.06]"
         />

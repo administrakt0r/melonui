@@ -11,7 +11,7 @@ export const dashboardOverview = {
 }
 
 export const networkBasemapUrl =
-  "/media/placeholder-preview.svg"
+  "/media/assets/components/map-sample.png"
 
 export const workspaceCards: WorkspaceCard[] = [
   {

@@ -87,7 +87,7 @@ export function Hero5({
   primaryCtaHref = '#',
   secondaryCtaText = 'Begin Now',
   secondaryCtaHref = '#',
-  backgroundImage = '/media/hero/hero-35.webp',
+  backgroundImage = '/media/assets/hero-5-bg.avif',
   trustedTitle = 'Trusted By Leading Brands',
   trustedBrands = [
     { name: 'Google' },

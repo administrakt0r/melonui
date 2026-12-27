@@ -13,7 +13,7 @@ type Profile = {
 
 const profile: Profile = {
   name: 'Ben',
-  avatar: '/media/avatar-ben.svg',
+  avatar: '/media/assets/wm_ben.png',
   status: 'Available',
 };
 

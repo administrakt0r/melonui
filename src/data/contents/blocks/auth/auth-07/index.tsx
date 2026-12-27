@@ -200,7 +200,7 @@ export default function Auth7() {
       <div className="hidden lg:block lg:w-1/2 p-4">
         <div className="relative h-full w-full overflow-hidden rounded-[2rem]">
           <img
-            src="/media/placeholder-preview.svg"
+            src="/media/assets/auth-7.avif"
             alt="Cloudscape background"
             className="h-full w-full object-cover"
           />

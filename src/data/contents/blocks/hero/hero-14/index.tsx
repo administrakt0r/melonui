@@ -111,7 +111,7 @@ export default function Hero14({
   demoHref = '#',
   partnerEyebrow = 'Powering leading companies',
   partners = partnerLogosDefault,
-  backgroundImage = '/media/hero/scene-1.webp',
+  backgroundImage = '/media/assets/hero-14-bg.avif',
 }: Hero14Props) {
   return (
     <section className="relative isolate flex min-h-screen w-full overflow-hidden bg-slate-950 text-white antialiased">

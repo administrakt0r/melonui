@@ -95,7 +95,7 @@ export default function Hero18({
   searchAction = '#',
   ctaLabel = 'Book a call',
   ctaHref = '#',
-  backgroundImage = '/media/hero/scene-5.webp',
+  backgroundImage = '/media/assets/hero-18-bg.avif',
 }: Hero18Props) {
   return (
     <section className="relative isolate min-h-screen overflow-hidden bg-black font-sans text-white antialiased">

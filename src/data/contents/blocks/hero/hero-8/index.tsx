@@ -88,7 +88,7 @@ export function Hero8({
   videoText = 'Watch Video',
   videoHref = '#',
   scrollText = 'Scroll to Discover',
-  backgroundImage = '/media/hero/hero-38.webp',
+  backgroundImage = '/media/assets/hero-8-bg.avif',
 }: Hero8Props) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 

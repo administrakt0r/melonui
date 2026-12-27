@@ -147,7 +147,7 @@ const linkItem: Variants = {
 
 
 export function Footer13({
-  heroSrc = '/media/placeholder-preview.svg',
+  heroSrc = '/media/assets/footer-13-bg.avif',
   heroAlt = 'A serene mountain landscape at dusk with pine silhouettes',
   logoIcon,
   brandName = 'MelonUI',

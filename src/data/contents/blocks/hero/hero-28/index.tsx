@@ -7,10 +7,10 @@ import LogoIcon from '@/assets/logo-icon';
 
 
 const PLACEHOLDER_AVATARS = [
-  '/media/avatar-ben.svg',
-  '/media/avatar-alex.svg',
-  '/media/avatar-olivia.svg',
-  '/media/avatar-mia.svg',
+  '/media/assets/wm_ben.png',
+  '/media/assets/wm_alex.png',
+  '/media/assets/wm_olivia.png',
+  '/media/assets/wm_mia.png',
 ];
 
 interface Hero28Props {
@@ -34,7 +34,7 @@ export default function Hero28({
   primaryActionText = "Book a call",
   secondaryActionText = "Learn more",
   socialProofText = "200+ Brands Scaled",
-  backgroundImage = "/media/hero/hero-39.webp",
+  backgroundImage = "/media/assets/hero-28.webp",
 }: Hero28Props) {
   const [activeNav, setActiveNav] = useState("Products");
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);

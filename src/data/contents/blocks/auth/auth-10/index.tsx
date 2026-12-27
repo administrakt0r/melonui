@@ -68,7 +68,7 @@ export default function Auth10() {
       <div className="relative flex w-full flex-col justify-between overflow-hidden p-8 md:p-12 lg:w-1/2 min-h-[50vh] lg:min-h-screen">
         {/* Background Image */}
         <img
-          src="/media/placeholder-preview.svg"
+          src="/media/assets/auth-10.avif"
           alt="Abstract gradient background"
           className="absolute inset-0 h-full w-full object-cover"
         />

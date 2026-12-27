@@ -11,7 +11,7 @@ type Profile = {
 
 const profile: Profile = {
   name: 'Emma Thompson',
-  avatar: '/media/avatar-emma.svg',
+  avatar: '/media/assets/wm_emma.png',
 };
 
 const getInitials = (name: string) =>

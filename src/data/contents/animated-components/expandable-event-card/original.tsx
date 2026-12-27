@@ -9,7 +9,7 @@ interface ExpandableCardProps {
 }
 
 export default function ExpandableEventCard({
-  imageSrc = "/media/placeholder-preview.svg",
+  imageSrc = "/media/assets/event.avif",
   title = "Neon Nights Festival",
   description = "Experience the ultimate electronic music festival with top DJs and immersive visual arts.",
   content

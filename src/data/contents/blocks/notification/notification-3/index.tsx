@@ -106,7 +106,7 @@ const defaultItems: ActivityItem[] = [
     actor: {
       name: 'Nadia Osei',
       initials: 'NO',
-      avatar: '/media/avatar-emma.svg',
+      avatar: '/media/assets/wm_emma.png',
     },
     workspace: 'Design System',
     summary: 'Requested your review on the updated component token schema.',
@@ -125,7 +125,7 @@ const defaultItems: ActivityItem[] = [
     actor: {
       name: 'Ravi Menon',
       initials: 'RM',
-      avatar: '/media/avatar-alex.svg',
+      avatar: '/media/assets/wm_alex.png',
     },
     workspace: 'Atlas Platform',
     summary: 'PR #389 — Unified auth middleware merged into main.',
@@ -141,7 +141,7 @@ const defaultItems: ActivityItem[] = [
     actor: {
       name: 'Sara Lin',
       initials: 'SL',
-      avatar: '/media/avatar-mia.svg',
+      avatar: '/media/assets/wm_mia.png',
     },
     workspace: 'Content Hub',
     summary: '"Looks great — the new skeleton loader feels much snappier! 🚀"',

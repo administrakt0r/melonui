@@ -184,7 +184,7 @@ export default function Hero26({
   bookDemoLabel = 'Book a demo',
   bookDemoHref = '#',
   features = featuresDefault,
-  backgroundImage = '/media/hero/hero-37.webp',
+  backgroundImage = '/media/assets/hero-26-bg.avif',
 }: Hero26Props) {
   return (
     <section className="relative isolate min-h-screen overflow-hidden bg-slate-900 font-sans text-white antialiased">

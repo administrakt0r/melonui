@@ -6,11 +6,11 @@ import {
   PillIcon,
 } from 'lucide-react'
 const staffHarrison =
-  '/media/avatar-alex.svg'
+  '/media/assets/components/doc-harrison-profile-picture.png'
 const staffJefferson =
-  '/media/avatar-alex.svg'
+  '/media/assets/components/doc-jeff-profile-picture.png'
 const staffPatel =
-  '/media/avatar-alex.svg'
+  '/media/assets/components/doc-anjali-profile-picture.png'
 import * as Icons from './components/medesk/icons'
 
 export type NavIcon = ComponentType<SVGProps<SVGSVGElement>>

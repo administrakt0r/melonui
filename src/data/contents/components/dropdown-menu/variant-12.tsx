@@ -48,7 +48,7 @@ const DropdownMenu12 = () => {
             <div className="relative">
               <Avatar className="h-9 w-9 rounded-full overflow-hidden">
                 <AvatarImage
-                  src="/media/avatar-ben.svg"
+                  src="/media/assets/wm_ben.png"
                   alt="Ben"
                   className="rounded-full "
                 />

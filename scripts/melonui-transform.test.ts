@@ -69,16 +69,20 @@ describe('transformRegistryText', () => {
     expect(output.toLowerCase()).not.toContain('watermellon');
   });
 
-  it('maps dead assets.watermelon.sh avatar and media URLs to local /media paths', () => {
+  it('maps vendored assets.watermelon.sh URLs to local /media/assets and falls back for unvendored ones', () => {
     const input = [
       'https://assets.watermelon.sh/wm_ben.png',
+      'https://assets.watermelon.sh/hero-31-bg.avif',
+      'https://assets.watermelon.sh/Closed%20Treasure%20Chest.svg',
       'https://assets.watermelon.sh/components/demo.webp',
       'https://assets.watermelon.sh/hero/hero-01.avif',
     ].join('\n');
 
     const output = transformRegistryText(input);
     expect(output).toBe([
-      `${SITE_URL}/media/avatar-ben.svg`,
+      `${SITE_URL}/media/assets/wm_ben.png`,
+      `${SITE_URL}/media/assets/hero-31-bg.avif`,
+      `${SITE_URL}/media/assets/Closed%20Treasure%20Chest.svg`,
       `${SITE_URL}/media/placeholder-preview.svg`,
       `${SITE_URL}/media/placeholder-preview.svg`,
     ].join('\n'));

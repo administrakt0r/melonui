@@ -21,8 +21,8 @@ export default function Hero29({
   primaryActionText = 'Talk Strategy',
   consultationText = 'CALL US TODAY FOR FREE CONSULTATION',
   descriptionText = 'Gain clarity, reduce risk, and make confident decisions with expert guidance in finance, law, tax and strategy. Our team helps you turn complexity into opportunity.',
-  backgroundImage = '/media/hero/hero-40.webp',
-  avatarUrl = '/media/avatar-alex.svg',
+  backgroundImage = '/media/assets/hero-29.avif',
+  avatarUrl = '/media/assets/wm_alex.png',
 }: Hero29Props) {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const navItems = [

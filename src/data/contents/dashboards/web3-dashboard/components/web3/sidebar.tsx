@@ -113,7 +113,7 @@ export function DashboardSidebar() {
                 >
                   <Avatar className="size-6 shrink-0">
                     <AvatarImage
-                      src={'/media/avatar-ben.svg'}
+                      src={'/media/assets/wm_ben.png'}
                       className=""
                     />
 

@@ -94,7 +94,7 @@ const defaultUpdates: TeamUpdate[] = [
     author: {
       name: 'Leo Hayashi',
       initials: 'LH',
-      avatar: '/media/avatar-alex.svg',
+      avatar: '/media/assets/wm_alex.png',
     },
     project: 'Nebula UI',
     message: 'PR #241 — Refactor token pipeline ready for review',
@@ -124,7 +124,7 @@ const defaultUpdates: TeamUpdate[] = [
     author: {
       name: 'Maya Osei',
       initials: 'MO',
-      avatar: '/media/avatar-emma.svg',
+      avatar: '/media/assets/wm_emma.png',
     },
     project: 'Nebula UI',
     message: 'Invited Priya Sharma to the Design Tokens workspace',
@@ -139,7 +139,7 @@ const defaultUpdates: TeamUpdate[] = [
     author: {
       name: 'James Okafor',
       initials: 'JO',
-      avatar: '/media/avatar-ben.svg',
+      avatar: '/media/assets/wm_ben.png',
     },
     project: 'API Gateway',
     message: 'Updated the authentication flow runbook',
@@ -154,7 +154,7 @@ const defaultUpdates: TeamUpdate[] = [
     author: {
       name: 'Priya Sharma',
       initials: 'PS',
-      avatar: '/media/avatar-mia.svg',
+      avatar: '/media/assets/wm_mia.png',
     },
     project: 'Infrastructure',
     message: 'PR #198 — Kubernetes node pool migration merged',

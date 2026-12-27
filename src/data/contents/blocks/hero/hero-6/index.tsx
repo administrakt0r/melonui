@@ -102,7 +102,7 @@ export function Hero6({
   primaryCtaHref = "#",
   secondaryCtaText = "Learn More",
   secondaryCtaHref = "#",
-  backgroundImage = "/media/hero/hero-36.webp",
+  backgroundImage = "/media/assets/hero-6-bg.avif",
   trustedTitle = "Trusted by seekers of calm",
   trustedBrands = trustedBrandsDefault,
 }: Hero6Props) {

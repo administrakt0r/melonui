@@ -55,7 +55,7 @@ export default function Auth9() {
       <div className="relative flex w-full flex-col justify-between overflow-hidden p-8 md:p-12 lg:w-1/2 min-h-[40vh] lg:min-h-screen">
         {/* Background Image */}
         <img
-          src="/media/placeholder-preview.svg"
+          src="/media/assets/auth-9.avif"
           alt="Abstract blue background"
           className="absolute inset-0 h-full w-full object-cover"
         />

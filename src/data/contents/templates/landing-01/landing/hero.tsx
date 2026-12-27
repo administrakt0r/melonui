@@ -15,7 +15,8 @@ const ROTATING_WORDS = [
 ] as const;
 
 const HERO_IMAGES = Array.from({ length: 10 }).map(
-  () => '/media/placeholder-preview.svg',
+  (_, i) =>
+    `/media/assets/lp-hero-${(i + 1).toString().padStart(2, '0')}.avif`,
 );
 
 const IMAGE_POSITIONS = [

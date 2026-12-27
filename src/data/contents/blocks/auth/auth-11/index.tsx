@@ -69,7 +69,7 @@ export default function Auth11() {
         {/* Background Image Wrapper */}
         <div className="relative h-full w-full overflow-hidden rounded-[32px] border border-white/10 shadow-2xl">
           <img
-            src="/media/placeholder-preview.svg"
+            src="/media/assets/auth-11.avif"
             alt="Serene landscape with a lone tree"
             className="absolute inset-0 h-full w-full object-cover"
           />
