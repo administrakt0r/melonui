@@ -179,10 +179,10 @@ function ViewportSwitcher({
 // ─── Card Prompt Icons ────────────────────────────────────────────────────────
 
 /**
- * The three platforms exposed as icon buttons in the card title row.
+ * The IDE / coding-agent platforms exposed as icon buttons in the card title row.
  * Each maps to a platform key in PLATFORM_INFO / generatePromptForPlatform.
  */
-const CARD_PLATFORMS = ['LOVABLE', 'V0', 'BOLT'] as const;
+const CARD_PLATFORMS = ['ANTIGRAVITY', 'CODEX', 'CLAUDE', 'OPENCODE'] as const;
 type CardPlatform = (typeof CARD_PLATFORMS)[number];
 
 interface CardPromptIconsProps {
@@ -296,11 +296,7 @@ function CardPromptIcons({ item }: CardPromptIconsProps) {
                   height={16}
                   className={cn(
                     'h-4 w-4 shrink-0 object-contain',
-                    platform === 'V0'
-                      ? 'invert dark:invert-0'
-                      : platform !== 'LOVABLE'
-                        ? 'dark:invert'
-                        : '',
+                    info.invertClass,
                   )}
                   initial={{ opacity: 0, scale: 0.85 }}
                   animate={{ opacity: 1, scale: 1 }}

@@ -209,7 +209,7 @@ function NavInstallBar({ install, slug, name, category }: NavInstallBarProps) {
 
 // ─── Navbar Prompt Icons ──────────────────────────────────────────────────────
 
-const NAV_PLATFORMS = ['LOVABLE', 'V0', 'BOLT'] as const;
+const NAV_PLATFORMS = ['ANTIGRAVITY', 'CODEX', 'CLAUDE', 'OPENCODE'] as const;
 type NavPlatform = (typeof NAV_PLATFORMS)[number];
 
 interface NavPromptIconsProps {
@@ -287,11 +287,7 @@ function NavPromptIcons({ files, dependencies, name, slug, category, disabled }:
                   height={16}
                   className={cn(
                     'w-4 h-4 object-contain shrink-0',
-                    platform === 'V0'
-                      ? 'invert dark:invert-0'
-                      : platform !== 'LOVABLE'
-                        ? 'dark:invert'
-                        : '',
+                    info.invertClass,
                   )}
                   initial={{ opacity: 0, scale: 0.85 }}
                   animate={{ opacity: 1, scale: 1 }}

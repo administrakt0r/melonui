@@ -4,4 +4,4 @@ export interface ComponentFile {
   path?: string;
 }
 
-export type PlatformType = 'V0' | 'CURSOR' | 'LOVABLE' | 'BOLT';
+export type PlatformType = 'ANTIGRAVITY' | 'CODEX' | 'CLAUDE' | 'OPENCODE';

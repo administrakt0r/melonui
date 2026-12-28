@@ -48,121 +48,98 @@ pnpm: ${installCmd.replace('npm install', 'pnpm add')}
 bun: ${installCmd.replace('npm install', 'bun add')}`;
 }
 
-function generateV0Prompt(data: PromptTemplateData): string {
+function generateAntigravityPrompt(data: PromptTemplateData): string {
   const codeFiles = generateCodeFilesSection(data.files);
   const deps = generateDependenciesSection(data.dependencies);
 
-  return `${deps ? `Install dependencies:\n\`\`\`bash\n${deps}\n\`\`\`\n\n` : ''
-    }Copy-paste this component to /components/ui folder:
+  return `Integrate the "${data.componentName}" MelonUI React component into this workspace.
+
+Requirements:
+- Inspect the existing project structure (package manager, Tailwind CSS, TypeScript, shadcn/ui aliases in tsconfig.json / components.json) and match its conventions.
+- Place the component files under the project's UI components directory (default: \`src/components/melonui/\` or \`components/ui/\`) and adjust relative/alias imports cleanly.
+- Verify TypeScript compilation after adding the files.
+
+${deps ? `Install required packages first:\n\`\`\`bash\n${deps}\n\`\`\`\n\n` : ''}Component source files:
 \`\`\`tsx
 ${codeFiles}
 \`\`\``;
 }
 
-function generateCursorPrompt(data: PromptTemplateData): string {
+function generateCodexPrompt(data: PromptTemplateData): string {
   const codeFiles = generateCodeFilesSection(data.files);
   const deps = generateDependenciesSection(data.dependencies);
 
-  return `You are given a task to integrate an existing React component in the codebase
+  return `Add the "${data.componentName}" MelonUI React component to this repository.
 
-The codebase should support:
-- shadcn project structure  
-- Tailwind CSS
-- Typescript
+Instructions:
+1. Detect the package manager and install any missing dependencies.
+2. Add the files below under the project's component directory (e.g. \`src/components/melonui/\` or \`components/ui/\`), updating import paths to match \`tsconfig.json\`.
+3. Ensure Tailwind CSS and TypeScript types check cleanly without errors.
 
-If it doesn't, provide instructions on how to setup project via shadcn CLI, install Tailwind or Typescript.
-
-Determine the default path for components and styles. 
-If default path for components is not /components/ui, provide instructions on why it's important to create this folder
-
-${deps ? `Install dependencies first:\n\`\`\`bash\n${deps}\n\`\`\`\n\n` : ''
-    }Copy-paste this component to /components/ui folder:
-\`\`\`tsx
-${codeFiles}
-\`\`\`
-
-Implementation Guidelines
- 1. Analyze the component structure and identify all required dependencies
- 2. Review the component's arguments and state
- 3. Identify any required context providers or hooks and install them
- 4. Questions to Ask
- - What data/props will be passed to this component?
- - Are there any specific state management requirements?
- - Are there any required assets (images, icons, etc.)?
- - What is the expected responsive behavior?
- - What is the best place to use this component in the app?
-
-Steps to integrate
- 0. Install external dependencies (see above)
- 1. Copy paste all the code above in the correct directories
- 2. Fill image assets with Unsplash stock images you know exist
- 3. Use lucide-react icons for svgs or logos if component requires them`;
-}
-
-function generateLovablePrompt(data: PromptTemplateData): string {
-  const codeFiles = generateCodeFilesSection(data.files);
-  const deps = generateDependenciesSection(data.dependencies);
-
-  return `${deps ? `Install dependencies:\n\`\`\`bash\n${deps}\n\`\`\`\n\n` : ''
-    }Copy-paste this component to /components/ui folder:
+${deps ? `Dependencies:\n\`\`\`bash\n${deps}\n\`\`\`\n\n` : ''}Files:
 \`\`\`tsx
 ${codeFiles}
 \`\`\``;
 }
 
-function generateBoltPrompt(data: PromptTemplateData): string {
+function generateClaudePrompt(data: PromptTemplateData): string {
   const codeFiles = generateCodeFilesSection(data.files);
   const deps = generateDependenciesSection(data.dependencies);
 
-  return `You are integrating a React component into a Bolt project.
+  return `Integrate the "${data.componentName}" MelonUI component into this React + TypeScript + Tailwind CSS project.
 
-Project Requirements:
-- React with TypeScript
-- Tailwind CSS for styling
-- Modern ES6+ syntax
+Steps:
+1. Check \`package.json\` and install any missing dependencies below.
+2. Create the component files in the appropriate UI components folder (e.g. \`src/components/melonui/\` or \`components/ui/\`) and fix any path aliases to match the project.
+3. Wire up a clean export and verify the build/typecheck passes.
 
-Component Integration Steps:
-1. Install all required dependencies
-2. Create the component files in the /components/ui directory
-3. Import and use the component in your application
-
-${deps ? `Install dependencies first:\n\`\`\`bash\n${deps}\n\`\`\`\n\n` : ''
-    }Copy-paste this component to /components/ui folder:
+${deps ? `Install dependencies:\n\`\`\`bash\n${deps}\n\`\`\`\n\n` : ''}Component files:
 \`\`\`tsx
 ${codeFiles}
-\`\`\`
+\`\`\``;
+}
 
-Usage Notes:
-- Ensure Tailwind CSS is properly configured in your project
-- The component uses TypeScript - make sure your project supports .tsx files
-- Check that all peer dependencies are installed
-- Import the component using: import { ComponentName } from "@/components/ui/component-name"`;
+function generateOpenCodePrompt(data: PromptTemplateData): string {
+  const codeFiles = generateCodeFilesSection(data.files);
+  const deps = generateDependenciesSection(data.dependencies);
+
+  return `Add the "${data.componentName}" MelonUI React component to this codebase.
+
+Checklist:
+- Install missing packages using the workspace's package manager.
+- Save the files under the project's components directory (\`src/components/melonui/\` or \`components/ui/\`) and align imports with existing aliases.
+- Confirm TypeScript and Tailwind CSS compile cleanly.
+
+${deps ? `Install dependencies:\n\`\`\`bash\n${deps}\n\`\`\`\n\n` : ''}Source:
+\`\`\`tsx
+${codeFiles}
+\`\`\``;
 }
 
 export function generateAllPrompts(
-  data: PromptTemplateData
+  data: PromptTemplateData,
 ): Record<PlatformType, string> {
   return {
-    V0: generateV0Prompt(data),
-    CURSOR: generateCursorPrompt(data),
-    LOVABLE: generateLovablePrompt(data),
-    BOLT: generateBoltPrompt(data),
+    ANTIGRAVITY: generateAntigravityPrompt(data),
+    CODEX: generateCodexPrompt(data),
+    CLAUDE: generateClaudePrompt(data),
+    OPENCODE: generateOpenCodePrompt(data),
   };
 }
 
 export function generatePromptForPlatform(
   platform: PlatformType,
-  data: PromptTemplateData
+  data: PromptTemplateData,
 ): string {
   switch (platform) {
-    case 'V0':
-      return generateV0Prompt(data);
-    case 'CURSOR':
-      return generateCursorPrompt(data);
-    case 'LOVABLE':
-      return generateLovablePrompt(data);
-    case 'BOLT':
-      return generateBoltPrompt(data);
+    case 'ANTIGRAVITY':
+      return generateAntigravityPrompt(data);
+    case 'CODEX':
+      return generateCodexPrompt(data);
+    case 'CLAUDE':
+      return generateClaudePrompt(data);
+    case 'OPENCODE':
+      return generateOpenCodePrompt(data);
     default:
       return '';
   }
@@ -170,27 +147,36 @@ export function generatePromptForPlatform(
 
 export const PLATFORM_INFO: Record<
   PlatformType,
-  { icon: string; name: string; }
+  { icon: string; name: string; invertClass?: string }
 > = {
-  BOLT: {
-    icon: '/brand/bolt-logo-icon.png',
-    name: 'Bolt',
+  ANTIGRAVITY: {
+    icon: '/brand/antigravity-logo-icon.svg',
+    name: 'Antigravity',
+    invertClass: '',
   },
-  CURSOR: {
-    icon: '/brand/cursor-logo-icon.png',
-    name: 'Cursor',
+  CODEX: {
+    icon: '/brand/codex-logo-icon.svg',
+    name: 'Codex',
+    invertClass: 'dark:invert',
   },
-  LOVABLE: {
-    icon: '/brand/lovable-logo-icon.svg',
-    name: 'Lovable',
+  CLAUDE: {
+    icon: '/brand/claude-logo.webp',
+    name: 'Claude',
+    invertClass: '',
   },
-  V0: {
-    icon: '/brand/v0-logo-icon.png',
-    name: 'v0',
+  OPENCODE: {
+    icon: '/brand/opencode-logo-icon.svg',
+    name: 'OpenCode',
+    invertClass: 'dark:invert',
   },
 };
 
-export const PLATFORMS: PlatformType[] = ['V0', 'CURSOR', 'LOVABLE', 'BOLT'];
+export const PLATFORMS: PlatformType[] = [
+  'ANTIGRAVITY',
+  'CODEX',
+  'CLAUDE',
+  'OPENCODE',
+];
 
 // Re-export types
 export type { PlatformType } from './types';
